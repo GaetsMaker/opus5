@@ -2,15 +2,6 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/world-boss — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
-## Notes shown on the page
-
-- ‹rounds› rounds per day, ‹size› Pokémon each. Used Pokémon rest until tomorrow.
-- Power is (2 × max(Atk, SpA) + 5) × Shiny multiplier × 1.15^Rank, rounded down. Shinies get a fixed 10% bonus. Regional Shiny Dex, Taste, moves, type matchups, Speed and defenses do not count. Shiny Rampardos and Slaking outrank most Legendaries. Moving excess power to uncapped teams can raise daily damage.
-- Load the preset or add up to 18 Pokémon from the power ranking to see teams and expected damage.
-- Offline progress is capped at ‹h› h. No berries or guaranteed Master Ball catch. Reaching a 50%, 90% or 95% cumulative catch chance takes ‹a›, ‹b› or ‹c› wins respectively.
-- Against Ghost types, Burst switches to Future Sight or Earth Power. Counters favor super-effective moves. Start with bulky Fighting types and tanks, then try high-damage Fighting teams at R2 or above.
-- Each World Boss edition allows 1 Normal Arceus catch. Giving a Plate consumes it and permanently changes Arceus’s type; you can own 1 Arceus per form and collect all 17 across editions.
-
 ## Data
 
 - **Generated At:** 2026-12-10T00:41:51.155Z
