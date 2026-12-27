@@ -1,12 +1,13 @@
 # Shiny & Rank Priority
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-rank-priority — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-rank-priority — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
 - Ranked by historical score within each group. Filters keep original ranks.
 - Wild ‹w› → Daycare Base ‹b› → Shiny Parent ‹s› → Shiny Parent + Belue Berry ‹sb›
 - Egg laying ‹e›h + Hatching ‹h›h (Shiny parents yield ×10 Candy rate). When incubators are full, story/zone Egg drops (including Ch.70 Sunny first-visit Larvesta Egg) enter a waiting queue automatically.
+- Candy and family XP are awarded every ‹m› minutes. Up to 8 hours of offline candy count, with XP calculated at the current level for each interval.
 - Ditto permanently has 2 slots (the 2nd acts as a regular parent laying Ditto Eggs & earning family EXP). Spiritomb, Rotom, and all 5 Rotom forms can breed once their quests are completed, and Rotom forms hatch the same form.
 
 ## Data

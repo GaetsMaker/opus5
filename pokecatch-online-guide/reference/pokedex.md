@@ -1,11 +1,12 @@
 # Pokédex
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find evolution families by English or Chinese name. Look up a form by ID to check level-up moves, locations, time of day, weather, quests and Shiny unlocks.
 
 ## Notes shown on the page
 
+- Hatch 20 Eggs after the Sinnoh League, then 100 more after Manaphy. Bring it to a sea route for Egg 2.
 - Search by name for an evolution family. Use #550 for Red-Striped Basculin or #55001 for Blue-Striped. Check each form’s time and weather even at the same location.
 - Color means owned, gray means seen or previously owned, and silhouettes are unknown.
 - Shiny progress synced. Update the bookmark and import a fresh export for Shiny shading.
@@ -7643,7 +7644,11 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - **Height:** 0.3
 - **Weight:** 1.4
 - **Guide Links:** /reference/secrets?id=490#col-manaphy
-- **Acquisition:** Zh: 通关 Sinnoh League 后再 Hatching 20 cubes Egg, 通关前 Eggs hatched 不计. Go there Ch.59 Route 220 (water) / Ch.60 Route 223 (water) or Ch.66 Route 226 (water). Every visit 有 70% Odds 触发 Item 事件, 满足 Condition 后首 times 触发 Guaranteed Manaphy 的 Egg, 送入 Day Care Hatching. · En: Hatch 20 new Eggs after clearing the Sinnoh League. Earlier hatches do not count. Visit Sea Route 220 (Ch.59), 223 (Ch.60) or 226 (Ch.66). Each visit has a 70% chance of an item event. The first eligible event guarantees a Manaphy Egg sent to Day Care.
+- **Acquisition:** Zh: 通关 Sinnoh League 后再 Hatching 20 cubes Egg, 通关前 Eggs hatched 不计. Go there 下列任一 Sea Routes, 每 times 有 70% Odds 触发 Item 事件. 满足 Condition 后首 times 触发 Guaranteed Manaphy 的 Egg, 送入 Day Care Hatching. 
+孵出 Manaphy 后再 Hatching 100 cubes Egg, Progress 可在 Game Pokédex View. 带 Manaphy 上阵, Go there Ch.59 的 220 号 / Ch.60 的 223 号 or Ch.66 的 Route 226 (water), Guaranteed 第二 cubes 任务 Egg. 
+第一 cubes 任务 Egg 固定为 Normal 色. 第二 cubes 通常为 Shiny, 若持有的 Manaphy 全 Yes Shiny, 则给 Normal 色. 两 cubes 都不受 Shiny Hatching 加成影响. · En: Hatch 20 new Eggs after clearing the Sinnoh League. Earlier hatches do not count. Visit any sea route below. Each visit has a 70% chance of an item event. The first eligible event guarantees a Manaphy Egg sent to Day Care.
+Hatch 100 more Eggs after hatching Manaphy. With Manaphy in your active party, visit Route 220, 223 or 226 (Ch.59, 60 or 66) for a guaranteed second quest Egg. Check progress in the in-game Pokédex.
+The first quest Egg is always regular. The second is Shiny unless all your Manaphy are Shiny, in which case it is regular. Shiny odds boosts affect neither Egg.
 
 ### #491 Darkrai
 

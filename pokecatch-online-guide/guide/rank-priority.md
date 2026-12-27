@@ -1,6 +1,6 @@
 # Rank Priority
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/rank-priority — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/rank-priority — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -11,6 +11,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/rank-pr
 - All views use the selected step’s gem tier. Shards show the full purchase price. Gem time assumes 12 daily trips with drops, fusion and trades, excluding retraining to Lv.100. When included, longer waits reduce the resource score more.
 - Higher steps cover selected teams at that rank. A zero can mean the Pokémon was absent from that mode.
 - Breeding and fossils are suggested sources. Check quests, forms and evolutions in the Dex. Acquisition time is excluded.
+- Shiny Manaphy comes from the second quest Egg. Breeding only produces Phione Eggs.
 - Ties use the displayed primary value. Search keeps original ranks. Historical estimates use preset teams. Check in-game requirements before spending.
 
 ## Model

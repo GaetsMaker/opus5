@@ -1,10 +1,15 @@
 # Underground
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.332 (build e2057e16bb). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
 - Check active teams first. Start again only with four idle bays and all ten trips left.
+- Estimates count rewards claimed before midnight from an 08:00 Paris start.
+- Friendship does not boost Supreme drops. Guests can help by clearing more high floors.
+- At 80 friendship, trips with a guest earn 15% more Rare Candy. Geodes are unaffected.
+- At 80 friendship, trips with a guest earn 15% more shard drops and Rare Candy. Geodes are unaffected.
+- At 80 friendship, trips with a guest earn 15% more shard drops. Geodes are unaffected.
 - Wait for both teams, collect in dispatch order, then send the next wave.
 - Clearing only affects this page. Restart only with four idle bays and ten trips left.
 
