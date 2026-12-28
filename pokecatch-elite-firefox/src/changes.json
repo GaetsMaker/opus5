@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.12.1",
+    "notes": [
+      "Équipe idéale : un Pokémon chromatique de l’équipe n’est plus marqué « dans ta boîte » si tu ne l’as qu’en normal. L’étiquette orange « pas chromatique dans ta boîte » le signale, et le total compte à part les Pokémon que tu as seulement en normal."
+    ]
+  },
+  {
     "version": "1.12.0",
     "notes": [
       "Plus d’emoji : chaque icône est maintenant un objet du jeu, avec l’image de PokeCatch (Master Ball pour les légendaires, Super Bonbon pour progresser, Pierre Foudre pour calculer, Charme Chroma pour les chromatiques, Câble Link pour mettre l’équipe dans le jeu…). La météo des légendaires aussi (Roche Humide, Pierre Lune…). Le bouton sur la page du jeu montre l’Enregistreur VS.",

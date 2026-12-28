@@ -1046,6 +1046,12 @@ async function start(env) {
       const up = Object.entries(t.up || {}).filter(([, v]) => v > 0).sort((a, c) => c[1] - a[1])[0];
       return up ? DATA.tastes?.natures?.[up[0]]?.[t.h] || '' : '';
     }
+    function ownLine(have, plain, n, shiny) {
+      const sh = shiny ? ' en chromatique' : '';
+      if (have === n) return `<i class="it it-poke-ball"></i>Tu as les ${n} dans ta boîte${sh}.`;
+      const more = plain ? ` ${plain === 1 ? 'Un autre y est' : `${plain} autres y sont`}, mais pas en chromatique : sans le bonus chromatique (jusqu’à +20 % de stats), ton % sera plus bas.` : '';
+      return `Tu en as ${have} sur ${n} dans ta boîte${sh}.${more}`;
+    }
     function dreamHtml(d) {
       const r = d.res;
       const tier = d.tier;
@@ -1056,15 +1062,21 @@ async function start(env) {
         const line = v.winRate > 0
           ? `en ${num(v.turns, 1)} tours en moyenne, ${num(v.survivors, 1)} Pokémon encore debout quand tu gagnes`
           : `le boss garde en moyenne ${pc(v.hpLeft, 0)} de ses PV`;
-        let have = 0;
+        // a shiny member of the ideal team is "in the box" only if the box has it shiny too
+        let have = 0, plain = 0;
         const mems = t.mons.map((m, j) => {
           const pm = t.perMon[j] || { dealt: 0, ko: 0 };
           const own = ownedOf(m.id);
-          if (own.length) have++;
-          const o = own[0];
-          const ownTxt = o
-            ? `<span class="tag own"><i class="it it-poke-ball"></i>dans ta boîte : R${engine.rankOf(o)} · Niv. ${o.level}${o.shiny ? ' ★' : ''}${o._source === 'pension' ? ' · pension' : o._source === 'under' ? ' · Souterrain' : ''}</span>`
-            : '<span class="tag miss">pas dans ta boîte</span>';
+          const same = m.shiny ? own.filter((x) => x.shiny) : own;
+          if (same.length) have++;
+          else if (own.length) plain++;
+          const o = same[0] || own[0];
+          const what = o ? `R${engine.rankOf(o)} · Niv. ${o.level}${o.shiny ? ' ★' : ''}${o._source === 'pension' ? ' · pension' : o._source === 'under' ? ' · Souterrain' : ''}` : '';
+          const ownTxt = same.length
+            ? `<span class="tag own"><i class="it it-poke-ball"></i>${m.shiny ? 'chromatique ' : ''}dans ta boîte : ${what}</span>`
+            : o
+              ? `<span class="tag half">pas chromatique dans ta boîte : ${what}</span>`
+              : `<span class="tag miss">pas dans ta boîte${m.shiny ? ' (ni chromatique, ni normal)' : ''}</span>`;
           const tn = tasteName(m.taste);
           return `<div class="mem">${spr(m.id, 44)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)} ${ownTxt}
             <div class="small">${rankTxt(engine.rankOf(m), engine.effectiveRank(m, tier))} · Niv. ${m.level} · Goût : ${tn ? `<b>${esc(tn)}</b> ` : ''}(${tasteFr(m.taste)})</div>
@@ -1074,7 +1086,7 @@ async function start(env) {
           <span class="wr ${wrClass(v.winRate)}">${pc(v.winRate)}</span>
           <span class="small muted">de victoire sur ${num(r.runs, 0)} combats · ${line}</span></div>
           <div class="mems">${mems}</div>
-          <p class="small ${have === t.mons.length ? 'ok' : 'muted'}">${have === t.mons.length ? '<i class="it it-poke-ball"></i>Tu as les 6 dans ta boîte.' : `Tu en as ${have} sur ${t.mons.length} dans ta boîte.`}</p></div>`;
+          <p class="small ${have === t.mons.length ? 'ok' : 'muted'}">${ownLine(have, plain, t.mons.length, t.mons.some((m) => m.shiny))}</p></div>`;
       };
       const notes = [];
       const mine = last && last.boss === b.key && last.tier === tier && last.results && last.results[0];

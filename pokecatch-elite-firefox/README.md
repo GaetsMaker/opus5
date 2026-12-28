@@ -134,7 +134,9 @@ Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
   celle qui garde le plus de Pokémon debout, puis qui gagne le plus vite.
 
 Pour chaque Pokémon : son goût (nom et effet), son attaque principale, sa part des dégâts, et s'il est **dans ta boîte**
-(avec son rang et son niveau). Compte 5 à 20 secondes sur ordinateur, davantage sur téléphone.
+(avec son rang et son niveau). Quand l'équipe idéale est chromatique, un Pokémon compte comme « dans ta boîte » seulement si
+tu l'as en chromatique ; si tu ne l'as qu'en normal, l'étiquette orange « pas chromatique dans ta boîte » le dit (il lui
+manque alors le bonus chromatique). Compte 5 à 20 secondes sur ordinateur, davantage sur téléphone.
 
 ### Les Pokémon à aller chercher
 
