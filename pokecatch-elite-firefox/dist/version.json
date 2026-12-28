@@ -1,11 +1,22 @@
 {
-  "version": "1.16.1",
+  "version": "1.17.0",
   "files": {
     "orion": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-orion.zip",
     "firefox": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js"
   },
   "changes": [
+    {
+      "version": "1.17.0",
+      "notes": [
+        "L’addon dit s’il est à jour : une ligne en bas du calculateur donne ta version, avec un bouton « Vérifier ».",
+        "Quand une nouvelle version existe, un point jaune apparaît sur le bouton flottant dans le jeu, et un bouton « Mise à jour » en haut du calculateur, avec le lien et les étapes."
+      ],
+      "en": [
+        "The add-on says whether it is up to date: a line at the bottom of the calculator gives your version, with a “Check” button.",
+        "When a new version exists, a yellow dot appears on the floating button in the game, and an “Update” button at the top of the calculator, with the link and the steps."
+      ]
+    },
     {
       "version": "1.16.1",
       "notes": [
@@ -64,16 +75,6 @@
         "Plus d’emoji : chaque icône est maintenant un objet du jeu, avec l’image de PokeCatch (Master Ball pour les légendaires, Super Bonbon pour progresser, Pierre Foudre pour calculer, Charme Chroma pour les chromatiques, Câble Link pour mettre l’équipe dans le jeu…). La météo des légendaires aussi (Roche Humide, Pierre Lune…). Le bouton sur la page du jeu montre l’Enregistreur VS.",
         "Nouvelle police pixel, Pixelify Sans, dans le style des jeux Pokémon sur GBA et DS (licence libre, intégrée à l’addon).",
         "Toujours aussi rapide : les icônes sont en une seule image intégrée."
-      ]
-    },
-    {
-      "version": "1.11.0",
-      "notes": [
-        "Nouvelle présentation : 4 onglets en haut (⚔️ Légendaires, 📈 Progresser, 🎪 Événements, 🧰 Outils) au lieu d’une longue page de 10 sections. Les explications sont repliées sous « Comment ça marche », les options du calcul sous « ⚙️ Options du calcul ».",
-        "Plus rapide : seul l’onglet affiché est dessiné. À l’ouverture, environ 4 fois moins de travail pour le navigateur (ta boîte n’est dessinée qu’en ouvrant Outils).",
-        "Nouveau : Raid Méga légendaire (onglet Événements). La Méga de la semaine, tes étapes pour chacune des 8 Méga (capture, Élite I à V, capture chromatique), et la meilleure équipe pour la prochaine étape. La capture se calcule comme une Élite I et la capture chromatique comme une Élite V, comme dans le jeu. « 🎮 » place l’équipe dans la page du raid (onglet Raids).",
-        "Le type du jour de la Fabrique et le boss et le goût du jour des Pokéblocs sont repris tout seuls du programme du jour du jeu.",
-        "Correction : depuis la refonte de l’Élite dans le jeu, l’addon lisait l’ancienne progression. Il lit maintenant la nouvelle (palier réussi depuis la refonte)."
       ]
     }
   ]
