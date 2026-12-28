@@ -1,11 +1,19 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "files": {
-    "orion": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-orion.zip",
-    "firefox": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-firefox.xpi",
-    "userscript": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite.user.js"
+    "orion": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-orion.zip",
+    "firefox": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-firefox.xpi",
+    "userscript": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js"
   },
   "changes": [
+    {
+      "version": "1.15.0",
+      "notes": [
+        "L’addon s’appelle maintenant Outil Poke'Catch, et il a sa propre page sur GitHub avec un mode d’emploi en images. Tes réglages et tes résultats sont gardés.",
+        "Nouvelle police, celle du jeu (Jersey) : les chiffres se lisent mieux, avec l’ancienne un 5 ressemblait à un S.",
+        "Le bas du calculateur a un lien vers le mode d’emploi et les nouvelles versions."
+      ]
+    },
     {
       "version": "1.14.0",
       "notes": [
@@ -61,15 +69,6 @@
         "Correction : avec des Pokémon prêtés par tes amis, le calcul pouvait trouver une équipe moins bonne qu’avec ta boîte seule (les nombreux Pokémon prêtés prenaient la place des tiens dans la présélection, alors qu’un seul peut servir).",
         "Maintenant, l’addon cherche d’abord la meilleure équipe avec ta boîte seule, puis essaie chaque Pokémon prêté à chaque place : l’emprunt ne peut que faire monter le %.",
         "Sous l’équipe, il affiche aussi le % sans emprunt, pour voir ce que l’ami t’apporte. Si aucun Pokémon prêté ne fait mieux, il le dit."
-      ]
-    },
-    {
-      "version": "1.9.0",
-      "notes": [
-        "Pokémon prêtés par tes amis : le calcul des légendaires et des Élites peut en emprunter un par équipe, comme le jeu le permet.",
-        "Pour que l’addon les connaisse, ouvre une fois dans le jeu l’onglet « Prêtés par tes amis » d’une équipe de légendaire : la liste est lue toute seule (espèce, niveau, rang, chromatique, ami).",
-        "Il respecte les règles du jeu : jamais de légendaire, Ligue de sa région et de celle du légendaire gagnées, pas celui déjà emprunté aujourd’hui.",
-        "« 🎮 Mettre cette équipe dans le jeu » va le chercher dans l’onglet des amis ; s’il n’est plus disponible, un bandeau le dit."
       ]
     }
   ]
