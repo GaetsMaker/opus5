@@ -23,10 +23,10 @@ Choisis selon ton appareil :
 
 | Ton appareil | Ce qu'il te faut | Télécharger |
 |---|---|---|
-| **iPhone, iPad** | le navigateur [Orion](https://apps.apple.com/app/id1484498200) (gratuit) | [**Fichier pour Orion**](https://github.com/samueldelagrange30-maker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-orion.zip) |
-| **Ordinateur** (Chrome, Edge, Firefox…) | l'extension [Tampermonkey](https://www.tampermonkey.net/) (gratuite) | [**Script**](https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js) |
-| **Android** | Firefox et l'extension [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/) | [**Script**](https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js) |
-| **Mac avec Orion** | Orion | [**Fichier pour Orion**](https://github.com/samueldelagrange30-maker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-orion.zip) |
+| **iPhone, iPad** | le navigateur [Orion](https://apps.apple.com/app/id1484498200) (gratuit) | [**Fichier pour Orion**](https://github.com/GaetsMaker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-orion.zip) |
+| **Ordinateur** (Chrome, Edge, Firefox…) | l'extension [Tampermonkey](https://www.tampermonkey.net/) (gratuite) | [**Script**](https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js) |
+| **Android** | Firefox et l'extension [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/) | [**Script**](https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js) |
+| **Mac avec Orion** | Orion | [**Fichier pour Orion**](https://github.com/GaetsMaker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-orion.zip) |
 
 Sur téléphone, les extensions ne marchent en général pas dans l'icône du jeu ajoutée à l'écran d'accueil : ouvre le jeu dans le
 navigateur. Connecte-toi à ton compte dans le jeu pour y retrouver ta partie.
@@ -34,14 +34,14 @@ navigateur. Connecte-toi à ton compte dans le jeu pour y retrouver ta partie.
 ### iPhone et iPad, avec Orion
 
 1. Installe [Orion](https://apps.apple.com/app/id1484498200) depuis l'App Store.
-2. Dans Orion, touche le lien [**Fichier pour Orion**](https://github.com/samueldelagrange30-maker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-orion.zip)
+2. Dans Orion, touche le lien [**Fichier pour Orion**](https://github.com/GaetsMaker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-orion.zip)
    et télécharge-le. **Ne le décompresse pas.** Range-le sur l'iPhone (app Fichiers, « Sur mon iPhone »), pas dans iCloud Drive.
 3. Dans Orion, ouvre le menu, puis **Extensions**. Touche **+**, puis **Installer depuis un fichier**, et choisis
    `outil-pokecatch-orion.zip`. Les noms des menus changent un peu selon la version d'Orion.
 4. Ouvre [pokecatch-online.app](https://pokecatch-online.app) dans Orion. S'il demande d'autoriser l'extension sur ce site, accepte.
 
 Le fichier est grisé, ou rien ne se passe ? Dans Orion, installe plutôt l'extension Tampermonkey ou Violentmonkey, puis ouvre le lien
-[**Script**](https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js).
+[**Script**](https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js).
 
 Tu préfères **Safari** ? Installe l'app gratuite [Userscripts](https://apps.apple.com/app/id1463298887), active-la dans
 Réglages, Safari, Extensions. Ouvre ensuite le lien **Script** dans Safari, puis l'extension Userscripts : elle propose de l'installer.
@@ -52,7 +52,7 @@ Réglages, Safari, Extensions. Ouvre ensuite le lien **Script** dans Safari, pui
 2. **Sauf dans Firefox** : fais un clic droit sur l'icône de Tampermonkey, puis **Gérer l'extension**, et active
    **Autoriser les scripts utilisateur**. Si tu ne vois pas cette option, active le **Mode développeur** sur la page des extensions
    ([aide de Tampermonkey](https://www.tampermonkey.net/faq.php?q=Q209)).
-3. Ouvre le lien [**Script**](https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js) :
+3. Ouvre le lien [**Script**](https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js) :
    Tampermonkey affiche une page, clique sur **Installer**.
 4. Ouvre [pokecatch-online.app](https://pokecatch-online.app), ou recharge la page s'il était déjà ouvert.
 
@@ -60,13 +60,13 @@ Réglages, Safari, Extensions. Ouvre ensuite le lien **Script** dans Safari, pui
 
 Chrome pour Android n'accepte pas les extensions. Installe **Firefox**, puis dans Firefox l'extension
 [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/). Ouvre le lien
-[**Script**](https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js), touche **Installer**, puis ouvre le jeu dans Firefox.
+[**Script**](https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js), touche **Installer**, puis ouvre le jeu dans Firefox.
 
 <details>
 <summary><b>Firefox sur ordinateur : la version « module » (.xpi)</b></summary>
 
 Dans cette version, le calculateur s'ouvre dans son propre onglet :
-[**Fichier pour Firefox**](https://github.com/samueldelagrange30-maker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-firefox.xpi).
+[**Fichier pour Firefox**](https://github.com/GaetsMaker/Outil-PokeCatch/raw/main/dist/outil-pokecatch-firefox.xpi).
 
 Le fichier n'est pas signé par Mozilla, donc Firefox normal refuse de le garder. Le script ci-dessus est plus simple. Sinon :
 
@@ -232,7 +232,7 @@ Dans le vrai jeu : sur iPhone, avec Orion. Sur ordinateur et dans Firefox, il a 
 une page de test qui imite le jeu, et pas encore avec Tampermonkey, Android ni Safari. Dis-nous si ça marche chez toi.
 
 **Il y a un bug, ou j'ai une idée.**
-Ouvre une [issue](https://github.com/samueldelagrange30-maker/Outil-PokeCatch/issues) : dis quel appareil et quel navigateur tu utilises, avec une capture si possible.
+Ouvre une [issue](https://github.com/GaetsMaker/Outil-PokeCatch/issues) : dis quel appareil et quel navigateur tu utilises, avec une capture si possible.
 Cette page est publique : ne montre pas d'informations personnelles.
 
 ## Vie privée

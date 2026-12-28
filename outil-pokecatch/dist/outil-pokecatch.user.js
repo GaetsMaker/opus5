@@ -3,14 +3,14 @@
 // @namespace    pokecatch-guide
 // @version      1.15.0
 // @description  Outil non officiel pour Poke'Catch : lit ta boîte, trouve la meilleure équipe contre chaque légendaire et la place dans le jeu.
-// @homepageURL  https://github.com/samueldelagrange30-maker/Outil-PokeCatch
-// @supportURL   https://github.com/samueldelagrange30-maker/Outil-PokeCatch/issues
+// @homepageURL  https://github.com/GaetsMaker/Outil-PokeCatch
+// @supportURL   https://github.com/GaetsMaker/Outil-PokeCatch/issues
 // @match        *://pokecatch-online.app/*
 // @match        *://*.pokecatch-online.app/*
 // @match        *://pokecatch-online.com/*
 // @match        *://*.pokecatch-online.com/*
-// @updateURL    https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js
-// @downloadURL  https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js
+// @updateURL    https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js
+// @downloadURL  https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js
 // @grant        none
 // @run-at       document-idle
 // @noframes
@@ -6239,7 +6239,7 @@ async function start(env) {
     // ---------- a newer version of the add-on ----------
     // dist/version.json on GitHub says which version is the latest and what changed; read at most twice a day.
     // The add-on cannot install itself: the notice gives the file to download (the userscript managers update by themselves).
-    const UPDATE_URL = 'https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/version.json';
+    const UPDATE_URL = 'https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/version.json';
     const newer = (a, b) => {
       const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number);
       for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0);
@@ -7272,7 +7272,7 @@ async function start(env) {
     $('#data-pill').textContent = `Données du jeu ${DATA.meta?.version || ''} (${dataFrom})`;
     $('#foot').innerHTML = `Calculs faits par le moteur de combat open source <a href="https://github.com/nukoahgnay/pokecatch-sim" target="_blank" rel="noopener">pokecatch-sim</a> (licence MIT), qui reproduit les combats du jeu.
       Données du jeu ${esc(DATA.meta?.version || '')}. ${runner.kind === 'page' ? 'Les calculs se font sur la page du jeu. ' : runner.kind === 'worker' ? 'Les calculs se font en arrière-plan. ' : ''}Ta sauvegarde reste dans ton navigateur. Outil non officiel, sans lien avec les auteurs du jeu.
-      <a href="https://github.com/samueldelagrange30-maker/Outil-PokeCatch#readme" target="_blank" rel="noopener">Mode d’emploi et nouvelles versions</a>`;
+      <a href="https://github.com/GaetsMaker/Outil-PokeCatch#readme" target="_blank" rel="noopener">Mode d’emploi et nouvelles versions</a>`;
     $('#boss-q').value = pref.bossQ;
     $('#box-q').value = pref.boxQ;
     $('#only-unl').checked = pref.onlyUnl;

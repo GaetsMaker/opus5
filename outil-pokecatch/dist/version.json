@@ -1,9 +1,9 @@
 {
   "version": "1.15.0",
   "files": {
-    "orion": "https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch-orion.zip",
-    "firefox": "https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch-firefox.xpi",
-    "userscript": "https://raw.githubusercontent.com/samueldelagrange30-maker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js"
+    "orion": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-orion.zip",
+    "firefox": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-firefox.xpi",
+    "userscript": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js"
   },
   "changes": [
     {
