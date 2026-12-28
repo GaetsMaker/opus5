@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.11.0",
+    "notes": [
+      "Nouvelle présentation : 4 onglets en haut (⚔️ Légendaires, 📈 Progresser, 🎪 Événements, 🧰 Outils) au lieu d’une longue page de 10 sections. Les explications sont repliées sous « Comment ça marche », les options du calcul sous « ⚙️ Options du calcul ».",
+      "Plus rapide : seul l’onglet affiché est dessiné. À l’ouverture, environ 4 fois moins de travail pour le navigateur (ta boîte n’est dessinée qu’en ouvrant Outils).",
+      "Nouveau : Raid Méga légendaire (onglet Événements). La Méga de la semaine, tes étapes pour chacune des 8 Méga (capture, Élite I à V, capture chromatique), et la meilleure équipe pour la prochaine étape. La capture se calcule comme une Élite I et la capture chromatique comme une Élite V, comme dans le jeu. « 🎮 » place l’équipe dans la page du raid (onglet Raids).",
+      "Le type du jour de la Fabrique et le boss et le goût du jour des Pokéblocs sont repris tout seuls du programme du jour du jeu.",
+      "Correction : depuis la refonte de l’Élite dans le jeu, l’addon lisait l’ancienne progression. Il lit maintenant la nouvelle (palier réussi depuis la refonte)."
+    ]
+  },
+  {
     "version": "1.10.0",
     "notes": [
       "Nouvelle section « Arceus (world boss) ».",

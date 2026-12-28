@@ -31,6 +31,11 @@
         if (area === 'local' && ch.lend?.newValue) cb(ch.lend.newValue);
       });
     },
+    // the game's schedule of the day (the Méga of the week, the Fabrique's type, the Pokéblocs boss)
+    async readDay() {
+      const s = await api.storage.local.get(['dayfile']);
+      return s.dayfile || null;
+    },
     // a fresher save arrives from the game page
     onSaveChange(cb) {
       api.storage.onChanged.addListener((ch, area) => {

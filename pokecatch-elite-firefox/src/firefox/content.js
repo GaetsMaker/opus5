@@ -18,9 +18,19 @@
     try { await api.storage.local.set({ lend }); lastLend = lend; } catch { /* retried at the next sync */ }
   }
   document.addEventListener('pce-lend', syncLend);
+  // the game's schedule of the day (key "pokecatch.dayfile": the Méga of the week, the Fabrique's type, the Pokéblocs
+  // boss), copied the same way: the calculator picks the day's boss from it
+  let lastDay = '';
+  async function syncDay() {
+    let day = null;
+    try { day = localStorage.getItem('pokecatch.dayfile'); } catch { /* storage blocked */ }
+    if (!day || day === lastDay || day.length > 200000) return;
+    try { await api.storage.local.set({ dayfile: day }); lastDay = day; } catch { /* retried at the next sync */ }
+  }
 
   async function sync() {
     syncLend();
+    syncDay();
     let raw = null;
     try { raw = localStorage.getItem(KEY); } catch { /* storage blocked */ }
     if (!raw) return false;

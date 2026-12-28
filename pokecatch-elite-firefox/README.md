@@ -83,6 +83,20 @@ Firefox pour iOS n'accepte pas les addons. Sur iPhone, utilise la version Orion.
 3. Choisis le légendaire, puis la difficulté (Élite I à V).
 4. Touche **⚡ Calculer les meilleures équipes**. Le calcul prend en général 10 à 60 secondes, un peu plus sur téléphone.
 
+Le calculateur est rangé en **4 onglets** (en haut, toujours visibles) :
+
+| Onglet | Ce qu'il contient |
+|---|---|
+| **⚔️ Légendaires** | le choix du légendaire et de la difficulté, les options du calcul (repliées sous **⚙️ Options du calcul** : niveaux, pension et Souterrain, Pokémon prêtés), les meilleures équipes avec ta boîte |
+| **📈 Progresser** | **🚀 Qui monter** (et « Rang par rang ») et **🌟 Équipe idéale** (avec les Pokémon à aller chercher), contre le légendaire et l'Élite choisis dans le 1er onglet (rappelés en haut, avec **Changer**) |
+| **🎪 Événements** | **💎 Raid Méga**, **🌌 Arceus**, **🍬 Fabrique** de bonbons, **🧁 Pokéblocs** |
+| **🧰 Outils** | **📦 Ma boîte**, **🧪 Tester une équipe**, **✨ Pokédex chromatique** |
+
+Les longues explications sont repliées sous **ⓘ Comment ça marche**. Seul l'onglet affiché est dessiné : les autres le sont
+quand tu les ouvres. Le panneau s'ouvre donc bien plus vite (sur un test avec 700 Pokémon : environ 4 fois moins de travail
+pour le navigateur à l'ouverture, et 40 fois moins d'éléments à l'écran). Ta boîte, la partie la plus lourde, n'est dessinée
+qu'en ouvrant **Outils**. L'addon se souvient du dernier onglet ouvert.
+
 Pour tout calculer d'un coup :
 
 - **📊 Toutes les Élites de ce légendaire** : calcule les Élites I à V (et l'Élite ✦ chromatique) du légendaire choisi,
@@ -108,7 +122,7 @@ Touche une ligne du tableau (ou **Voir**) pour afficher ses équipes en détail.
 
 ### L'équipe idéale (tous les Pokémon du jeu)
 
-La section **4. L'équipe idéale** cherche la meilleure équipe possible contre le légendaire et l'Élite choisis parmi
+**🌟 Équipe idéale** (onglet Progresser) cherche la meilleure équipe possible contre le légendaire et l'Élite choisis parmi
 **les 909 Pokémon du jeu** (Méga compris), sans regarder ta boîte. Touche **🌟 Trouver l'équipe idéale** :
 
 - chaque Pokémon est au **niveau 100**, au **rang choisi** (R5 par défaut) et **chromatique** si tu le veux
@@ -124,7 +138,7 @@ Pour chaque Pokémon : son goût (nom et effet), son attaque principale, sa part
 
 ### Les Pokémon à aller chercher
 
-Dans la section 4, **🎯 Quels Pokémon aller chercher** cherche, parmi les Pokémon qui **ne sont pas dans ta boîte**, ceux qui
+Sous l'équipe idéale, **🎯 Quels Pokémon aller chercher** cherche, parmi les Pokémon qui **ne sont pas dans ta boîte**, ceux qui
 feraient le plus monter ton % contre le légendaire et l'Élite choisis :
 
 - chaque Pokémon est essayé dans ta meilleure équipe, à la place qui lui va le mieux (un légendaire ou un Méga seulement à la
@@ -138,16 +152,16 @@ Compte 10 à 20 secondes sur ordinateur.
 
 ### Fabrique de bonbons et boss des Pokéblocs
 
-La section **6** calcule ces deux modes séparément, avec toute ta boîte et leurs propres règles d'équipe : pas de limite de
+L'onglet **🎪 Événements** calcule ces deux modes séparément, avec toute ta boîte et leurs propres règles d'équipe : pas de limite de
 légendaires, 1 Méga au plus, et le même Pokémon deux fois seulement si l'un est chromatique et pas l'autre.
 
-- **🍬 Fabrique de bonbons** : choisis le **type du jour** (l'addon propose celui de ta dernière course). Le calculateur simule des
+- **🍬 Fabrique de bonbons** : choisis le **type du jour** (l'addon le reprend tout seul du programme du jour du jeu, sinon il propose celui de ta dernière course). Le calculateur simule des
   courses entières, étage par étage, avec les règles du jeu : 6 dresseurs du type du jour par étage, niveau 80 au 1er étage puis
   100 dès l'étage 56, rang 1 à 5 de l'étage 60 à 80, puis +4 % de stats à chaque étage ; tous les 5 étages, les bonbons et un soin
   de toute l'équipe ; entre deux, les PV restent d'un combat à l'autre. Il donne les 6 Pokémon qui montent le plus haut,
   l'étage atteint en moyenne, tes chances de passer chaque étage et les bonbons gagnés par course, et compare avec ton
   équipe actuelle de la Fabrique. Compte 5 à 10 secondes sur ordinateur.
-- **🧁 Boss des Pokéblocs** : choisis le **boss et le goût du jour** (le week-end : tous les goûts). Le calcul reprend celui du jeu :
+- **🧁 Boss des Pokéblocs** : choisis le **boss et le goût du jour** (le week-end : tous les goûts) ; eux aussi sont repris du programme du jour du jeu quand il est là. Le calcul reprend celui du jeu :
   150 secondes, chaque Pokémon frappe environ toutes les 1,1 s avec son attaque la plus forte contre le boss, plus une
   attaque spéciale (×3) toutes les 12 s, et le boss frappe toutes les 5 s. Il donne les 10 Pokémon qui amènent le boss le plus
   loin, le palier atteint, les Pokéblocs gagnés et la part des dégâts de chacun, et compare avec ton équipe actuelle.
@@ -163,9 +177,36 @@ de l'équipe du mode, retire les anciens Pokémon et touche les nouveaux dans l'
 laisse pas changer l'équipe pendant une course de la Fabrique, ni celle du boss une fois qu'il a été affronté dans la journée :
 un bandeau le dit, et rien n'est placé. Un Pokémon en pension ou au Souterrain ne peut pas être placé : reprends-le d'abord.
 
+### Raid Méga légendaire
+
+Onglet **🎪 Événements**, **💎 Raid Méga**. D'après le code du jeu (v0.6.35) :
+
+- chaque **mardi** (heure de Paris), pendant 24 h, une Méga légendaire, la même pour tous les joueurs, parmi 8 :
+  Méga-Mewtwo X et Y, Méga-Latias, Méga-Latios, Primo-Kyogre, Primo-Groudon, Méga-Rayquaza, Méga-Diancie ;
+- il faut avoir **gagné la Ligue de Kalos** et **posséder le Pokémon d'origine** (Mewtwo pour Méga-Mewtwo X…) ;
+- les étapes, dans l'ordre : sa **capture** (le combat se joue comme une **Élite I**, puis une Ball à 1 % par victoire),
+  puis **Élite I à V**, une fois chacune (récompenses : 2 Gemmes suprêmes, 2 Gemmes suprêmes, son cadre, 2 Gemmes suprêmes,
+  2 Gemmes suprêmes), puis sa **capture chromatique**, qui se joue comme une **Élite V** ; ce qui n'est pas fini attend son retour ;
+- niveau 100, un rang de plus par palier, statuts réduits, essais illimités ; **1 légendaire et 1 Méga** au plus par équipe,
+  et un Pokémon prêté par un ami possible.
+
+La section montre **la Méga de la semaine** (« En ce moment » le mardi, sinon la date du prochain mardi), lue dans le
+programme du jour que le jeu garde dans ton navigateur, puis les 8 raids avec, pour chacun, une frise de tes étapes
+(● capture, I à V, ✦ chromatique ; en vert ce qui est fait, en bleu la prochaine étape) lue dans ta sauvegarde.
+Touche un raid pour l'ouvrir : **⚡ Meilleure équipe : …** choisit la Méga et l'étape dans l'onglet Légendaires et lance le
+calcul ; **📊 Toutes les étapes** calcule les 5 paliers d'un coup. Dans la liste des légendaires, le groupe **💎 Raid Méga**
+montre aussi la prochaine étape de chaque Méga, et la difficulté s'affiche « Capture · Élite I » et « Élite V · capture ✨ ».
+
+**🎮 Mettre dans le jeu** ouvre l'onglet **Raids**, puis la bannière du **Raid Méga légendaire**, et place l'équipe sans lancer
+le combat. Le jeu ne prépare que l'équipe de la Méga de la semaine (ou de la prochaine) : pour une autre Méga, le bandeau le dit
+et rien n'est placé.
+
+Limite : le programme du jour n'existe que si le jeu l'a déjà chargé dans ce navigateur (ouvre l'onglet Raids du jeu une fois) ;
+sans lui, la Méga de la semaine ne s'affiche pas, mais tout le reste marche.
+
 ### Arceus (world boss)
 
-Section 7 du calculateur. Arceus a deux temps :
+Onglet **🎪 Événements**, **🌌 Arceus**. Arceus a deux temps :
 
 - **🛡️ L'attaque du bouclier** (3 jours, tous les joueurs ensemble) : chaque jour, 3 attaques de 6 Pokémon du PC, et un Pokémon
   n'attaque qu'une fois par jour. Il n'y a **pas de combat** : d'après le code du jeu, chaque Pokémon fait sa puissance × la
@@ -187,7 +228,7 @@ Section 7 du calculateur. Arceus a deux temps :
 
 ### Pokédex chromatique
 
-La section **7. Pokédex chromatique** montre, pour chaque région : combien de chromatiques différents tu as attrapés,
+**✨ Pokédex chromatique** (onglet Outils) montre, pour chaque région : combien de chromatiques différents tu as attrapés,
 le **bonus de stats** que ça donne à tous tes Pokémon chromatiques de cette région (+2 % par tranche de 10 % du Pokédex,
 jusqu'à +20 %), **combien il en manque pour le palier suivant**, et combien de tes chromatiques en profitent (dont ceux de ta
 meilleure équipe). Un conseil indique la région la plus rentable. **Voir les … qui manquent** liste les espèces à attraper en
@@ -195,7 +236,7 @@ chromatique, les plus faciles d'abord, avec où les trouver.
 
 ### Qui monter en priorité
 
-La section **5. Qui monter en priorité** répond à « quel Pokémon améliorer d'abord pour gagner plus souvent contre ce légendaire ? ».
+**🚀 Qui monter** (onglet Progresser) répond à « quel Pokémon améliorer d'abord pour gagner plus souvent contre ce légendaire ? ».
 Touche **🚀 Trouver qui monter en priorité** après avoir choisi le légendaire et l'Élite. Le calcul :
 
 - part de ta meilleure équipe (celle affichée en 3, ou il la cherche d'abord) ;
@@ -257,7 +298,7 @@ Le calculateur en tient compte : dans « 2. Difficulté et options », la case *
 
 ### Mettre une équipe dans le jeu
 
-Sous chaque équipe proposée (et dans « Tester ta propre équipe »), le bouton **🎮 Mettre cette équipe dans le jeu**
+Sous chaque équipe proposée (et dans « Tester une équipe »), le bouton **🎮 Mettre cette équipe dans le jeu**
 la place dans l'équipe du légendaire, dans le jeu, à ta place :
 
 1. Le calculateur se ferme et l'addon ouvre tout seul la carte du jeu, la région puis la zone du légendaire
@@ -285,7 +326,7 @@ Ce que tu peux faire ensuite :
 - **Réglages** : par défaut, les niveaux sont ceux de ta boîte. « Tous niveau 100 » sert à savoir quels Pokémon valent la peine d'être montés.
   Les Pokémon en pension ou au Souterrain sont marqués 🏠 ou ⛏️ : il faudra les reprendre avant le combat.
 - **« Revérifier sur 3 000 combats »** donne un % plus précis. Les 3 équipes sont déjà vérifiées sur 600 combats (± 4 points environ).
-- **« Tester ta propre équipe »** : ajoute des Pokémon avec le bouton ＋ du tableau « Ma boîte », ou charge l'équipe de ta sauvegarde.
+- **« Tester une équipe »** : ajoute des Pokémon avec le bouton ＋ du tableau « Ma boîte », ou charge l'équipe de ta sauvegarde.
 - **« Ma boîte »** : touche un titre de colonne pour trier. « Contre ce boss » note chaque Pokémon seul contre le boss (100 = le meilleur de ta boîte).
   Sur téléphone, fais glisser le tableau sur le côté pour voir toutes les stats : le nom du Pokémon reste affiché.
 

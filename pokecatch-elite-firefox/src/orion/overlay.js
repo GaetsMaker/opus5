@@ -118,6 +118,8 @@
         // the Pokémon lent by friends, read on this page (game-team.js, PCELend)
         readLend() { return ls.get('pce-lend'); },
         onLendChange(cb) { document.addEventListener('pce-lend', () => cb(ls.get('pce-lend'))); },
+        // the game's schedule of the day (the Méga of the week, the Fabrique's type, the Pokéblocs boss)
+        readDay() { return ls.get('pokecatch.dayfile'); },
         createRunner,
         version: A.version,
         flavor: A.flavor,
@@ -140,8 +142,8 @@
         const b = e.target.closest('[data-fab]');
         if (b) setFab(b.dataset.fab);
       });
-      const main = root.querySelector('.pce-main');
-      if (main) main.insertBefore(set, root.querySelector('#foot'));
+      const box = root.querySelector('[data-panel="box"]');
+      if (box) { set.className = 'fab-set small'; box.append(set); } else root.querySelector('.pce-main')?.insertBefore(set, root.querySelector('#foot'));
     })();
     try { await opening; } finally { opening = null; }
   }

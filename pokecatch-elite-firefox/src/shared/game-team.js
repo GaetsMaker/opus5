@@ -24,7 +24,14 @@ globalThis.PCEGameTeam = (() => {
     // there only once the shield has fallen, until Arceus is caught
     wb: { card: '[data-wb-go]', root: '.wb-view', team: '[data-wbz-team]', de: 'de capture d’<b>Arceus</b>', go: 'Ouverture du <b>world boss</b> (onglet Raids)…', pour: 'pour capturer <b>Arceus</b>',
       la: 'le world boss (onglet Raids)', busy: 'Arceus n’est pas capturable en ce moment : le jeu ne montre son équipe de capture qu’après la chute du bouclier, jusqu’à sa capture.' },
+    // the Raid Méga légendaire: its banner on the Raids tab opens its page, with the team of this week's Méga (key
+    // zone:<id>, the same for every step); the team of another Méga cannot be set there
+    mega: { card: '[data-raid-drawer="mega"]', root: '.mr-pn', team: (job) => `[data-mr-team="${CSS.escape(String(job.zoneId))}"]`,
+      de: (job) => `du <b>Raid Méga</b> (${esc(job.boss)})`, go: 'Ouverture du <b>Raid Méga légendaire</b> (onglet Raids)…', pour: (job) => `pour le <b>Raid Méga</b> (${esc(job.boss)})`,
+      la: 'le Raid Méga légendaire (onglet Raids)',
+      busy: (job) => `Le Raid Méga ouvert dans le jeu n’est pas celui de ${esc(job.boss)} : le jeu ne laisse préparer que l’équipe de la Méga de la semaine (ou de la prochaine).` },
   };
+  const evText = (v, job) => (typeof v === 'function' ? v(job) : v);
   const seen = (el) => !!el && el.getClientRects().length > 0;
 
   // ---------- the banner ----------
@@ -216,7 +223,7 @@ globalThis.PCEGameTeam = (() => {
   function teamButton(job) {
     const ev = EVENTS[job.kind];
     if (ev) {
-      const all = [...document.querySelectorAll(ev.team)].filter((b) => !b.disabled);
+      const all = [...document.querySelectorAll(evText(ev.team, job))].filter((b) => !b.disabled);
       return all.find(seen) || null;
     }
     const id = CSS.escape(String(job.zoneId));
@@ -286,8 +293,8 @@ globalThis.PCEGameTeam = (() => {
     current = me;
     const ev = EVENTS[job.kind];
     const label = `<b>${esc(job.boss)}</b>${job.tier ? ` (${esc(job.tier)})` : ''}`;
-    const de = ev ? ev.de : `de ${label}`;
-    const pour = ev ? ev.pour : `pour ${label}`;
+    const de = ev ? evText(ev.de, job) : `de ${label}`;
+    const pour = ev ? evText(ev.pour, job) : `pour ${label}`;
     banner(`Préparation de l’équipe ${de}…`, { busy: true, cancel: true, top: true });
     try {
       // the window of another team may be open: it is closed first
@@ -305,7 +312,7 @@ globalThis.PCEGameTeam = (() => {
       }
       // the mode's page is open but the game does not let its team change now
       if (!btn && ev && seen(document.querySelector(ev.root))) {
-        banner(`${ev.busy} L’équipe n’a pas été placée.`, { autoHide: 12000, top: true });
+        banner(`${evText(ev.busy, job)} L’équipe n’a pas été placée.`, { autoHide: 12000, top: true });
         return { ok: false };
       }
       if (!btn && ev) {
