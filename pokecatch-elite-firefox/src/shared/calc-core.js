@@ -28,17 +28,17 @@ function template(mode) {
   return `<div class="pce${overlay ? ' overlay' : ''}">
   <header class="pce-h">
     <div class="pce-top">
-      <h1>🧮 <span class="long">Calculateur </span>Élite</h1>
+      <h1><i class="it it-vs-recorder"></i><span class="long">Calculateur </span>Élite</h1>
       <span id="save-pill" class="pill">Chargement…</span>
       <span id="data-pill" class="pill muted"></span>
       <span class="sp"></span>
-      ${overlay ? '<button type="button" id="reread" class="hb" title="Relire ma boîte dans le jeu">🔄</button><button type="button" id="close" class="hb" title="Fermer">✕</button>' : ''}
+      ${overlay ? '<button type="button" id="reread" class="hb" title="Relire ma boîte dans le jeu"><i class="it it-box-link"></i></button><button type="button" id="close" class="hb" title="Fermer">✕</button>' : ''}
     </div>
     <nav id="tabs" class="tabs" hidden>
-      <button type="button" data-tab="leg"><i>⚔️</i><span>Légendaires</span></button>
-      <button type="button" data-tab="prog"><i>📈</i><span>Progresser</span></button>
-      <button type="button" data-tab="ev"><i>🎪</i><span>Événements</span></button>
-      <button type="button" data-tab="tools"><i>🧰</i><span>Outils</span></button>
+      <button type="button" data-tab="leg"><i class="it it-master-ball"></i><span>Légendaires</span></button>
+      <button type="button" data-tab="prog"><i class="it it-rare-candy"></i><span>Progresser</span></button>
+      <button type="button" data-tab="ev"><i class="it it-premier-ball"></i><span>Événements</span></button>
+      <button type="button" data-tab="tools"><i class="it it-explorer-kit"></i><span>Outils</span></button>
     </nav>
   </header>
   <div class="pce-main">
@@ -48,9 +48,9 @@ function template(mode) {
     <section id="nosave" class="card warn" hidden>
       <h2>Il me faut ta sauvegarde</h2>
       ${overlay
-        ? `<p>Je ne trouve pas encore ta sauvegarde sur cette page. Lance ta partie, attends quelques secondes, puis touche <b>🔄</b> en haut.</p>`
+        ? `<p>Je ne trouve pas encore ta sauvegarde sur cette page. Lance ta partie, attends quelques secondes, puis touche <i class="it it-box-link"></i> en haut.</p>`
         : `<ol><li>Ouvre le jeu (<b>pokecatch-online.app</b>) dans ce navigateur et lance ta partie.</li>
-          <li>Clique sur le bouton <b>🧮</b> en bas à gauche de la page du jeu.</li></ol>
+          <li>Clique sur le bouton <i class="it it-vs-recorder"></i> en bas à gauche de la page du jeu.</li></ol>
           <p>Ta boîte arrive ici toute seule, et elle se met à jour pendant que tu joues.</p>`}
       <p class="small muted">Ta sauvegarde reste dans ton navigateur : rien n'est envoyé sur Internet.</p>
       <details>
@@ -64,7 +64,7 @@ function template(mode) {
     </section>
 
     <div id="app" hidden>
-      <!-- ⚔️ Légendaires: choose, set, compute -->
+      <!-- Légendaires: choose, set, compute -->
       <div class="pane" data-pane="leg">
         <section class="card">
           <div class="card-h"><h2>Légendaire</h2><label class="check small"><input type="checkbox" id="only-unl"> Débloqués seulement</label></div>
@@ -78,7 +78,7 @@ function template(mode) {
           <div id="tiers" class="seg"></div>
           <div id="boss-info" class="info"></div>
           <details id="opts" class="opts">
-            <summary>⚙️ Options du calcul <span id="opts-sum" class="muted"></span></summary>
+            <summary><i class="it it-up-grade"></i>Options du calcul <span id="opts-sum" class="muted"></span></summary>
             <div class="row">
               <label>Niveaux :
                 <select id="lv-mode">
@@ -95,30 +95,30 @@ function template(mode) {
 
         <section class="card">
           <h2>Meilleures équipes avec ta boîte</h2>
-          <button id="go" class="big" type="button">⚡ Calculer les meilleures équipes</button>
+          <button id="go" class="big" type="button"><i class="it it-thunder-stone"></i>Calculer les meilleures équipes</button>
           <div class="row btns">
-            <button id="go-tiers" type="button">📊 Toutes les Élites de ce légendaire</button>
-            <button id="go-all" type="button">🌍 Tous mes légendaires d’un coup</button>
+            <button id="go-tiers" type="button"><i class="it it-medal-gold"></i>Toutes les Élites de ce légendaire</button>
+            <button id="go-all" type="button"><i class="it it-town-map"></i>Tous mes légendaires d’un coup</button>
           </div>
           ${prog('progress')}
           <div id="results"></div>
         </section>
       </div>
 
-      <!-- 📈 Progresser: who to raise, the ideal team, the Pokémon to fetch -->
+      <!-- Progresser: who to raise, the ideal team, the Pokémon to fetch -->
       <div class="pane" data-pane="prog">
         <div id="ctx-prog" class="ctx"></div>
         <div class="subnav" data-sub="prog">
-          <button type="button" data-subtab="up">🚀 Qui monter</button>
-          <button type="button" data-subtab="dream">🌟 Équipe idéale</button>
+          <button type="button" data-subtab="up"><i class="it it-rare-candy"></i>Qui monter</button>
+          <button type="button" data-subtab="dream"><i class="it it-kings-rock"></i>Équipe idéale</button>
         </div>
         <section class="card panel" data-panel="up">
           <h2>Qui monter en priorité</h2>
           ${how('up-intro')}
-          <button id="go-up" class="big" type="button">🚀 Trouver qui monter en priorité</button>
+          <button id="go-up" class="big" type="button"><i class="it it-rare-candy"></i>Trouver qui monter en priorité</button>
           <div class="row lad-pick">
             <label>Ou un Pokémon précis : <select id="lad-sel"></select></label>
-            <button id="go-lad" type="button">📈 Rang par rang</button>
+            <button id="go-lad" type="button"><i class="it it-rare-candy"></i>Rang par rang</button>
           </div>
           ${prog('up-progress')}
           <div id="up-out"></div>
@@ -135,13 +135,13 @@ function template(mode) {
               <option value="0">non</option>
             </select></label>
           </div>
-          <button id="go-dream" class="big" type="button">🌟 Trouver l’équipe idéale</button>
+          <button id="go-dream" class="big" type="button"><i class="it it-kings-rock"></i>Trouver l’équipe idéale</button>
           ${prog('dr-progress')}
           <div id="dr-out"></div>
-          <h3 class="sub">🎯 Les Pokémon à aller chercher</h3>
+          <h3 class="sub"><i class="it it-ultra-ball"></i>Les Pokémon à aller chercher</h3>
           ${how('ms-intro')}
           <div class="row dr-opts">
-            <button id="go-miss" type="button">🎯 Quels Pokémon aller chercher</button>
+            <button id="go-miss" type="button"><i class="it it-ultra-ball"></i>Quels Pokémon aller chercher</button>
             <label>Rang supposé : <select id="ms-rank"></select></label>
           </div>
           ${prog('ms-progress')}
@@ -149,13 +149,13 @@ function template(mode) {
         </section>
       </div>
 
-      <!-- 🎪 Événements: Raid Méga légendaire, Arceus, Fabrique de bonbons, boss des Pokéblocs -->
+      <!-- Événements: Raid Méga légendaire, Arceus, Fabrique de bonbons, boss des Pokéblocs -->
       <div class="pane" data-pane="ev">
         <div class="subnav" data-sub="ev">
-          <button type="button" data-subtab="mega">💎 Raid Méga</button>
-          <button type="button" data-subtab="wb">🌌 Arceus</button>
-          <button type="button" data-subtab="cr">🍬 Fabrique</button>
-          <button type="button" data-subtab="bl">🧁 Pokéblocs</button>
+          <button type="button" data-subtab="mega"><i class="it it-nav-mega"></i>Raid Méga</button>
+          <button type="button" data-subtab="wb"><i class="it it-dawn-stone"></i>Arceus</button>
+          <button type="button" data-subtab="cr"><i class="it it-exp-candy-m"></i>Fabrique</button>
+          <button type="button" data-subtab="bl"><i class="it it-berry-oran"></i>Pokéblocs</button>
         </div>
         <section class="card panel" data-panel="mega" id="mega">
           <h2>Raid Méga légendaire</h2>
@@ -165,13 +165,13 @@ function template(mode) {
         </section>
         <section class="card panel" data-panel="wb" id="wb">
           <h2>Arceus (world boss)</h2>
-          <h3 class="sub">🛡️ Attaque du bouclier</h3>
+          <h3 class="sub"><i class="it it-protector"></i>Attaque du bouclier</h3>
           ${how('wb-intro')}
           <div class="row dr-opts"><label>Bonus du jour : <select id="wb-boost"><option value="1">aucun</option><option value="1.5">× 1,5</option><option value="2">× 2</option></select></label></div>
           <div id="wb-out"></div>
-          <h3 class="sub">🎯 Capture d’Arceus</h3>
+          <h3 class="sub"><i class="it it-master-ball"></i>Capture d’Arceus</h3>
           ${how('wb-cap-intro')}
-          <button id="go-wb" class="big" type="button">🎯 Meilleure équipe pour capturer Arceus</button>
+          <button id="go-wb" class="big" type="button"><i class="it it-master-ball"></i>Meilleure équipe pour capturer Arceus</button>
         </section>
         <section class="card panel" data-panel="cr">
           <h2>Fabrique de bonbons</h2>
@@ -179,7 +179,7 @@ function template(mode) {
           <div class="row dr-opts">
             <label>Type du jour : <select id="cr-type"></select></label>
           </div>
-          <button id="go-cr" class="big" type="button">🍬 Meilleure équipe pour la Fabrique</button>
+          <button id="go-cr" class="big" type="button"><i class="it it-exp-candy-m"></i>Meilleure équipe pour la Fabrique</button>
           ${prog('cr-progress')}
           <div id="cr-out"></div>
         </section>
@@ -190,18 +190,18 @@ function template(mode) {
             <label>Boss du jour : <select id="bl-boss"></select></label>
             <label>Goût du jour : <select id="bl-taste"></select></label>
           </div>
-          <button id="go-bl" class="big" type="button">🧁 Meilleure équipe contre le boss</button>
+          <button id="go-bl" class="big" type="button"><i class="it it-berry-oran"></i>Meilleure équipe contre le boss</button>
           ${prog('bl-progress')}
           <div id="bl-out"></div>
         </section>
       </div>
 
-      <!-- 🧰 Outils: the box, a team of your own, the shiny Pokédex -->
+      <!-- Outils: the box, a team of your own, the shiny Pokédex -->
       <div class="pane" data-pane="tools">
         <div class="subnav" data-sub="tools">
-          <button type="button" data-subtab="box">📦 Ma boîte</button>
-          <button type="button" data-subtab="custom">🧪 Tester une équipe</button>
-          <button type="button" data-subtab="sd">✨ Pokédex chromatique</button>
+          <button type="button" data-subtab="box"><i class="it it-pokecenter"></i>Ma boîte</button>
+          <button type="button" data-subtab="custom"><i class="it it-silph-scope"></i>Tester une équipe</button>
+          <button type="button" data-subtab="sd"><i class="it it-shiny-charm"></i>Pokédex chromatique</button>
         </div>
         <section class="card panel" data-panel="box">
           <h2>Ma boîte <span id="box-count" class="muted"></span></h2>
@@ -222,8 +222,8 @@ function template(mode) {
           <div class="row btns">
             <button id="load-team" type="button">Charger mon équipe du jeu</button>
             <button id="clear-team" class="ghost" type="button">Vider</button>
-            <button id="sim" class="primary" type="button">▶️ Simuler 1 000 combats</button>
-            <button id="apply-custom" type="button" class="game" hidden>🎮 Mettre dans le jeu</button>
+            <button id="sim" class="primary" type="button"><i class="it it-vs-recorder"></i>Simuler 1 000 combats</button>
+            <button id="apply-custom" type="button" class="game" hidden><i class="it it-link-cable"></i>Mettre dans le jeu</button>
           </div>
           <div id="sim-out"></div>
         </section>
@@ -262,9 +262,13 @@ async function start(env) {
   try {
     const TIER_FR = ['Normal', 'Élite I', 'Élite II', 'Élite III', 'Élite IV', 'Élite V', 'Élite ✦ chromatique'];
     const REGION_FR = { kanto: 'Kanto', johto: 'Johto', hoenn: 'Hoenn', sinnoh: 'Sinnoh', unova: 'Unys', kalos: 'Kalos' };
-    const WEATHER_FR = { rain: '🌧️ Pluie', storm: '⛈️ Orage', sun: '☀️ Grand soleil', sand: '🏜️ Tempête de sable', snow: '❄️ Neige', ash: '🌋 Cendres', fog: '🌫️ Brouillard', blizzard: '🌨️ Blizzard', breeze: '🍃 Brise', gale: '🌪️ Bourrasque' };
-    const TIME_FR = { night: '🌙 Nuit', day: '🌞 Jour' };
-    const MOON_FR = { full: '🌕 Pleine lune', new: '🌑 Nouvelle lune' };
+    // the boss's weather, time and moon: the game's item that goes with it, and the name
+    const WEATHER_FR = { rain: ['damp-rock', 'Pluie'], storm: ['thunder-stone', 'Orage'], sun: ['sun-stone', 'Grand soleil'], sand: ['oval-stone', 'Tempête de sable'],
+      snow: ['ice-stone', 'Neige'], ash: ['magmarizer', 'Cendres'], fog: ['reaper-cloth', 'Brouillard'], blizzard: ['ice-stone', 'Blizzard'],
+      breeze: ['leaf-stone', 'Brise'], gale: ['razor-fang', 'Bourrasque'] };
+    const TIME_FR = { night: ['moon-stone', 'Nuit'], day: ['sun-stone', 'Jour'] };
+    const MOON_FR = { full: ['moon-stone', 'Pleine lune'], new: ['dusk-stone', 'Nouvelle lune'] };
+    const envHtml = (b) => [WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).map(([k, l]) => `<span class="nw"><i class="it it-${k}"></i>${esc(l)}</span>`).join(' · ');
     const STAT_FR = { hp: 'PV', atk: 'Atq', def: 'Déf', spa: 'Atq Spé', spd: 'Déf Spé', spe: 'Vit' };
     const STATS = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
 
@@ -390,7 +394,7 @@ async function start(env) {
     }
     await call({ type: 'init', data: DATA });
 
-    // ---------- what the calculator tells the page around it (the 🧮 button, the tab's title) ----------
+    // ---------- what the calculator tells the page around it (the calculator button, the tab's title) ----------
     const activity = (state) => { try { if (env.onActivity) env.onActivity(state); } catch { /* nothing to show */ } };
 
     // ---------- results kept between visits: IndexedDB of this page (never the game's own storage) ----------
@@ -563,7 +567,7 @@ async function start(env) {
     // the legendaries with an Élite, and Arceus, the world boss: no Élite, but a capture fight in Normal (Événements, Arceus)
     const BOSSES = DATA.bosses.filter((b) => !b.noElite || b.wb);
     const groupOf = (b) => (b.mega ? 'mega' : b.region);
-    const GROUPS = [['all', 'Tous'], ...Object.entries(REGION_FR).filter(([k]) => BOSSES.some((b) => groupOf(b) === k)), ['mega', '💎 Raid Méga']];
+    const GROUPS = [['all', 'Tous'], ...Object.entries(REGION_FR).filter(([k]) => BOSSES.some((b) => groupOf(b) === k)), ['mega', '<i class="it it-nav-mega"></i>Raid Méga']]; // labels: HTML (constants)
     const currentBoss = () => BOSSES.find((b) => b.key === pref.boss) || BOSSES.find((b) => b.key === '150:150') || BOSSES[0];
     const unlocked = (b) => !SAVE || (b.wb ? leagueWon('sinnoh') : engine.isBossEliteUnlocked(b, SAVE));
     const eliteRec = (b) => SAVE?.elite?.[b.zoneId] || null;
@@ -571,23 +575,24 @@ async function start(env) {
     const doneTier = (b) => { if (b.wb) return 0; const e = eliteRec(b); return e ? +((e.r ? e.r.t : e.t) || 0) : 0; };
     // a Méga raid has no normal mode: its capture is fought like an Élite I, its shiny capture like an Élite V
     const tiersOf = (b) => (b.wb ? [0] : b.mega ? [1, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 5, ...(b.chromaKnobs && C.ELITE?.CHROMA?.ON ? [6] : [])]);
-    const tierName = (b, t) => (b?.mega && t === 1 ? 'Capture · Élite I' : b?.mega && t === 5 ? 'Élite V · capture ✨' : TIER_FR[t]);
+    const tierName = (b, t) => (b?.mega && t === 1 ? 'Capture · Élite I' : b?.mega && t === 5 ? 'Élite V · capture ✦' : TIER_FR[t]);
     const zoneLv = (b, tier) => (tier ? C.MAX_LEVEL : b.level);
 
     function renderBosses() {
-      $('#regions').innerHTML = GROUPS.map(([k, l]) => `<button type="button" data-k="${k}" class="${pref.region === k ? 'on' : ''}">${esc(l)}</button>`).join('');
+      $('#regions').innerHTML = GROUPS.map(([k, l]) => `<button type="button" data-k="${k}" class="${pref.region === k ? 'on' : ''}">${l}</button>`).join('');
       const q = pref.bossQ.trim().toLowerCase();
       const list = BOSSES.filter((b) => (pref.region === 'all' || groupOf(b) === pref.region)
         && (!pref.onlyUnl || !SAVE || unlocked(b) || b.key === pref.boss)
         && (!q || nameOf(b.foeId).toLowerCase().includes(q)));
       $('#bosses').innerHTML = list.map((b) => {
         const t = doneTier(b);
-        const bits = [b.mega ? 'Raid Méga légendaire' : b.wb ? 'World boss' : REGION_FR[b.region], WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).join(' · ');
-        const status = b.wb ? (unlocked(b) ? 'capture après la chute du bouclier' : '🔒 gagne la Ligue de Sinnoh')
-          : b.mega ? (unlocked(b) ? megaStatus(b) : '🔒 gagne la Ligue de Kalos')
-          : !unlocked(b) ? '🔒 pas débloqué en Élite' : t ? `✓ ${TIER_FR[Math.min(t, 6)]} réussie` : 'pas encore battu en Élite';
+        const env = envHtml(b);
+        const bits = esc(b.mega ? 'Raid Méga légendaire' : b.wb ? 'World boss' : REGION_FR[b.region]) + (env ? ' · ' + env : '');
+        const status = b.wb ? (unlocked(b) ? 'capture après la chute du bouclier' : '<i class="it it-padlock"></i>gagne la Ligue de Sinnoh')
+          : b.mega ? (unlocked(b) ? megaStatus(b) : '<i class="it it-padlock"></i>gagne la Ligue de Kalos')
+          : !unlocked(b) ? '<i class="it it-padlock"></i>pas débloqué en Élite' : t ? `✓ ${TIER_FR[Math.min(t, 6)]} réussie` : 'pas encore battu en Élite';
         return `<button type="button" class="boss${b.key === pref.boss ? ' on' : ''}${unlocked(b) ? '' : ' locked'}" data-key="${esc(b.key)}">${spr(b.foeId, 40)}
-          <span><b>${esc(nameOf(b.foeId))}</b><span class="small muted">${esc(bits)}<br>${esc(status)}</span></span></button>`;
+          <span><b>${esc(nameOf(b.foeId))}</b><span class="small muted">${bits}<br>${status}</span></span></button>`;
       }).join('') || '<p class="muted">Aucun légendaire ne correspond.</p>';
     }
 
@@ -595,12 +600,12 @@ async function start(env) {
       const b = currentBoss();
       if (!tiersOf(b).includes(pref.tier)) pref.tier = tiersOf(b).includes(5) ? 5 : tiersOf(b)[0];
       $('#tiers').innerHTML = tiersOf(b).map((t) => `<button type="button" data-t="${t}" class="${t === pref.tier ? 'on' : ''}">${tierName(b, t)}</button>`).join('');
-      const envTxt = [WEATHER_FR[b.weather], TIME_FR[b.when], MOON_FR[b.moon]].filter(Boolean).join(' · ') || 'pas de météo particulière';
+      const envTxt = envHtml(b) || 'pas de météo particulière';
       const t = doneTier(b);
       if (b.mega) {
         const st = megaState(b);
-        $('#boss-info').innerHTML = `${spr(b.foeId, 28)} <b>${esc(nameOf(b.foeId))}</b> · Raid Méga légendaire (le mardi) · ${esc(envTxt)}
-          ${unlocked(b) ? `· prochaine étape : <b>${esc(st.next ? st.next.label : 'tout est fait')}</b>` : '· 🔒 gagne la Ligue de Kalos'}
+        $('#boss-info').innerHTML = `${spr(b.foeId, 28)} <b>${esc(nameOf(b.foeId))}</b> · Raid Méga légendaire (le mardi) · ${envTxt}
+          ${unlocked(b) ? `· prochaine étape : <b>${esc(st.next ? st.next.label : 'tout est fait')}</b>` : '· <i class="it it-padlock"></i>gagne la Ligue de Kalos'}
           <div class="small muted">Niveau 100, un rang de plus par palier, statuts réduits, essais illimités. La capture se joue comme l’Élite I,
           la capture chromatique comme l’Élite V (1 % par Ball, une Ball par victoire). 1 légendaire et 1 Méga au plus, un Pokémon prêté possible.</div>`;
         return;
@@ -610,8 +615,8 @@ async function start(env) {
           <div class="small muted">Le combat de capture, après la chute du bouclier : mode normal, niveau 100, sans Pokémon prêté. Chaque victoire lance une Ball (1 % de chance). L’aura d’Arceus grandit avec le niveau et le rang de ton équipe (sauf pour les chromatiques). Pour les attaques du bouclier : onglet Événements, Arceus.</div>`;
         return;
       }
-      $('#boss-info').innerHTML = `${spr(b.foeId, 28)} <b>${esc(nameOf(b.foeId))}</b> · ${esc(b.mega ? 'Raid Méga du mardi' : REGION_FR[b.region])} · ${esc(envTxt)}
-        · ${unlocked(b) ? (t ? `déjà réussi jusqu’en <b>${TIER_FR[Math.min(t, 6)]}</b>` : 'pas encore battu en Élite') : '🔒 pas encore débloqué en Élite'}
+      $('#boss-info').innerHTML = `${spr(b.foeId, 28)} <b>${esc(nameOf(b.foeId))}</b> · ${esc(b.mega ? 'Raid Méga du mardi' : REGION_FR[b.region])} · ${envTxt}
+        · ${unlocked(b) ? (t ? `déjà réussi jusqu’en <b>${TIER_FR[Math.min(t, 6)]}</b>` : 'pas encore battu en Élite') : '<i class="it it-padlock"></i>pas encore débloqué en Élite'}
         <div class="small muted">${pref.tier ? `Règles de l’Élite : 1 légendaire ou fabuleux et 1 Méga au maximum, pas deux fois la même espèce. Les rangs au-dessus de ${TIER_FR[Math.min(pref.tier, 5)]} ne comptent que pour 1/10.` : 'Mode normal : l’aura du boss grandit avec le niveau et le rang de ton équipe (sauf pour les chromatiques).'}</div>`;
     }
 
@@ -665,8 +670,8 @@ async function start(env) {
       });
       return rows;
     }
-    const whereTag = (m) => (m._source === 'pension' ? '<span class="tag">🏠 pension</span>' : m._source === 'under' ? '<span class="tag">⛏️ Souterrain</span>'
-      : m.lent ? `<span class="tag lent">🤝 prêté par ${esc(m.lent.name || 'un ami')}</span>` : '') + (TEAM.has(m.uid) ? '<span class="tag">⚔️ équipe</span>' : '');
+    const whereTag = (m) => (m._source === 'pension' ? '<span class="tag"><i class="it it-mystery-egg"></i>pension</span>' : m._source === 'under' ? '<span class="tag"><i class="it it-explorer-kit"></i>Souterrain</span>'
+      : m.lent ? `<span class="tag lent"><i class="it it-friend-ball"></i>prêté par ${esc(m.lent.name || 'un ami')}</span>` : '') + (TEAM.has(m.uid) ? '<span class="tag"><i class="it it-poke-ball"></i>équipe</span>' : '');
     const kindTag = (m) => (isMega(m) ? '<span class="tag mega">Méga</span>' : '') + (isLegend(m) ? '<span class="tag leg">Légendaire</span>' : '');
     const rankTxt = (rank, eff) => (eff < rank ? `R${rank} <span class="small muted">(compte ${num(eff, 1)})</span>` : `R${rank}`);
 
@@ -707,7 +712,7 @@ async function start(env) {
       if (!away.length) return '';
       const one = (m) => `<b>${esc(nameOf(m.id))}</b> ${m._source === 'pension' ? 'est en pension' : 'est au Souterrain'}`;
       const many = away.length > 1;
-      return `<div class="tip">⚠️ ${away.map(one).join(', ')} : ${many ? 'reprends-les' : 'reprends-le'} d’abord dans le jeu, sinon ${many ? 'ils ne seront pas placés' : 'il ne sera pas placé'}. Pour ne chercher que dans le PC, décoche « Inclure les Pokémon en pension et au Souterrain » dans ⚙️ Options du calcul.</div>`;
+      return `<div class="tip"><i class="it it-electirizer"></i>${away.map(one).join(', ')} : ${many ? 'reprends-les' : 'reprends-le'} d’abord dans le jeu, sinon ${many ? 'ils ne seront pas placés' : 'il ne sera pas placé'}. Pour ne chercher que dans le PC, décoche « Inclure les Pokémon en pension et au Souterrain » dans <i class="it it-up-grade"></i>Options du calcul.</div>`;
     }
 
     function teamCard(r, i) {
@@ -725,14 +730,14 @@ async function start(env) {
       }).join('');
       const lentIn = r.mons.find((m) => m.lent);
       const own = last.ownBest != null ? ` Sans emprunt, ta meilleure équipe fait ${pc(last.ownBest)}.` : '';
-      const lendTip = lentIn ? `<div class="tip">🤝 <b>${esc(nameOf(lentIn.id))}</b> est prêté par ${esc(lentIn.lent.name || 'un ami')}.${own} Dans le jeu, il est pris jusqu’au lendemain dès qu’il te fait gagner (point d’amitié) : garde-le pour le combat le plus dur de ta journée.</div>` : '';
-      const tips = lendTip + (r.banTips || []).map((t) => `<div class="tip">💡 Dans le jeu, désactive l’attaque <b>${esc(moveFr(t.moveKey))}</b> de ${esc(nameOf(t.id))} : ${pc(t.afterWr)} de victoire (${t.deltaWr >= 0 ? '+' : ''}${num(t.deltaWr * 100, 1)} points).</div>`).join('');
+      const lendTip = lentIn ? `<div class="tip"><i class="it it-friend-ball"></i><b>${esc(nameOf(lentIn.id))}</b> est prêté par ${esc(lentIn.lent.name || 'un ami')}.${own} Dans le jeu, il est pris jusqu’au lendemain dès qu’il te fait gagner (point d’amitié) : garde-le pour le combat le plus dur de ta journée.</div>` : '';
+      const tips = lendTip + (r.banTips || []).map((t) => `<div class="tip"><i class="it it-sun-stone"></i>Dans le jeu, désactive l’attaque <b>${esc(moveFr(t.moveKey))}</b> de ${esc(nameOf(t.id))} : ${pc(t.afterWr)} de victoire (${t.deltaWr >= 0 ? '+' : ''}${num(t.deltaWr * 100, 1)} points).</div>`).join('');
       return `<div class="team" data-i="${i}"><div class="team-h"><b>Équipe ${i + 1}</b><span class="wr ${wrClass(s.winRate)}">${pc(s.winRate)}</span>
         <span class="small muted">de victoire (± ${num(s.margin95 * 100, 1)}) · ${line}</span></div>
         <div class="mems">${mems}</div>${tips}
         ${env.applyTeam ? awayNote(r.mons) : ''}
-        <div class="row">${env.applyTeam ? `<button type="button" class="game" data-apply="${i}">🎮 Mettre cette équipe dans le jeu</button>` : ''}
-        <button type="button" data-use="${i}">🧪 Copier dans « Tester une équipe »</button>
+        <div class="row">${env.applyTeam ? `<button type="button" class="game" data-apply="${i}"><i class="it it-link-cable"></i>Mettre cette équipe dans le jeu</button>` : ''}
+        <button type="button" data-use="${i}"><i class="it it-silph-scope"></i>Copier dans « Tester une équipe »</button>
         <button type="button" class="ghost" data-verify="${i}">Revérifier sur 3 000 combats</button><span class="small muted" data-vout="${i}"></span></div></div>`;
     }
 
@@ -769,14 +774,14 @@ async function start(env) {
         const b = bossByKey(sw.boss);
         const next = doneTier(b) + 1;
         const nextRow = sw.rows.find((r) => r.tier === next && r.status === 'done' && r.results?.length);
-        if (nextRow) advice.push(`👉 Prochaine Élite à battre : <b>${TIER_FR[next]}</b>, ${pc(nextRow.results[0].stats.winRate)} de victoire avec la meilleure équipe.`);
+        if (nextRow) advice.push(`<i class="it it-adventure-guide"></i>Prochaine Élite à battre : <b>${TIER_FR[next]}</b>, ${pc(nextRow.results[0].stats.winRate)} de victoire avec la meilleure équipe.`);
         else if (next > 5 && doneTier(b) >= 5) advice.push('✓ Tu as déjà réussi toutes les Élites de ce légendaire.');
         const good = done.filter((r) => winOf(r) >= 0.5).sort((x, y) => y.tier - x.tier)[0];
         if (good) advice.push(`La plus haute Élite où tu gagnes au moins une fois sur deux : <b>${TIER_FR[good.tier]}</b> (${pc(winOf(good))}).`);
         else if (sw.done && done.length) advice.push('Aucune Élite à 50 % de victoire ou plus avec ta boîte pour l’instant.');
       } else {
         const best = done.filter((r) => r.results?.length).sort((x, y) => winOf(y) - winOf(x))[0];
-        if (best) advice.push(`👉 Meilleur choix : <b>${esc(nameOf(bossByKey(best.boss).foeId))}</b> en <b>${TIER_FR[best.tier]}</b>, ${pc(winOf(best))} de victoire.`);
+        if (best) advice.push(`<i class="it it-adventure-guide"></i>Meilleur choix : <b>${esc(nameOf(bossByKey(best.boss).foeId))}</b> en <b>${TIER_FR[best.tier]}</b>, ${pc(winOf(best))} de victoire.`);
         const ok = done.filter((r) => winOf(r) >= 0.5).length;
         if (sw.done) advice.push(`${ok} légendaire${ok > 1 ? 's' : ''} sur ${done.length} à 50 % de victoire ou plus à leur prochaine Élite.`);
       }
@@ -785,13 +790,13 @@ async function start(env) {
         : 'Tous tes légendaires, à la prochaine Élite à battre';
       const notes = [];
       if (sw.kind === 'bosses') {
-        notes.push('Calcul rapide : une équipe par légendaire, vérifiée sur 200 combats (± 7 points). Touche « Voir », puis « ⚡ Calculer les meilleures équipes » pour un résultat précis.');
+        notes.push('Calcul rapide : une équipe par légendaire, vérifiée sur 200 combats (± 7 points). Touche « Voir », puis « <i class="it it-thunder-stone"></i>Calculer les meilleures équipes » pour un résultat précis.');
         if (sw.cleared) notes.push(sw.cleared > 1 ? `${sw.cleared} légendaires déjà réussis jusqu’en Élite V ne sont pas dans la liste.` : 'Un légendaire déjà réussi jusqu’en Élite V n’est pas dans la liste.');
       } else {
         notes.push('Chaque Élite : les 3 meilleures équipes, vérifiées sur 600 combats. Touche « Voir » pour les détails.');
       }
       if (sw.stopped) notes.push(`Calcul arrêté : ${done.length} sur ${sw.rows.length} calculés.`);
-      if (sw.done && staleOf(sw)) notes.unshift(`⚠️ Calculé ${sw.at ? agoTxt(sw.at) : 'plus tôt'} avec ta boîte d’avant : relance pour mettre à jour.`);
+      if (sw.done && staleOf(sw)) notes.unshift(`<i class="it it-electirizer"></i>Calculé ${sw.at ? agoTxt(sw.at) : 'plus tôt'} avec ta boîte d’avant : relance pour mettre à jour.`);
       return `<div class="sweep"><h3>${head}</h3>${advice.map((a) => `<div class="advice">${a}</div>`).join('')}
         <div class="table-wrap"><table><thead><tr><th class="l">${sw.kind === 'tiers' ? 'Élite' : 'Légendaire'}</th><th class="l">Meilleure équipe</th><th>Victoire</th><th></th></tr></thead>
         <tbody>${rows.map(tr).join('')}</tbody></table></div><p class="small muted">${notes.join(' ')}</p></div>`;
@@ -810,16 +815,16 @@ async function start(env) {
       }
       const b = bossByKey(last.boss);
       if (sw) html += `<h3 class="details-h">Détails : ${esc(nameOf(b.foeId))} en ${tierName(b, last.tier)}</h3>`;
-      if (staleOf(last)) html += `<p class="tip">⚠️ Calculé ${last.at ? agoTxt(last.at) : 'plus tôt'} avec ta boîte d’avant : tes Pokémon (ou ceux que tes amis te prêtent) ont changé depuis. Relance le calcul pour le mettre à jour.</p>`;
+      if (staleOf(last)) html += `<p class="tip"><i class="it it-electirizer"></i>Calculé ${last.at ? agoTxt(last.at) : 'plus tôt'} avec ta boîte d’avant : tes Pokémon (ou ceux que tes amis te prêtent) ont changé depuis. Relance le calcul pour le mettre à jour.</p>`;
       if (!last.results.length) {
         out.innerHTML = html + '<p class="err">Aucune équipe possible avec ta boîte pour ce boss (règles de l’Élite).</p>';
         return;
       }
       const how = last.quick
-        ? 'calcul rapide : la meilleure équipe, vérifiée sur 200 combats. Touche « ⚡ Calculer les meilleures équipes » pour 3 équipes vérifiées sur 600 combats.'
+        ? 'calcul rapide : la meilleure équipe, vérifiée sur 200 combats. Touche « <i class="it it-thunder-stone"></i>Calculer les meilleures équipes » pour 3 équipes vérifiées sur 600 combats.'
         : 'les 3 meilleures équipes trouvées, chacune vérifiée sur 600 combats.';
       const noLend = last.ownBest != null && !last.results.some((r) => r.mons.some((m) => m.lent))
-        ? '<p class="small muted">🤝 Aucun Pokémon prêté par tes amis ne fait mieux que ta boîte contre ce boss : ces équipes n’en prennent pas.</p>' : '';
+        ? '<p class="small muted"><i class="it it-friend-ball"></i>Aucun Pokémon prêté par tes amis ne fait mieux que ta boîte contre ce boss : ces équipes n’en prennent pas.</p>' : '';
       out.innerHTML = `${html}<p class="small muted">Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${tierName(b, last.tier)}</b> · calculé en ${num(last.ms / 1000, 1)} s · ${how}</p>${noLend}${last.results.map(teamCard).join('')}`;
     }
 
@@ -923,7 +928,7 @@ async function start(env) {
       const cap = zoneLv(b, tier);
       $('#up-intro').innerHTML = `Contre <b>${esc(nameOf(b.foeId))}</b> en <b>${TIER_FR[tier]}</b> : quel Pokémon rapporte le plus de % de victoire
         si tu le montes <b>au niveau ${cap}</b> (avec des bonbons) ou <b>d’un rang</b>. Chaque amélioration est essayée sur ta meilleure équipe,
-        et sur les Pokémon de ta boîte qui pourraient y entrer. « 📈 Rang par rang » détaille un Pokémon de son rang actuel au rang ${C.RANK_MAX},
+        et sur les Pokémon de ta boîte qui pourraient y entrer. « <i class="it it-rare-candy"></i>Rang par rang » détaille un Pokémon de son rang actuel au rang ${C.RANK_MAX},
         en cherchant à chaque étape la meilleure équipe. Toujours 1 légendaire et 1 Méga au plus par équipe.`;
       const u = upShown();
       $('#up-out').innerHTML = u ? upsHtml(u) : '';
@@ -946,10 +951,10 @@ async function start(env) {
         const m = byUid(x.uid) || { id: x.id };
         const what = x.kind === 'level' ? `Niveau ${x.from} → ${x.to}` : `Rang ${x.from} → ${x.to}`;
         const why = x.kind === 'level' ? 'avec des bonbons' : (u.tier && x.from >= Math.min(u.tier, 5) ? `ne compte que pour 1/10 en ${TIER_FR[u.tier]}` : '');
-        const where = (x.inTeam ? '<span class="tag">⚔️ dans l’équipe</span>' : `<span class="tag">entre à la place de ${esc(nameAt(x.replaces))}</span>`)
+        const where = (x.inTeam ? '<span class="tag"><i class="it it-poke-ball"></i>dans l’équipe</span>' : `<span class="tag">entre à la place de ${esc(nameAt(x.replaces))}</span>`)
           + (m._source ? whereTag(m) : '');
         const already = x.plainGain && clear(x.plainGain)
-          ? `<div class="small">💡 Même sans l’améliorer, il fait déjà mieux que ${esc(nameAt(x.replaces))} : ${lose
+          ? `<div class="small"><i class="it it-sun-stone"></i>Même sans l’améliorer, il fait déjà mieux que ${esc(nameAt(x.replaces))} : ${lose
             ? `le boss garde ${num(x.plainGain.dHp * 100, 1)} % de PV en moins` : `+${num(x.plainGain.dWin * 100, 1)} pt${x.plainGain.dWin >= 0.02 ? 's' : ''} de victoire`}.</div>`
           : '';
         const gain = lose
@@ -957,7 +962,7 @@ async function start(env) {
           : `+${num(x.dWin * 100, 1)} pt${x.dWin >= 0.02 ? 's' : ''}<small>± ${num(1.96 * x.seWin * 100, 1)} · ${pc(x.before.winRate)} → ${pc(x.after.winRate)}</small>`;
         return `<div class="up"><span class="n">${i + 1}</span>${spr(m.id, 40)}<div class="w"><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''} ${where}
           <div><b>${what}</b>${why ? ` <span class="small muted">· ${esc(why)}</span>` : ''}</div>${already}
-          <button type="button" class="ghost lad-b" data-lad="${esc(x.uid)}">📈 Rang par rang</button></div><div class="g">${gain}</div></div>`;
+          <button type="button" class="ghost lad-b" data-lad="${esc(x.uid)}"><i class="it it-rare-candy"></i>Rang par rang</button></div><div class="g">${gain}</div></div>`;
       };
       const notes = [
         `Chaque gain est mesuré sur ${num(r.runs, 0)} combats rejoués avec les mêmes tirages qu’avant l’amélioration ; « ± » est sa marge d’erreur. Seuls les gains nets sont listés.`,
@@ -1058,18 +1063,18 @@ async function start(env) {
           if (own.length) have++;
           const o = own[0];
           const ownTxt = o
-            ? `<span class="tag own">✅ dans ta boîte : R${engine.rankOf(o)} · Niv. ${o.level}${o.shiny ? ' ★' : ''}${o._source === 'pension' ? ' · pension' : o._source === 'under' ? ' · Souterrain' : ''}</span>`
+            ? `<span class="tag own"><i class="it it-poke-ball"></i>dans ta boîte : R${engine.rankOf(o)} · Niv. ${o.level}${o.shiny ? ' ★' : ''}${o._source === 'pension' ? ' · pension' : o._source === 'under' ? ' · Souterrain' : ''}</span>`
             : '<span class="tag miss">pas dans ta boîte</span>';
           const tn = tasteName(m.taste);
           return `<div class="mem">${spr(m.id, 44)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)} ${ownTxt}
             <div class="small">${rankTxt(engine.rankOf(m), engine.effectiveRank(m, tier))} · Niv. ${m.level} · Goût : ${tn ? `<b>${esc(tn)}</b> ` : ''}(${tasteFr(m.taste)})</div>
             <div class="small muted">${t.moves[j] ? `Attaque : ${esc(moveFr(t.moves[j]))} · ` : ''}${pc(pm.dealt / total, 0)} des dégâts · ${pm.ko < 0.005 ? 'jamais mis K.O.' : `mis K.O. ${pc(pm.ko, 0)} du temps`}</div></div></div>`;
         }).join('');
-        return `<div class="team dream"><div class="team-h"><b>${i ? `Autre très bonne équipe ${i}` : '🌟 L’équipe idéale'}</b>
+        return `<div class="team dream"><div class="team-h"><b>${i ? `Autre très bonne équipe ${i}` : '<i class="it it-kings-rock"></i>L’équipe idéale'}</b>
           <span class="wr ${wrClass(v.winRate)}">${pc(v.winRate)}</span>
           <span class="small muted">de victoire sur ${num(r.runs, 0)} combats · ${line}</span></div>
           <div class="mems">${mems}</div>
-          <p class="small ${have === t.mons.length ? 'ok' : 'muted'}">${have === t.mons.length ? '✅ Tu as les 6 dans ta boîte.' : `Tu en as ${have} sur ${t.mons.length} dans ta boîte.`}</p></div>`;
+          <p class="small ${have === t.mons.length ? 'ok' : 'muted'}">${have === t.mons.length ? '<i class="it it-poke-ball"></i>Tu as les 6 dans ta boîte.' : `Tu en as ${have} sur ${t.mons.length} dans ta boîte.`}</p></div>`;
       };
       const notes = [];
       const mine = last && last.boss === b.key && last.tier === tier && last.results && last.results[0];
@@ -1196,7 +1201,7 @@ async function start(env) {
       let pairHtml = '';
       if (r.pair && clear(r.pair)) {
         const out = r.team.filter((uid) => !r.pair.team.some((y) => y.uid === uid)).map(memb).filter(Boolean);
-        pairHtml = `<div class="advice">🎯 Le meilleur duo : ${r.pair.ids.map((id) => `${spr(id, 28)}<b>${esc(nameOf(id))}</b>`).join(' + ')}
+        pairHtml = `<div class="advice"><i class="it it-ultra-ball"></i>Le meilleur duo : ${r.pair.ids.map((id) => `${spr(id, 28)}<b>${esc(nameOf(id))}</b>`).join(' + ')}
           ${out.length ? `à la place de ${out.map((m) => esc(nameOf(m.id))).join(' et ')}` : ''} :
           <b>${lose ? `le boss garde ${pc(r.base.hpLeft, 0)} → ${pc(r.pair.after.hpLeft, 0)} de PV` : `${pc(r.base.winRate)} → ${pc(r.pair.after.winRate)}`}</b>
           (${lose ? `−${num(r.pair.dHp * 100, 1)} % PV` : `+${num(r.pair.dWin * 100, 1)} pts`}).</div>`;
@@ -1210,7 +1215,7 @@ async function start(env) {
       }).join('');
       const none = list.length ? '' : `<p class="small muted">Aucun Pokémon qui te manque ne ferait monter nettement ton % avec ces réglages${pref.msRank ? '' : ' (essaie un rang supposé plus haut)'}.</p>`;
       const notes = `<p class="small muted">« ± » est la marge d’erreur sur ${num(r.runs, 0)} combats rejoués avec les mêmes tirages ; seuls les gains nets sont listés.
-        Le gain compte ton équipe telle qu’elle est, avec le nouveau à la meilleure place : en refaisant le calcul ⚡ après l’avoir attrapé, l’équipe peut encore s’améliorer.
+        Le gain compte ton équipe telle qu’elle est, avec le nouveau à la meilleure place : en refaisant le calcul <i class="it it-thunder-stone"></i>après l’avoir attrapé, l’équipe peut encore s’améliorer.
         Calculé en ${num(u.ms / 1000, 1)} s.</p>`;
       return `${head}${pairHtml}<div class="ups">${rows}</div>${none}${notes}`;
     }
@@ -1284,9 +1289,9 @@ async function start(env) {
     }
     const evChip = (m, extra = '') => `<div class="mem" data-uid="${esc(m.uid)}">${spr(m.id, 40)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)}
       <div class="small">R${engine.rankOf(m)} · Niv. ${Math.min(100, m.level)} ${whereTag(m)}</div>${extra}</div></div>`;
-    // the 🎮 button of a team: placed in the mode's own team window, in the game
+    // the "put into the game" button of a team: placed in the mode's own team window, in the game
     const evPut = (which, i, mons) => (env.applyTeam
-      ? `${awayNote(mons)}<div class="row"><button type="button" class="game" data-evput="${which}|${i}">🎮 Mettre cette équipe dans le jeu</button></div>`
+      ? `${awayNote(mons)}<div class="row"><button type="button" class="game" data-evput="${which}|${i}"><i class="it it-link-cable"></i>Mettre cette équipe dans le jeu</button></div>`
       : '');
     async function putEvent(which, i) {
       const u = which === 'cr' ? crRes.get(crKey()) : blRes.get(blKey());
@@ -1320,21 +1325,21 @@ async function start(env) {
           <p class="small">${marks ? `Chances de passer l’étage ${marks}` : `La course s’arrête presque toujours vers l’étage ${Math.round(t.floor)}.`}</p>
           ${got ? `<p class="small">Gagné en moyenne par course : ${got}.</p>` : ''}${mineToo ? '' : evPut('cr', i, ms)}</div>`;
       };
-      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '🍬 Équipe conseillée', false, i)).join('');
+      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '<i class="it it-exp-candy-m"></i>Équipe conseillée', false, i)).join('');
       const mine = r.mine
         ? teamHtml(r.mine, 'Ton équipe de la Fabrique dans le jeu', true)
         : '<p class="small muted">Tu n’as pas encore d’équipe pour la Fabrique dans le jeu.</p>';
       const gain = r.mine ? r.teams[0].floor - r.mine.floor : 0;
       const head = r.mine && gain >= 0.5
-        ? `<div class="advice">👉 Avec l’équipe conseillée : <b>étage ${num(r.teams[0].floor, 1)}</b> en moyenne, contre ${num(r.mine.floor, 1)} avec ton équipe actuelle (+${num(gain, 1)} étages).</div>`
-        : r.mine ? '<div class="advice">👍 Ton équipe actuelle de la Fabrique est déjà parmi les meilleures possibles.</div>' : '';
+        ? `<div class="advice"><i class="it it-adventure-guide"></i>Avec l’équipe conseillée : <b>étage ${num(r.teams[0].floor, 1)}</b> en moyenne, contre ${num(r.mine.floor, 1)} avec ton équipe actuelle (+${num(gain, 1)} étages).</div>`
+        : r.mine ? '<div class="advice"><i class="it it-soothe-bell"></i>Ton équipe actuelle de la Fabrique est déjà parmi les meilleures possibles.</div>' : '';
       return `${head}${teams}${mine}
         <p class="small muted">Adversaires : 6 Pokémon de type ${esc(typeFr(r.ctype))} tirés parmi les ${r.pool} possibles (les mêmes pour chaque équipe comparée) ;
         niveau 80 au 1er étage puis 100 dès l’étage 56, rang 1 à 5 de l’étage 60 à 80, puis +4 % de stats à chaque étage.
         Tous les 5 étages, les bonbons sont donnés et toute l’équipe est soignée ; entre deux, les PV restent d’un combat à l’autre.
         ${num(r.runs, 0)} courses par équipe (${num(r.fights, 0)} combats simulés en tout, ${num(u.ms / 1000, 1)} s).
         Dans le jeu, environ 3 combats sur 10 se jouent à 2 contre 2 : ils sont simulés ici en 1 contre 1.
-        ${env.applyTeam ? 'Le bouton 🎮 ouvre l’onglet Raids, puis la Fabrique de Bonbons, et y place l’équipe (pas pendant une course).' : 'Pour mettre l’équipe dans le jeu : Raids → Fabrique de Bonbons → Équipe.'}</p>`;
+        ${env.applyTeam ? 'Le bouton <i class="it it-link-cable"></i>ouvre l’onglet Raids, puis la Fabrique de Bonbons, et y place l’équipe (pas pendant une course).' : 'Pour mettre l’équipe dans le jeu : Raids → Fabrique de Bonbons → Équipe.'}</p>`;
     }
     function blHtml(u) {
       const r = u.res;
@@ -1362,20 +1367,20 @@ async function start(env) {
           <p class="small">Gagné en moyenne : <b>${num(g, 1)} Pokéblocs ${esc(color)}</b>${rb ? ` et ${num(rb, 1)} Pokéblocs arc-en-ciel` : ''}.</p>
           ${mineToo ? '' : evPut('bl', i, t.per.map((x) => byUid(x.uid)).filter(Boolean))}</div>`;
       };
-      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '🧁 Équipe conseillée', false, i)).join('');
+      const teams = r.teams.map((t, i) => teamHtml(t, i ? `Autre bonne équipe ${i}` : '<i class="it it-berry-oran"></i>Équipe conseillée', false, i)).join('');
       const mine = r.mine
         ? teamHtml(r.mine, 'Ton équipe des Pokéblocs dans le jeu', true)
         : '<p class="small muted">Tu n’as pas encore d’équipe pour le boss des Pokéblocs dans le jeu.</p>';
       const better = r.mine && r.teams[0].v - r.mine.v >= 0.05;
       const head = r.mine
-        ? `<div class="advice">${better ? `👉 L’équipe conseillée amène le boss plus loin : ${esc(stepName(r.steps[Math.floor(r.teams[0].v)]))} au lieu de ${esc(stepName(r.steps[Math.floor(r.mine.v)]))} avec ton équipe actuelle.` : '👍 Ton équipe actuelle est déjà parmi les meilleures possibles contre ce boss.'}</div>`
+        ? `<div class="advice">${better ? `<i class="it it-adventure-guide"></i>L’équipe conseillée amène le boss plus loin : ${esc(stepName(r.steps[Math.floor(r.teams[0].v)]))} au lieu de ${esc(stepName(r.steps[Math.floor(r.mine.v)]))} avec ton équipe actuelle.` : '<i class="it it-soothe-bell"></i>Ton équipe actuelle est déjà parmi les meilleures possibles contre ce boss.'}</div>`
         : '';
       return `${head}${teams}${mine}
         <p class="small muted">Le calcul reprend celui du jeu : 150 secondes ; chaque Pokémon frappe environ toutes les 1,1 s avec son attaque la plus forte
         contre le boss (celle affichée), plus une attaque spéciale (×3) toutes les 12 s ; le boss frappe toutes les 5 s un Pokémon au hasard, ou tous à la fois
         (dégâts ÷ 2) avec ${esc(['earthquake', 'heat-wave', 'hyper-voice', 'water-spout'].map(moveFr).join(', '))}. Chaque barre de PV vidée fait passer le boss
         au palier suivant. ${num(r.runs, 0)} combats par équipe (${num(u.ms / 1000, 1)} s). Dans le jeu, le résultat d’une équipe est fixé pour la journée.
-        ${env.applyTeam ? 'Le bouton 🎮 ouvre l’onglet Raids, puis le boss des Pokéblocs, et y place l’équipe (seulement avant de l’affronter : ensuite, le jeu la bloque jusqu’au prochain boss).' : 'Pour mettre l’équipe dans le jeu : Raids → Boss des Pokéblocs → Équipe.'}</p>`;
+        ${env.applyTeam ? 'Le bouton <i class="it it-link-cable"></i>ouvre l’onglet Raids, puis le boss des Pokéblocs, et y place l’équipe (seulement avant de l’affronter : ensuite, le jeu la bloque jusqu’au prochain boss).' : 'Pour mettre l’équipe dans le jeu : Raids → Boss des Pokéblocs → Équipe.'}</p>`;
     }
     function renderEvents() {
       if (!SAVE) return;
@@ -1424,7 +1429,7 @@ async function start(env) {
       const best = rows.filter((x) => x.info.step < x.info.steps && x.mine.length)
         .map((x) => ({ x, v: (x.mine.length + 3 * x.inTeam) / Math.max(1, x.info.need) })).sort((a, c) => c.v - a.v)[0];
       const advice = best
-        ? `👉 Le plus rentable : <b>${esc(REGION_FR[best.x.r.key] || best.x.r.key)}</b> — encore <b>${best.x.info.need}</b> chromatique${best.x.info.need > 1 ? 's' : ''}
+        ? `<i class="it it-adventure-guide"></i>Le plus rentable : <b>${esc(REGION_FR[best.x.r.key] || best.x.r.key)}</b> — encore <b>${best.x.info.need}</b> chromatique${best.x.info.need > 1 ? 's' : ''}
           pour +${pct(best.x.info.per)} de stats sur tes ${best.x.mine.length} chromatique${best.x.mine.length > 1 ? 's' : ''} de cette région${best.x.inTeam ? ` (dont ${best.x.inTeam} dans ta meilleure équipe)` : ''}.`
         : '';
       const cards = rows.map((x) => {
@@ -1545,7 +1550,7 @@ async function start(env) {
       const bestStep = [...nexts].sort((a, b2) => (lose ? b2.vsPrev.dHp - a.vsPrev.dHp : b2.vsPrev.dWin - a.vsPrev.dWin))[0];
       const top = now.view.winRate >= 0.995 && steps.every((x) => x.view.winRate >= 0.995);
       if (top) adv.push('Tu gagnes déjà presque à coup sûr contre ce boss : l’améliorer ne change rien ici. Essaie une Élite plus haute.');
-      if (!top && bestStep && clear(bestStep.vsPrev) && (lose ? bestStep.vsPrev.dHp : bestStep.vsPrev.dWin) >= 0.01) adv.push(`👉 L’étape qui rapporte le plus : <b>${esc(bestStep.label)}</b> (${gainOf(bestStep.vsPrev)} par rapport à ${esc(bestStep.prevLabel.toLowerCase())}).`);
+      if (!top && bestStep && clear(bestStep.vsPrev) && (lose ? bestStep.vsPrev.dHp : bestStep.vsPrev.dWin) >= 0.01) adv.push(`<i class="it it-adventure-guide"></i>L’étape qui rapporte le plus : <b>${esc(bestStep.label)}</b> (${gainOf(bestStep.vsPrev)} par rapport à ${esc(bestStep.prevLabel.toLowerCase())}).`);
       const lastRank = byIdx('rank').slice(-1)[0];
       if (!top && lastRank && lastRank.vsNow) adv.push(`Du rang ${now.rank} au rang ${lastRank.rank} : ${gainOf(lastRank.vsNow)} (${lose ? `boss à ${pc(now.view.hpLeft, 0)} → ${pc(lastRank.view.hpLeft, 0)} de PV` : `${pc(now.view.winRate)} → ${pc(lastRank.view.winRate)}`}).`);
       const lastLv = byIdx('level').slice(-1)[0];
@@ -1558,11 +1563,11 @@ async function start(env) {
       if (steps.every((x) => x.key === 'now')) adv.push('Il est déjà au rang et au niveau maximum.');
       const st0 = r.start;
       if (l.given && st0 && now.team.map((m) => m.uid).join() !== st0.uids.join() && better0(now.view, st0.view)) {
-        adv.push(`ℹ️ Sur ces ${num(r.runs, 0)} combats, l’équipe d’« Aujourd’hui » fait un peu mieux que la 1re des meilleures équipes (onglet Légendaires)
+        adv.push(`<i class="it it-adventure-guide"></i>Sur ces ${num(r.runs, 0)} combats, l’équipe d’« Aujourd’hui » fait un peu mieux que la 1re des meilleures équipes (onglet Légendaires)
           (${lose ? `boss à ${pc(now.view.hpLeft, 0)} de PV contre ${pc(st0.view.hpLeft, 0)}` : `${pc(now.view.winRate)} contre ${pc(st0.view.winRate)}`}). Les gains ci-dessous partent de cette équipe-là.`);
       }
       const sec = (title, list) => (list.length ? `<h4>${title}</h4>${list.map(row).join('')}` : '');
-      return `<div class="lad"><h3>📈 ${spr(X.id, 40)} ${esc(nameOf(X.id))}${X.shiny ? ' <span class="shiny">★</span>' : ''} ${kindTag(X)}${whereTag(X)}</h3>
+      return `<div class="lad"><h3><i class="it it-rare-candy"></i>${spr(X.id, 40)} ${esc(nameOf(X.id))}${X.shiny ? ' <span class="shiny">★</span>' : ''} ${kindTag(X)}${whereTag(X)}</h3>
         <p class="small muted">Contre ${esc(nameOf(b.foeId))} en ${TIER_FR[tier]}. À chaque étape, la meilleure équipe est recherchée avec lui amélioré
           (1 légendaire et 1 Méga au plus) parmi ${r.teams} équipes trouvées pendant le calcul, puis rejouée sur ${num(r.runs, 0)} combats
           avec les mêmes tirages ; « ± » est la marge d’erreur. Les gains en gras sont nets ; les autres peuvent venir du hasard.</p>
@@ -1581,7 +1586,7 @@ async function start(env) {
       if (kind === 'tiers') {
         const b = currentBoss();
         rows = tiersOf(b).filter((t) => t >= 1).map((t) => ({ boss: b.key, tier: t, status: 'wait' }));
-        if (!rows.length) { toast(`${nameOf(b.foeId)} n’a pas d’Élite : touche « ⚡ Calculer les meilleures équipes ».`); return; }
+        if (!rows.length) { toast(`${nameOf(b.foeId)} n’a pas d’Élite : touche « Calculer les meilleures équipes ».`); return; }
       } else {
         rows = [];
         for (const b of BOSSES) {
@@ -1778,10 +1783,11 @@ async function start(env) {
       const owns = !SAVE || !base || BOX.some((m) => m.id === base || DEX[m.id]?.base === base);
       const next = !cap ? { t: 1, label: 'capture (comme une Élite I)', short: 'Capture' }
         : best < 5 ? { t: best + 1, label: TIER_FR[best + 1], short: TIER_FR[best + 1] }
-        : !shiny ? { t: 5, label: 'capture chromatique (comme une Élite V)', short: 'Capture ✨' } : null;
+        : !shiny ? { t: 5, label: 'capture chromatique (comme une Élite V)', short: 'Capture ✦' } : null;
       return { cap, best, shiny, owns, base, next };
     }
-    const megaStatus = (b) => { const st = megaState(b); return !st.owns ? `🔒 possède ${nameOf(st.base)}` : st.next ? `prochaine étape : ${st.next.short}` : '✓ tout est fait'; };
+    // HTML
+    const megaStatus = (b) => { const st = megaState(b); return !st.owns ? `<i class="it it-padlock"></i>possède ${esc(nameOf(st.base))}` : st.next ? `prochaine étape : ${esc(st.next.short)}` : '✓ tout est fait'; };
     const MEGA_GIFT = { 1: '2 Gemmes suprêmes', 2: '2 Gemmes suprêmes', 3: 'son cadre', 4: '2 Gemmes suprêmes', 5: '2 Gemmes suprêmes' };
     function megaRail(b, st) {
       const cell = (cls, txt, tip) => `<span class="st ${cls}" title="${esc(tip)}">${txt}</span>`;
@@ -1796,7 +1802,7 @@ async function start(env) {
         chacune : 2 Gemmes suprêmes, 2 Gemmes suprêmes, son cadre, 2 Gemmes suprêmes, 2 Gemmes suprêmes. Après l’Élite V, sa <b>capture chromatique</b>,
         comme une Élite V. Niveau 100, statuts réduits, essais illimités ; 1 légendaire et 1 Méga au plus par équipe, un Pokémon prêté possible.
         Ce qui n’est pas fait attend son retour. Il faut avoir gagné la Ligue de Kalos et posséder le Pokémon d’origine.
-        ⚡ choisit la Méga et l’étape dans l’onglet Légendaires et lance le calcul ; « 🎮 » y place l’équipe dans la page du raid (onglet Raids du jeu).`;
+        <i class="it it-thunder-stone"></i>choisit la Méga et l’étape dans l’onglet Légendaires et lance le calcul ; « <i class="it it-link-cable"></i>» y place l’équipe dans la page du raid (onglet Raids du jeu).`;
       if (!MEGAS.length) { $('#mega-week').innerHTML = '<p class="muted">Les raids Méga ne sont pas dans les données du jeu.</p>'; $('#mega-list').innerHTML = ''; return; }
       const wk = megaWeek();
       const kalos = !SAVE || MEGAS.some((b) => unlocked(b));
@@ -1805,22 +1811,22 @@ async function start(env) {
         ? `<div class="mega-wk${wk.open ? ' open' : ''}">${spr(wk.boss.foeId, 40)}<span>${wk.open ? '<b class="live">● En ce moment</b>' : `<b>Mardi ${esc(dayFr(wk.date))}</b>`}<br>
             ${esc(nameOf(wk.boss.foeId))}${wk.open ? ' · jusqu’à minuit' : ''}</span></div>`
         : '<p class="small muted">Le boss de la semaine s’affiche ici quand le jeu a chargé son programme du jour (ouvre l’onglet Raids du jeu une fois).</p>')
-        + (kalos ? '' : '<p class="tip">🔒 Gagne la Ligue de Kalos pour participer aux raids Méga.</p>');
+        + (kalos ? '' : '<p class="tip"><i class="it it-padlock"></i>Gagne la Ligue de Kalos pour participer aux raids Méga.</p>');
       $('#mega-list').innerHTML = MEGAS.map((b) => {
         const st = megaState(b);
         const on = b === sel;
         const rail = megaRail(b, st);
         const week = wk?.boss === b ? `<span class="tag week">${wk.open ? 'aujourd’hui' : 'mardi'}</span>` : '';
         const body = !on ? '' : `<div class="mega-b">
-          ${st.owns ? '' : `<p class="tip">🔒 Il faut posséder ${esc(nameOf(st.base))} pour participer.</p>`}
+          ${st.owns ? '' : `<p class="tip"><i class="it it-padlock"></i>Il faut posséder ${esc(nameOf(st.base))} pour participer.</p>`}
           ${st.next
             ? `<p>Prochaine étape : <b>${esc(st.next.label)}</b>${st.next.t && st.cap && st.best < 5 ? ` · récompense : ${MEGA_GIFT[st.best + 1]}` : ''}</p>
-              <div class="row btns"><button type="button" class="big" data-mega-go="${esc(b.key)}|${st.next.t}">⚡ Meilleure équipe : ${esc(st.next.short)}</button>
-              <button type="button" data-mega-all="${esc(b.key)}">📊 Toutes les étapes</button></div>`
-            : `<p class="ok">✓ Tout est fait pour ${esc(nameOf(b.foeId))}.</p><div class="row btns"><button type="button" data-mega-all="${esc(b.key)}">📊 Toutes les étapes</button></div>`}
+              <div class="row btns"><button type="button" class="big" data-mega-go="${esc(b.key)}|${st.next.t}"><i class="it it-thunder-stone"></i>Meilleure équipe : ${esc(st.next.short)}</button>
+              <button type="button" data-mega-all="${esc(b.key)}"><i class="it it-medal-gold"></i>Toutes les étapes</button></div>`
+            : `<p class="ok">✓ Tout est fait pour ${esc(nameOf(b.foeId))}.</p><div class="row btns"><button type="button" data-mega-all="${esc(b.key)}"><i class="it it-medal-gold"></i>Toutes les étapes</button></div>`}
         </div>`;
         return `<div class="mega${on ? ' on' : ''}"><button type="button" class="mega-h" data-mega-sel="${esc(b.key)}">${spr(b.foeId, 44)}
-          <span class="mega-t"><b>${esc(nameOf(b.foeId))}</b>${week}<span class="small muted">${esc(megaStatus(b))}</span></span>${rail}</button>${body}</div>`;
+          <span class="mega-t"><b>${esc(nameOf(b.foeId))}</b>${week}<span class="small muted">${megaStatus(b)}</span></span>${rail}</button>${body}</div>`;
       }).join('');
     }
 
@@ -1889,9 +1895,9 @@ async function start(env) {
       if (!WB_BOSS) return;
       $('#wb-boost').value = String(pref.wbBoost || 1);
       $('#wb-intro').innerHTML = `Chaque jour du bouclier (3 jours), 3 attaques de 6 Pokémon du PC ; un Pokémon n’attaque qu’une fois par jour. Il n’y a pas de combat : chaque Pokémon fait <b>sa puissance × la durée de l’attaque</b>. Sa puissance, c’est la plus haute de son Attaque et de son Attaque Spé., avec son niveau, son rang (× 1,15 par rang) et + 10 % s’il est chromatique. Les types, les attaques et les goûts ne comptent pas. La durée va de 20 à 80 s et grandit avec la puissance de toute l’équipe : mettre les plus forts ensemble rapporte le plus. Le jeu remplit déjà l’équipe tout seul avec les plus forts ; ici tu vois les dégâts et qui monter.`;
-      $('#wb-cap-intro').innerHTML = `Quand le bouclier tombe, Arceus peut être capturé pendant 24 h. Là, c’est un vrai combat : niveau 100, mode normal, sans Pokémon prêté. Chaque victoire lance une Ball avec <b>1 % de chance</b> : il faut en moyenne 100 victoires (69 pour une chance sur deux, 230 pour 9 chances sur 10). La meilleure équipe gagne à coup sûr, puis le plus vite possible : plus les combats sont courts, plus tu lances de Balls. Le combat continue tout seul hors du jeu, jusqu’à 8 h. Le bouton choisit Arceus en haut et lance le calcul ; pendant la capture, « 🎮 » met l’équipe toute seule dans la page du world boss (onglet Raids).`;
+      $('#wb-cap-intro').innerHTML = `Quand le bouclier tombe, Arceus peut être capturé pendant 24 h. Là, c’est un vrai combat : niveau 100, mode normal, sans Pokémon prêté. Chaque victoire lance une Ball avec <b>1 % de chance</b> : il faut en moyenne 100 victoires (69 pour une chance sur deux, 230 pour 9 chances sur 10). La meilleure équipe gagne à coup sûr, puis le plus vite possible : plus les combats sont courts, plus tu lances de Balls. Le combat continue tout seul hors du jeu, jusqu’à 8 h. Le bouton choisit Arceus en haut et lance le calcul ; pendant la capture, « <i class="it it-link-cable"></i>» met l’équipe toute seule dans la page du world boss (onglet Raids).`;
       if (!SAVE) { out.innerHTML = ''; return; }
-      if (!unlocked(WB_BOSS)) { out.innerHTML = '<p class="tip">🔒 Gagne la Ligue de Sinnoh pour participer au world boss.</p>'; return; }
+      if (!unlocked(WB_BOSS)) { out.innerHTML = '<p class="tip"><i class="it it-padlock"></i>Gagne la Ligue de Sinnoh pour participer au world boss.</p>'; return; }
       const boost = +pref.wbBoost || 1;
       const list = BOX.filter((m) => (m._source || 'pc') === 'pc').map((m) => ({ m, p: wbPower(m) })).filter((x) => x.p > 0).sort((a, b) => b.p - a.p);
       if (!list.length) { out.innerHTML = '<p class="muted">Aucun Pokémon dans ton PC.</p>'; return; }
@@ -1906,10 +1912,10 @@ async function start(env) {
         ${u.kind === 'rank' ? `rang ${u.from} → ${u.to}` : `niveau ${u.from} → ${u.to}`} · <b>+${n0(u.gain * boost)}</b> dégâts par jour (+${num((u.gain / plan.day) * 100, 1)} %)</li>`;
       const away = BOX.filter((m) => m._source === 'pension' || m._source === 'under').map((m) => ({ m, p: wbPower(m) })).sort((a, b) => b.p - a.p)[0];
       const awayTip = away && plan.attacks.length && away.p > Math.min(...plan.attacks[0].team.map((x) => x.p))
-        ? `<p class="tip">💡 ${esc(nameOf(away.m.id))} (${away.m._source === 'pension' ? 'en pension' : 'au Souterrain'}) serait dans ta première attaque : seuls les Pokémon du PC peuvent attaquer.</p>` : '';
+        ? `<p class="tip"><i class="it it-sun-stone"></i>${esc(nameOf(away.m.id))} (${away.m._source === 'pension' ? 'en pension' : 'au Souterrain'}) serait dans ta première attaque : seuls les Pokémon du PC peuvent attaquer.</p>` : '';
       out.innerHTML = `<div class="advice">Par jour : <b>${n0(plan.day * boost)}</b> dégâts en ${plan.attacks.length} attaque${plan.attacks.length > 1 ? 's' : ''}${boost > 1 ? ` (bonus × ${num(boost, boost % 1 ? 1 : 0)} compris)` : ''} · sur les 3 jours du bouclier : environ <b>${n0(plan.day * WB.DAYS * boost)}</b>.</div>
         ${awayTip}${plan.attacks.map(card).join('')}
-        ${ups.length ? `<h4>📈 Pour taper plus fort</h4><ul class="wb-ups">${ups.map(upTxt).join('')}</ul>
+        ${ups.length ? `<h4><i class="it it-calcium"></i>Pour taper plus fort</h4><ul class="wb-ups">${ups.map(upTxt).join('')}</ul>
         <p class="small muted">Gain sur les 3 attaques d’une journée, l’équipe de chaque attaque refaite avec le Pokémon amélioré.</p>` : ''}`;
     }
 
@@ -1927,7 +1933,7 @@ async function start(env) {
       const seen = LEND.at ? `Vus dans le jeu ${agoTxt(LEND.at)}.` : '';
       const how = `Pour que l’addon les connaisse : dans le jeu, ouvre l’équipe d’un légendaire, puis l’onglet « Prêtés par tes amis ». La liste est lue toute seule${env.mode === 'overlay' ? ' (rouvre ensuite ce panneau)' : ''}. Refais-le quand un ami change ses prêts.`;
       const here = !lendHere(b) ? `<p class="tip">Contre ${esc(nameOf(b.foeId))}, pas d’emprunt possible : ${b.wb ? 'le jeu ne le permet pas contre le world boss' : `il faut d’abord gagner la Ligue de ${esc(regFr(b.region))}`}.</p>` : '';
-      $('#lend').innerHTML = `<label class="check"><input type="checkbox" id="lend-on"${pref.lend ? ' checked' : ''}> 🤝 Emprunter un Pokémon prêté par mes amis (un seul par équipe, comme dans le jeu)</label>
+      $('#lend').innerHTML = `<label class="check"><input type="checkbox" id="lend-on"${pref.lend ? ' checked' : ''}> <i class="it it-friend-ball"></i>Emprunter un Pokémon prêté par mes amis (un seul par équipe, comme dans le jeu)</label>
         ${pref.lend ? `${all.length ? `<div class="lend-list">${all.map(chip).join('')}</div>` : '<p class="small muted">Aucun Pokémon prêté connu pour l’instant.</p>'}
         ${here}<p class="small muted">${seen} ${how} Leur goût ne s’affiche pas dans le jeu : ils sont comptés sans bonus de goût.</p>
         <details class="lend-add"><summary>Ajouter à la main un Pokémon prêté</summary>
@@ -2019,7 +2025,7 @@ async function start(env) {
     function renderOpts() {
       const lv = { real: 'niveaux réels', rank100: 'rangs 1+ au niveau 100', all100: 'tous au niveau 100' }[pref.lv] || '';
       const lent = lentFor(currentBoss()).length;
-      $('#opts-sum').textContent = `· ${lv} · ${pref.away ? 'PC + pension + Souterrain' : 'PC seulement'}${lent ? ` · 🤝 ${lent} prêté${lent > 1 ? 's' : ''}` : ''}`;
+      $('#opts-sum').innerHTML = `· ${lv} · ${pref.away ? 'PC + pension + Souterrain' : 'PC seulement'}${lent ? ` · <i class="it it-friend-ball"></i>${lent} prêté${lent > 1 ? 's' : ''}` : ''}`;
     }
 
     function renderAll() {
@@ -2072,7 +2078,7 @@ async function start(env) {
     $('#lv-mode').addEventListener('change', (e) => { pref.lv = e.target.value; sweep = null; changed(); });
     $('#opts').addEventListener('toggle', () => { pref.optsOpen = $('#opts').open; savePref(); });
     $('#wb-boost').addEventListener('change', (e) => { pref.wbBoost = +e.target.value || 1; savePref(); renderWB(); });
-    // Arceus and the Méga raids: the calculation runs in Légendaires, with its usual results and 🎮
+    // Arceus and the Méga raids: the calculation runs in Légendaires, with its usual results and "put into the game"
     function runFor(key, tier, kind = 'one') {
       if (busy) return;
       pref.boss = key;

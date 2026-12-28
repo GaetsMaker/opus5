@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.12.0",
+    "notes": [
+      "Plus d’emoji : chaque icône est maintenant un objet du jeu, avec l’image de PokeCatch (Master Ball pour les légendaires, Super Bonbon pour progresser, Pierre Foudre pour calculer, Charme Chroma pour les chromatiques, Câble Link pour mettre l’équipe dans le jeu…). La météo des légendaires aussi (Roche Humide, Pierre Lune…). Le bouton sur la page du jeu montre l’Enregistreur VS.",
+      "Nouvelle police pixel, Pixelify Sans, dans le style des jeux Pokémon sur GBA et DS (licence libre, intégrée à l’addon).",
+      "Toujours aussi rapide : les icônes sont en une seule image intégrée."
+    ]
+  },
+  {
     "version": "1.11.0",
     "notes": [
       "Nouvelle présentation : 4 onglets en haut (⚔️ Légendaires, 📈 Progresser, 🎪 Événements, 🧰 Outils) au lieu d’une longue page de 10 sections. Les explications sont repliées sous « Comment ça marche », les options du calcul sous « ⚙️ Options du calcul ».",

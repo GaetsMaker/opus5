@@ -48,6 +48,7 @@ globalThis.PCEGameTeam = (() => {
         .b{pointer-events:none;display:flex;gap:10px;align-items:center;background:rgba(29,36,51,.94);color:#fff;border:2px solid #2b59c3;border-radius:14px;padding:8px 10px;
           font:13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;box-shadow:0 6px 22px rgba(0,0,0,.45)}
         .t{flex:1}.t b{color:#ffd76a}
+        .it{width:20px;height:20px;vertical-align:-5px;margin-right:2px;image-rendering:pixelated}
         .sp{width:18px;height:18px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:r 1s linear infinite;flex:none}
         @keyframes r{to{transform:rotate(360deg)}}
         button{pointer-events:auto;font:inherit;border:0;border-radius:9px;padding:6px 10px;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;flex:none}
@@ -354,7 +355,7 @@ globalThis.PCEGameTeam = (() => {
         const lent = r.missing.filter((m) => m.where === 'lent');
         const parts = [];
         if (own.length) parts.push(`${own.map((m) => `<b>${esc(m.name)}</b> ${whereTxt(m)}`).join(', ')} : ${own.length > 1 ? 'ajoute-les' : 'ajoute-le'} à la main une fois ${own.length > 1 ? 'qu’ils sont' : 'qu’il est'} dans le PC.`);
-        if (lent.length) parts.push(`${lent.map((m) => `🤝 <b>${esc(m.name)}</b> ${esc(whereTxt(m))}`).join(', ')} : prends un autre Pokémon à sa place, ou relance le calcul.`);
+        if (lent.length) parts.push(`${lent.map((m) => `<img class="it" src="__PCE_ICON:friend-ball__" alt=""><b>${esc(m.name)}</b> ${esc(whereTxt(m))}`).join(', ')} : prends un autre Pokémon à sa place, ou relance le calcul.`);
         banner(`${r.placed.length} / ${job.mons.length} placés ${pour}. ${parts.join(' ')}`, { autoHide: 20000 });
       }
       return { ok: true, ...r };

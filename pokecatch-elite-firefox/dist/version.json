@@ -1,11 +1,19 @@
 {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "files": {
     "orion": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-orion.zip",
     "firefox": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite.user.js"
   },
   "changes": [
+    {
+      "version": "1.12.0",
+      "notes": [
+        "Plus d’emoji : chaque icône est maintenant un objet du jeu, avec l’image de PokeCatch (Master Ball pour les légendaires, Super Bonbon pour progresser, Pierre Foudre pour calculer, Charme Chroma pour les chromatiques, Câble Link pour mettre l’équipe dans le jeu…). La météo des légendaires aussi (Roche Humide, Pierre Lune…). Le bouton sur la page du jeu montre l’Enregistreur VS.",
+        "Nouvelle police pixel, Pixelify Sans, dans le style des jeux Pokémon sur GBA et DS (licence libre, intégrée à l’addon).",
+        "Toujours aussi rapide : les icônes sont en une seule image intégrée."
+      ]
+    },
     {
       "version": "1.11.0",
       "notes": [
@@ -68,13 +76,6 @@
         "Tu peux fermer le panneau pendant un calcul : le bouton 🧮 montre l’avancement puis ✓ quand c’est fini.",
         "Les résultats sont gardés quand tu fermes ou recharges le jeu.",
         "Le calculateur te prévient quand une nouvelle version existe."
-      ]
-    },
-    {
-      "version": "1.6.0",
-      "date": "2026-12-23",
-      "notes": [
-        "Nouvelle section « L’équipe idéale » parmi tous les Pokémon du jeu, avec le meilleur goût de chacun."
       ]
     }
   ]

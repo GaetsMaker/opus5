@@ -330,6 +330,37 @@ Ce que tu peux faire ensuite :
 - **« Ma boîte »** : touche un titre de colonne pour trier. « Contre ce boss » note chaque Pokémon seul contre le boss (100 = le meilleur de ta boîte).
   Sur téléphone, fais glisser le tableau sur le côté pour voir toutes les stats : le nom du Pokémon reste affiché.
 
+## Icônes et police
+
+Depuis la version 1.12, le calculateur n'utilise plus d'emoji : chaque icône est **un objet du jeu**, avec l'image que
+PokeCatch affiche lui-même (style des jeux Pokémon sur DS). Ce guide garde les emoji ; voici leur équivalent :
+
+| Dans ce guide | Dans le calculateur | | Dans ce guide | Dans le calculateur |
+|---|---|---|---|---|
+| 🧮 le calculateur | Enregistreur VS | | ⚔️ Légendaires | Master Ball |
+| 📈 Progresser, 🚀 Qui monter | Super Bonbon | | 🎪 Événements | Honor Ball |
+| 🧰 Outils, ⛏️ Souterrain | Kit Explorateur | | ⚡ Calculer | Pierre Foudre |
+| 📊 Toutes les Élites / étapes | Médaille d'or | | 🌍 Tous mes légendaires | Carte |
+| 🌟 Équipe idéale | Roche Royale | | 🎯 Pokémon à aller chercher | Hyper Ball |
+| 💎 Raid Méga | symbole Méga | | 🌌 Arceus | Pierre Aube |
+| 🛡️ bouclier d'Arceus | Protecteur | | 🍬 Fabrique de bonbons | Bonbon Exp. M |
+| 🧁 Pokéblocs | Baie Oran | | 📦 Ma boîte | Centre Pokémon |
+| 🧪 Tester une équipe | Scope Sylphe | | ✨ chromatique | Charme Chroma |
+| 🎮 Mettre dans le jeu | Câble Link | | 🔄 Relire ma boîte | Lien Boîte |
+| ⚙️ Options du calcul | Améliorator | | 🔒 verrouillé | cadenas du jeu |
+| 🏠 pension | Œuf | | 🤝 prêté par un ami | Copain Ball |
+| ⚠️ attention | Électriseur | | 💡 astuce | Pierre Soleil |
+| 👉 conseil | Guide d'aventure | | 📈 Pour taper plus fort | Calcium |
+
+La météo des légendaires aussi : Roche Humide (pluie), Pierre Foudre (orage), Pierre Soleil (soleil, jour), Pierre Ovale
+(sable), Pierre Glace (neige, blizzard), Magmariseur (cendres), Tissu Fauche (brouillard), Pierre Plante (brise),
+Croc Rasoir (bourrasque), Pierre Lune (nuit, pleine lune), Pierre Nuit (nouvelle lune).
+
+La police est **Pixelify Sans**, une police pixel proche du texte des jeux Pokémon sur GBA et DS (les vraies polices des
+jeux appartiennent à Nintendo et ne sont pas libres). Elle est sous licence libre SIL Open Font License 1.1
+(`LICENSE-pixelify-sans.txt`), et intégrée à l'addon : rien n'est téléchargé. Dans Orion, elle est déclarée dans la page
+du jeu sous un nom propre à l'addon (« PCE Pixelify »), sans rien changer à l'affichage du jeu.
+
 ## Vie privée
 
 La sauvegarde est lue dans la page du jeu et reste dans ton navigateur. Elle n'est jamais envoyée sur Internet.
@@ -354,6 +385,8 @@ src/shared/               calculateur (calc-core.js), simulation des combats (ca
 src/firefox/              version Firefox : onglet du calculateur, Worker, script de la page du jeu, manifest
 src/orion/                version Orion et script : panneau sur la page du jeu (overlay.js), manifest
 icons/                    icônes
+assets/items.json         images des objets du jeu utilisées comme icônes, en une planche (build/items.py)
+assets/fonts/             police Pixelify Sans (OFL) et sa licence
 vendor/pokecatch-sim/     moteur de combat (MIT), copié tel quel (petits ajouts à la construction) : voir SOURCE.md
 src/changes.json          nouveautés de chaque version (dist/version.json, lu par l'annonce de mise à jour)
 build/build.mjs           assemble dist/extension/, dist/orion/, les fichiers à installer et dist/version.json
@@ -364,7 +397,10 @@ Nombre de calculs en même temps : 3 si l'appareil annonce au moins 6 cœurs, si
 
 `node build/build.mjs` reconstruit les trois versions. Il prend :
 - les données du jeu dans `../autres-guides/brut/pokecatch-sim_game-data.json`, mises à jour chaque jour par le workflow du dépôt ;
-- les noms français et les images des Pokémon dans `../pokecatch-addon/`.
+- les noms français et les images des Pokémon dans `../pokecatch-addon/` ;
+- les icônes dans `assets/items.json`, faites par `python3 -I build/items.py DOSSIER` à partir des images d'objets du jeu
+  (`https://pokecatch-online.app/assets/items/…` et `assets/ui/…`, copiées dans `DOSSIER/items/` et `DOSSIER/ui/`) ;
+- la police dans `assets/fonts/`.
 
 Vérification : `npx web-ext lint -s dist/extension` et `npx web-ext lint -s dist/orion` (0 erreur ; les avertissements `innerHTML`
 portent sur du texte échappé).

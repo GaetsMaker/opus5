@@ -92,6 +92,13 @@
       panel.id = 'pce-panel';
       panel.style.cssText = 'position:fixed;inset:0;z-index:2147483647;display:block;';
       const sh = panel.attachShadow({ mode: 'open' });
+      // the pixel font, declared in the page (a shadow root does not read @font-face); its name is the add-on's own
+      if (A.font && !document.getElementById('pce-font')) {
+        const f = document.createElement('style');
+        f.id = 'pce-font';
+        f.textContent = A.font;
+        (document.head || document.documentElement).appendChild(f);
+      }
       const style = document.createElement('style');
       style.textContent = ':host{all:initial}\n' + A.css;
       const root = document.createElement('div');
@@ -135,7 +142,7 @@
       // where the 🧮 button sits on the game page
       const set = document.createElement('section');
       set.className = 'card small';
-      set.innerHTML = `<b>Bouton 🧮 sur le jeu</b> <span class="muted">· tu peux aussi le faire glisser avec le doigt</span>
+      set.innerHTML = `<b>Bouton <i class="it it-vs-recorder"></i> sur le jeu</b> <span class="muted">· tu peux aussi le faire glisser avec le doigt</span>
         <div class="row"><button type="button" data-fab="left">À gauche</button><button type="button" data-fab="right">À droite</button>
         <button type="button" class="ghost" data-fab="reset">Remettre à sa place</button></div>`;
       set.addEventListener('click', (e) => {
@@ -186,6 +193,7 @@
     place();
     savePos();
   }
+  const FAB_IMG = Object.assign(document.createElement('img'), { src: '__PCE_ICON:vs-recorder__', alt: '' });
   const fr = fab.attachShadow({ mode: 'open' });
   fr.innerHTML = `<style>:host{all:initial}
     button{display:block;width:40px;height:40px;border-radius:12px;border:0;background:rgba(43,89,195,.9);color:#fff;font-size:20px;line-height:40px;
@@ -193,13 +201,14 @@
       -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
     button:hover,button.drag{opacity:1;background:#2b59c3}
     button.drag{transform:scale(1.12);box-shadow:0 6px 18px rgba(0,0,0,.45)}
+    button img{display:block;width:30px;height:30px;margin:5px;image-rendering:pixelated;pointer-events:none}
     button.run{font:700 12px -apple-system,system-ui,sans-serif;opacity:1;background:conic-gradient(#2fbf71 var(--p,0%),rgba(43,89,195,.95) 0)}
     button.done{opacity:1;background:#1f9d55;animation:pce-pulse 1.2s ease-in-out 3}
     @keyframes pce-pulse{50%{transform:scale(1.15)}}
     .tip{position:absolute;top:44px;white-space:nowrap;font:600 12px -apple-system,system-ui,sans-serif;background:#1f9d55;color:#fff;border-radius:8px;
       padding:4px 8px;box-shadow:0 3px 10px rgba(0,0,0,.3);pointer-events:none}
     .tip[hidden]{display:none}</style>
-    <button type="button" aria-label="Calculateur Élite" title="Calculateur Élite : meilleure équipe avec ta boîte (fais-moi glisser pour me déplacer)">🧮</button>
+    <button type="button" aria-label="Calculateur Élite" title="Calculateur Élite : meilleure équipe avec ta boîte (fais-moi glisser pour me déplacer)"><img src="__PCE_ICON:vs-recorder__" alt=""></button>
     <span class="tip" hidden>Calcul terminé ✓</span>`;
   const btn = fr.querySelector('button');
   const tipEl = fr.querySelector('.tip');
@@ -211,7 +220,8 @@
     btn.classList.toggle('run', run);
     btn.classList.toggle('done', done);
     btn.style.setProperty('--p', `${Math.max(3, Math.min(100, act.pct)).toFixed(0)}%`);
-    btn.textContent = run ? `${Math.round(act.pct)}%` : done ? '✓' : '🧮';
+    if (run || done) btn.textContent = run ? `${Math.round(act.pct)}%` : '✓';
+    else if (!btn.querySelector('img')) btn.replaceChildren(FAB_IMG.cloneNode()); // the Enregistreur VS, the calculator's item
     btn.title = run ? 'Calcul en cours : touche pour voir' : done ? 'Calcul terminé : touche pour voir le résultat' : 'Calculateur Élite : meilleure équipe avec ta boîte (fais-moi glisser pour me déplacer)';
     const showTip = done && tipEl.hidden;
     tipEl.hidden = !done;

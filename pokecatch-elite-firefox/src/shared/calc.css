@@ -1,7 +1,7 @@
 /* Calculator styles: used by the Firefox page and, inside a shadow root, by the panel over the game (Orion). */
 .pce{--bg:#f3f5fa;--card:#fff;--ink:#1b2232;--mute:#677086;--line:#e3e7ef;--blue:#3b5bdb;--blue2:#5f3dc4;--soft:#f0f3fa;--soft2:#e6ebf7;
   --hi:#1f9d55;--mid:#d98a00;--lo:#d33;--r:16px;--sh:0 1px 2px rgba(20,30,60,.05),0 6px 18px rgba(20,30,60,.06);
-  background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;min-height:100vh;
+  background:var(--bg);color:var(--ink);font:15px/1.45 'PCE Pixelify',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;min-height:100vh;
   -webkit-text-size-adjust:100%;text-size-adjust:100%;text-align:left}
 .pce *{box-sizing:border-box}
 .pce.overlay{height:100%;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
@@ -9,7 +9,7 @@
 .pce-h{position:sticky;top:0;z-index:5;background:linear-gradient(120deg,var(--blue),var(--blue2));color:#fff;box-shadow:0 2px 14px rgba(40,40,120,.25)}
 .pce-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 18px 8px;max-width:1180px;margin:0 auto}
 .overlay .pce-top{padding-top:max(10px,env(safe-area-inset-top))}
-.pce-h h1{font-size:18px;margin:0 8px 0 0;letter-spacing:-.01em}
+.pce-h h1{font-size:20px;margin:0 8px 0 0;letter-spacing:.01em}
 .pce-h .sp{flex:1}
 .pce-h .hb{background:rgba(255,255,255,.18);color:#fff;font-size:16px;padding:5px 11px;min-width:40px;border-radius:10px}
 .pill{background:rgba(255,255,255,.16);border-radius:999px;padding:3px 10px;font-size:12.5px}
@@ -18,7 +18,16 @@
 .tabs{display:flex;gap:4px;padding:0 14px 8px;max-width:1180px;margin:0 auto}
 .pce .tabs button{flex:1;display:flex;gap:6px;align-items:center;justify-content:center;background:rgba(255,255,255,.12);color:rgba(255,255,255,.92);
   border-radius:11px;padding:7px 6px;font-weight:600;font-size:13.5px}
-.pce .tabs button i{font-style:normal}
+/* the game's items as icons (sheet and positions added by build/build.mjs) */
+.pce .it{margin-right:.3em}
+.nw{white-space:nowrap}
+.pce-h h1 .it{--s:28px;vertical-align:-6px}
+.pce-h .hb .it{--s:24px;margin:0;vertical-align:middle}
+.pce .tabs .it{--s:24px;margin:0}
+.pce button.big .it{--s:26px;vertical-align:-7px}
+.pce .subnav .it{--s:22px;vertical-align:-6px}
+.pce .tag .it{--s:16px;vertical-align:-4px;margin-right:.15em}
+.mega-h .it,.small .it{--s:18px;vertical-align:-4px}
 .pce .tabs button.on{background:#fff;color:var(--blue);box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .pce-main{max-width:1180px;margin:0 auto;padding:14px}
 .overlay .pce-main{padding-bottom:max(14px,env(safe-area-inset-bottom))}
@@ -27,7 +36,7 @@
 .card.warn{border:2px solid #f0b400}
 .card-h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px}
 .card-h h2{margin:0}
-.pce h2{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
+.pce h2{font-size:19px;margin:0 0 10px;letter-spacing:.01em}
 .pce p{margin:6px 0}
 .pce ol{margin:6px 0;padding-left:22px}
 .pce [hidden]{display:none!important}
@@ -211,7 +220,7 @@ h3.sub{margin:16px 0 4px;font-size:15px}
   .pce-h .hb{font-size:15px;padding:4px 9px;min-width:36px}
   .tabs{padding:0 8px 6px;gap:3px}
   .pce .tabs button{flex-direction:column;gap:0;font-size:11px;padding:5px 2px;border-radius:10px;line-height:1.2}
-  .pce .tabs button i{font-size:17px}
+  .pce .tabs .it{--s:26px}
   .pce-main{padding:8px}
   .card{padding:13px 12px;border-radius:14px;margin-bottom:10px}
   .pce input[type=search],.pce select,.pce textarea,.pce input[type=number],.pce input[type=text]{font-size:16px} /* iPhone zooms in on smaller text fields */

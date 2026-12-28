@@ -55,7 +55,8 @@
     .tip{position:fixed;left:58px;bottom:16px;z-index:2147483646;background:#1d2433;color:#fff;border-radius:8px;
       padding:5px 9px;font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:none}
     button:hover + .tip{display:block}
-  </style><button type="button" aria-label="Calculateur Élite">🧮</button><span class="tip">Calculateur Élite : meilleure équipe avec ta boîte</span>`;
+    button img{display:block;width:30px;height:30px;margin:5px;image-rendering:pixelated}
+  </style><button type="button" aria-label="Calculateur Élite"><img src="__PCE_ICON:vs-recorder__" alt=""></button><span class="tip">Calculateur Élite : meilleure équipe avec ta boîte</span>`;
   root.querySelector('button').addEventListener('click', async () => {
     const ok = await sync();
     if (!ok) {
