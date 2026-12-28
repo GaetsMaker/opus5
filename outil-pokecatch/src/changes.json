@@ -1,0 +1,132 @@
+[
+  {
+    "version": "1.15.0",
+    "notes": [
+      "L’addon s’appelle maintenant Outil Poke'Catch, et il a sa propre page sur GitHub avec un mode d’emploi en images. Tes réglages et tes résultats sont gardés.",
+      "Nouvelle police, celle du jeu (Jersey) : les chiffres se lisent mieux, avec l’ancienne un 5 ressemblait à un S.",
+      "Le bas du calculateur a un lien vers le mode d’emploi et les nouvelles versions."
+    ]
+  },
+  {
+    "version": "1.14.0",
+    "notes": [
+      "Nouveau, dans le jeu : sur la page de chaque légendaire (en normal et en Élite), sous ton équipe, l’addon affiche tes chances de victoire avec l’équipe en place.",
+      "Le bouton « Mettre la meilleure équipe » cherche dans ta boîte, place l’équipe trouvée et affiche son %, sans ouvrir le calculateur. Le combat n’est jamais lancé tout seul. « Détails » ouvre le calculateur sur ce légendaire.",
+      "Ces boutons s’éteignent dans Outils, Ma boîte (« Boutons sur les pages des légendaires »).",
+      "Pendant le voyage dans une nouvelle région, avant sa Ligue, le calcul ne prend plus les Pokémon que le jeu refuse dans la zone du légendaire."
+    ]
+  },
+  {
+    "version": "1.13.0",
+    "notes": [
+      "Pokédex chromatique : choisis un Pokémon de ta boîte pour voir le Pokédex chromatique de sa région, son bonus, combien il en manque pour le palier suivant, le total de ses stats maintenant, au palier suivant et au complet, et les chromatiques de sa région les plus faciles à attraper.",
+      "« Y aller » : touche un Pokémon de ces listes. Le calculateur ouvre sa fiche dans le Pokédex du jeu, puis le chapitre où il apparaît le plus souvent (parmi ceux que tu as débloqués). Il regarde aussi ce dont il évolue, et un bandeau rappelle le lieu, le % et la condition (nuit, pluie…)."
+    ]
+  },
+  {
+    "version": "1.12.1",
+    "notes": [
+      "Équipe idéale : un Pokémon chromatique de l’équipe n’est plus marqué « dans ta boîte » si tu ne l’as qu’en normal. L’étiquette orange « pas chromatique dans ta boîte » le signale, et le total compte à part les Pokémon que tu as seulement en normal."
+    ]
+  },
+  {
+    "version": "1.12.0",
+    "notes": [
+      "Plus d’emoji : chaque icône est maintenant un objet du jeu, avec l’image de PokeCatch (Master Ball pour les légendaires, Super Bonbon pour progresser, Pierre Foudre pour calculer, Charme Chroma pour les chromatiques, Câble Link pour mettre l’équipe dans le jeu…). La météo des légendaires aussi (Roche Humide, Pierre Lune…). Le bouton sur la page du jeu montre l’Enregistreur VS.",
+      "Nouvelle police pixel, Pixelify Sans, dans le style des jeux Pokémon sur GBA et DS (licence libre, intégrée à l’addon).",
+      "Toujours aussi rapide : les icônes sont en une seule image intégrée."
+    ]
+  },
+  {
+    "version": "1.11.0",
+    "notes": [
+      "Nouvelle présentation : 4 onglets en haut (⚔️ Légendaires, 📈 Progresser, 🎪 Événements, 🧰 Outils) au lieu d’une longue page de 10 sections. Les explications sont repliées sous « Comment ça marche », les options du calcul sous « ⚙️ Options du calcul ».",
+      "Plus rapide : seul l’onglet affiché est dessiné. À l’ouverture, environ 4 fois moins de travail pour le navigateur (ta boîte n’est dessinée qu’en ouvrant Outils).",
+      "Nouveau : Raid Méga légendaire (onglet Événements). La Méga de la semaine, tes étapes pour chacune des 8 Méga (capture, Élite I à V, capture chromatique), et la meilleure équipe pour la prochaine étape. La capture se calcule comme une Élite I et la capture chromatique comme une Élite V, comme dans le jeu. « 🎮 » place l’équipe dans la page du raid (onglet Raids).",
+      "Le type du jour de la Fabrique et le boss et le goût du jour des Pokéblocs sont repris tout seuls du programme du jour du jeu.",
+      "Correction : depuis la refonte de l’Élite dans le jeu, l’addon lisait l’ancienne progression. Il lit maintenant la nouvelle (palier réussi depuis la refonte)."
+    ]
+  },
+  {
+    "version": "1.10.0",
+    "notes": [
+      "Nouvelle section « Arceus (world boss) ».",
+      "Attaque du bouclier : tes 3 attaques du jour (6 Pokémon chacune), les dégâts de chacune et du jour, avec le bonus du jour si tu le choisis. Le calcul est celui du jeu : pas de combat, seule compte la puissance (Attaque ou Attaque Spé. la plus haute, niveau, rang, chromatique).",
+      "« Pour taper plus fort » : les rangs ou niveaux qui ajoutent le plus de dégâts par jour.",
+      "Capture d’Arceus : la meilleure équipe pour le combat de capture (mode normal, niveau 100, sans emprunt), qui gagne à coup sûr et le plus vite. Arceus est aussi dans la liste des légendaires (Sinnoh). Pendant les 24 h de capture, « 🎮 » place l’équipe toute seule dans la page du world boss (onglet Raids)."
+    ]
+  },
+  {
+    "version": "1.9.1",
+    "notes": [
+      "Correction : avec des Pokémon prêtés par tes amis, le calcul pouvait trouver une équipe moins bonne qu’avec ta boîte seule (les nombreux Pokémon prêtés prenaient la place des tiens dans la présélection, alors qu’un seul peut servir).",
+      "Maintenant, l’addon cherche d’abord la meilleure équipe avec ta boîte seule, puis essaie chaque Pokémon prêté à chaque place : l’emprunt ne peut que faire monter le %.",
+      "Sous l’équipe, il affiche aussi le % sans emprunt, pour voir ce que l’ami t’apporte. Si aucun Pokémon prêté ne fait mieux, il le dit."
+    ]
+  },
+  {
+    "version": "1.9.0",
+    "notes": [
+      "Pokémon prêtés par tes amis : le calcul des légendaires et des Élites peut en emprunter un par équipe, comme le jeu le permet.",
+      "Pour que l’addon les connaisse, ouvre une fois dans le jeu l’onglet « Prêtés par tes amis » d’une équipe de légendaire : la liste est lue toute seule (espèce, niveau, rang, chromatique, ami).",
+      "Il respecte les règles du jeu : jamais de légendaire, Ligue de sa région et de celle du légendaire gagnées, pas celui déjà emprunté aujourd’hui.",
+      "« 🎮 Mettre cette équipe dans le jeu » va le chercher dans l’onglet des amis ; s’il n’est plus disponible, un bandeau le dit."
+    ]
+  },
+  {
+    "version": "1.8.1",
+    "notes": [
+      "Fabrique de bonbons et boss des Pokéblocs : bouton « 🎮 Mettre cette équipe dans le jeu » sous chaque équipe conseillée. L’addon ouvre l’onglet Raids, puis le mode, et y place l’équipe ; seule l’équipe de ce mode change.",
+      "Si le jeu bloque le changement (course de la Fabrique en cours, boss déjà affronté aujourd’hui), un bandeau le dit."
+    ]
+  },
+  {
+    "version": "1.8.0",
+    "notes": [
+      "Nouvelle section « Fabrique de bonbons et boss des Pokéblocs » : la meilleure équipe de ta boîte pour chacun des deux modes, calculée à part.",
+      "Fabrique de bonbons : choisis le type du jour ; l’étage atteint en moyenne, tes chances de passer chaque étage et les bonbons gagnés par course.",
+      "Boss des Pokéblocs : choisis le boss et le goût du jour ; le palier atteint, les Pokéblocs gagnés et les dégâts de chaque Pokémon.",
+      "Ton équipe actuelle de chaque mode (dans le jeu) est comparée à l’équipe conseillée."
+    ]
+  },
+  {
+    "version": "1.7.0",
+    "date": "2026-12-23",
+    "notes": [
+      "« 🎯 Les Pokémon à aller chercher » : ceux qui te manquent et qui feraient le plus monter ton % (et le meilleur duo), avec où les trouver.",
+      "Nouvelle section « Pokédex chromatique » : ta progression par région, le bonus de stats et combien il en manque pour le prochain palier.",
+      "Plus rapide : « Toutes les Élites » et « Tous mes légendaires » calculent plusieurs combats en parallèle.",
+      "Tu peux fermer le panneau pendant un calcul : le bouton 🧮 montre l’avancement puis ✓ quand c’est fini.",
+      "Les résultats sont gardés quand tu fermes ou recharges le jeu.",
+      "Le calculateur te prévient quand une nouvelle version existe."
+    ]
+  },
+  {
+    "version": "1.6.0",
+    "date": "2026-12-23",
+    "notes": [
+      "Nouvelle section « L’équipe idéale » parmi tous les Pokémon du jeu, avec le meilleur goût de chacun."
+    ]
+  },
+  {
+    "version": "1.5.0",
+    "date": "2026-12-23",
+    "notes": [
+      "« 📈 Rang par rang » : un Pokémon détaillé du rang actuel au rang 5, avec la meilleure équipe à chaque étape."
+    ]
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-12-22",
+    "notes": [
+      "Nouvelle section « Qui monter en priorité »."
+    ]
+  },
+  {
+    "version": "1.3.1",
+    "date": "2026-12-22",
+    "notes": [
+      "La zone du légendaire s’ouvre toute seule pour placer l’équipe."
+    ]
+  }
+]
