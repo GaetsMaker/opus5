@@ -55,7 +55,7 @@
     async applyTeam(job) {
       const r = await api.runtime.sendMessage({ type: 'apply-team', job });
       return r?.ok
-        ? 'Équipe envoyée : regarde l’onglet du jeu.'
+        ? (job.kind === 'where' ? 'Regarde l’onglet du jeu.' : 'Équipe envoyée : regarde l’onglet du jeu.')
         : 'Ouvre d’abord le jeu dans un onglet de Firefox (ou recharge-le), puis réessaie.';
     },
   });

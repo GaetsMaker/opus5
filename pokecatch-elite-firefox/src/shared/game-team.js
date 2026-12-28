@@ -9,6 +9,8 @@
 //   6 shiny Élite), mons: [{ uid, id, num, name, where }] }
 // or, for the two daily modes of the Raids tab, job = { kind: 'candy' | 'bloc', size (6 or 10), mons }: the mode's page is
 // opened the way a player would (the Raids tab, then the mode's card) and its "Choisir l'équipe" window is used the same way.
+// Also job = { kind: 'where', name, mons: [{ id, num, name, region }] } (a species, then what it evolves from): the place
+// where it is met most often is opened on the game's map (see openWhere).
 'use strict';
 globalThis.PCEGameTeam = (() => {
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -285,6 +287,142 @@ globalThis.PCEGameTeam = (() => {
     return !!(await until(() => me.cancelled || teamButton(job), 3500)) && !me.cancelled;
   }
 
+  // ---------- where to catch a Pokémon ----------
+  // The game's Pokédex (menu Collection) is searched by number, which finds every species, seen or not; the species' card
+  // is opened and its "Où le trouver" places are read (one line per chapter, with the best chance of meeting it there,
+  // "30 %" or "jusqu'à 30 %"). The best place among the chapters already open (else among all), for the species or for
+  // what it evolves from, is tapped: the game then opens that chapter on its map. Nothing is started.
+  const dexCard = () => document.querySelector('.modal.dexcard-modal');
+  let cardOf = null; // the species whose card is open
+  async function openDex(me) {
+    if (document.querySelector('#screen-pokedex.active')) return true;
+    const tab = document.querySelector('button[data-screen="pokedex"]');
+    if (!tab) return false;
+    tab.click();
+    if (await until(() => me.cancelled || document.querySelector('#screen-pokedex.active'), 1500)) return !me.cancelled;
+    // the menu group may have to be open first
+    tab.closest('.nav-grp')?.querySelector('.nav-grp-h')?.click();
+    await wait(250);
+    tab.click();
+    return !!(await until(() => me.cancelled || document.querySelector('#screen-pokedex.active'), 2500)) && !me.cancelled;
+  }
+  // the filters of the Pokédex (status, regions, types, rarity…) could hide the species: they are taken away
+  async function clearDexFilters(me) {
+    for (let i = 0; i < 12 && !me.cancelled; i++) {
+      const b = document.querySelector('#dex-active [data-clear="all"]') || document.querySelector('#dex-active [data-clear]:not([data-clear="q"])');
+      if (!b) return;
+      b.click();
+      await wait(200);
+    }
+  }
+  function closeCard() {
+    const card = dexCard();
+    cardOf = null;
+    if (!card) return;
+    const x = card.querySelector('.dc-x');
+    if (x) x.click();
+    else document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+  }
+  // the species' cell: the search by number, then its region unfolded and brought into view (the grid only draws what is
+  // in view)
+  async function dexCell(mon, me) {
+    const input = document.querySelector('#dex-search');
+    if (!input) return null;
+    const sel = `#dex-regions .dex-cell[data-id="${CSS.escape(String(mon.id))}"]`;
+    if (input.value !== String(mon.num)) {
+      input.value = String(mon.num);
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+    let cell = await until(() => me.cancelled || document.querySelector(sel), 1500);
+    if (cell === true || me.cancelled) return null;
+    if (cell) return cell;
+    const sec = (mon.region && document.querySelector(`#dex-regions .dex-region[data-region="${CSS.escape(mon.region)}"]:not([hidden])`))
+      || document.querySelector('#dex-regions .dex-region:not([hidden])');
+    if (!sec) return null;
+    if (sec.classList.contains('folded')) {
+      sec.querySelector('.dex-region-head')?.click();
+      await wait(250);
+    }
+    sec.scrollIntoView({ block: 'start' });
+    cell = await until(() => me.cancelled || document.querySelector(sel), 1500);
+    return cell && cell !== true ? cell : null;
+  }
+  async function openCard(mon, me) {
+    if (cardOf === mon.id && dexCard()) return dexCard();
+    if (dexCard()) {
+      closeCard();
+      await until(() => !dexCard(), 1500);
+    }
+    const cell = await dexCell(mon, me);
+    if (!cell) return null;
+    cell.click();
+    const card = await until(() => me.cancelled || dexCard(), 3000);
+    if (!card || card === true) return null;
+    cardOf = mon.id;
+    await wait(150);
+    return card;
+  }
+  // the places of the card with a chance of meeting it ("30 %", "jusqu'à 30 %", "<1 %")
+  function wildRows(card) {
+    return [...card.querySelectorAll('.dex-where li[data-ch]')].map((li) => {
+      const info = (li.querySelector('small')?.textContent || '').replace(/\s+/g, ' ').trim();
+      const m = /(<\s*1|\d+(?:[.,]\d+)?)\s*%/.exec(info);
+      return m && {
+        ch: li.dataset.ch, lock: li.classList.contains('lk'), pct: m[1].includes('<') ? 0.5 : parseFloat(m[1].replace(',', '.')),
+        place: (li.querySelector('b')?.textContent || '').replace(/\s+/g, ' ').trim(), zones: (li.querySelector('span')?.textContent || '').replace(/\s+/g, ' ').trim(), info,
+      };
+    }).filter(Boolean);
+  }
+  const better = (a, b) => !b || (!a.lock && b.lock) || (a.lock === b.lock && a.pct > b.pct);
+  async function openWhere(job, me) {
+    const label = `<b>${esc(job.name)}</b>`;
+    banner(`Recherche de ${label} dans le Pokédex du jeu…`, { busy: true, cancel: true, top: true });
+    const other = openPicker();
+    if (other) {
+      (other.querySelector('[data-evt-close]') || other).click();
+      await wait(300);
+    }
+    if (!(await openDex(me))) {
+      if (!me.cancelled) banner(`Je n’ai pas trouvé le Pokédex du jeu (menu Collection) : ouvre-le et cherche ${label} pour voir où le trouver.`, { autoHide: 12000, top: true });
+      return { ok: false };
+    }
+    await clearDexFilters(me);
+    let best = null, found = 0;
+    for (const mon of job.mons) {
+      if (me.cancelled) return { ok: false };
+      banner(mon.id === job.mons[0].id ? `Où trouver ${label}…` : `Où trouver ${label} : je regarde aussi <b>${esc(mon.name)}</b>, dont il évolue…`, { busy: true, cancel: true, top: true });
+      const card = await openCard(mon, me);
+      if (!card) continue;
+      found++;
+      for (const r of wildRows(card)) if (better(r, best)) best = { ...r, mon };
+    }
+    if (me.cancelled) return { ok: false };
+    if (!found) {
+      banner(`Je n’ai pas trouvé ${label} dans le Pokédex du jeu : cherche-le par son numéro (${esc(job.mons[0].num)}) pour voir où le trouver.`, { autoHide: 12000, top: true });
+      return { ok: false };
+    }
+    if (!best) {
+      // no wild place: the card of the species stays open, with what the game says (egg, evolution, raid, event…)
+      await openCard(job.mons[0], me);
+      banner(`${label} ne se rencontre pas à l’état sauvage${job.mons.length > 1 ? ', ni ce dont il évolue' : ''} : sa fiche dit comment l’obtenir (« Où le trouver »).`, { autoHide: 14000, top: true });
+      return { ok: true };
+    }
+    const card = await openCard(best.mon, me);
+    const li = card && card.querySelector(`.dex-where li[data-ch="${CSS.escape(best.ch)}"]`);
+    const evo = best.mon.id !== job.mons[0].id ? ` (attrape <b>${esc(best.mon.name)}</b> chromatique, puis fais-le évoluer)` : '';
+    const what = `<b>${esc(best.place)}</b>${best.zones ? ` (${esc(best.zones)})` : ''} · ${esc(best.info)}`;
+    const lock = best.lock ? ' Ce chapitre n’est pas encore débloqué.' : '';
+    if (!li) {
+      banner(`Le meilleur endroit pour ${label}${evo} : ${what}.${lock}`, { autoHide: 16000, top: true });
+      return { ok: true };
+    }
+    li.click();
+    cardOf = null;
+    const map = await until(() => document.querySelector('#screen-map.active'), 3000);
+    banner(`${map ? '✓ ' : ''}Le meilleur endroit pour ${label}${evo} : ${what}.${lock}${map && !best.lock ? ' Lance ce chapitre depuis la carte pour le capturer.' : ''}`, { autoHide: 16000, top: true });
+    return { ok: true };
+  }
+
   const whereTxt = (m) => (m.why ? m.why : m.refused ? 'a été refusé par le jeu (regarde son message)'
     : m.where === 'pension' ? 'est en pension' : m.where === 'under' ? 'est au Souterrain' : 'est introuvable dans le PC du jeu');
 
@@ -292,6 +430,16 @@ globalThis.PCEGameTeam = (() => {
     if (current && !current.done) current.cancelled = true;
     const me = { job, cancelled: false, done: false };
     current = me;
+    if (job.kind === 'where') {
+      try {
+        return await openWhere(job, me);
+      } catch (e) {
+        banner(`La recherche a échoué : ${esc(e.message || e)}`, { autoHide: 10000, top: true });
+        return { ok: false };
+      } finally {
+        me.done = true;
+      }
+    }
     const ev = EVENTS[job.kind];
     const label = `<b>${esc(job.boss)}</b>${job.tier ? ` (${esc(job.tier)})` : ''}`;
     const de = ev ? evText(ev.de, job) : `de ${label}`;

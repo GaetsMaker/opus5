@@ -229,6 +229,11 @@ function template(mode) {
         </section>
         <section class="card panel" data-panel="sd">
           <h2>Pokédex chromatique</h2>
+          <div class="sd-mon">
+            <h3 class="sub"><i class="it it-shiny-charm"></i>Pour un Pokémon de ta boîte</h3>
+            <label>Pokémon : <select id="sd-mon"></select></label>
+            <div id="sd-mon-out"></div>
+          </div>
           <div id="sd-out"></div>
         </section>
       </div>
@@ -276,7 +281,7 @@ async function start(env) {
     const PREF_KEY = 'pce-prefs';
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); } catch { saved = {}; }
-    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2', msRank: 0, crType: null, blBoss: null, blTaste: null, lend: true, lendHide: [], lendAdd: [], wbBoost: 1, tab: 'leg', sub: {}, megaSel: null, dayApplied: '' }, saved);
+    const pref = Object.assign({ boss: '150:150', tier: 5, lv: 'real', away: true, onlyUnl: true, region: 'all', bossQ: '', boxQ: '', boxF: 'all', sort: 'score', dir: -1, custom: [], drRank: 5, drShiny: '0.2', msRank: 0, sdMon: null, crType: null, blBoss: null, blTaste: null, lend: true, lendHide: [], lendAdd: [], wbBoost: 1, tab: 'leg', sub: {}, megaSel: null, dayApplied: '' }, saved);
     pref.sub = Object.assign({ prog: 'up', ev: 'mega', tools: 'box' }, pref.sub);
     const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch { /* private mode */ } };
 
@@ -1425,9 +1430,79 @@ async function start(env) {
     const FORMS_OF = {};
     for (const d of Object.values(DEX)) if (d.base && d.base !== d.id) (FORMS_OF[d.base] ||= []).push(d.id);
     const shinyRegion = (id) => { const d = DEX[id]; return d?.mega && d.base && DEX[d.base] ? DEX[d.base].region : d?.region; };
+    // where to catch a species: the game's Pokédex is searched for it, and for what it evolves from (a shiny caught before it
+    // evolves counts too), and the place where it is met most often is opened on the game's map (game-team.js)
+    const catchOf = (id) => (DEX[id]?.mega && DEX[id].base && DEX[DEX[id].base] ? DEX[id].base : id);
+    function chainOf(id) {
+      const out = [catchOf(id)];
+      for (let i = 0; i < 3; i++) {
+        const x = out[out.length - 1];
+        const f = FR.where?.[x]?.f?.[0] ?? (DEX[x]?.base && DEX[x].base !== x ? DEX[x].base : null);
+        if (f == null || out.includes(f) || !DEX[f]) break;
+        out.push(f);
+      }
+      return out;
+    }
+    const whereJob = (id) => ({ kind: 'where', name: nameOf(catchOf(id)),
+      mons: chainOf(id).map((x) => ({ id: x, num: DEX[x]?.num ?? x, name: nameOf(x), region: DEX[x]?.region || null })) });
+    async function goWhere(id) {
+      try {
+        const msg = await env.applyTeam(whereJob(+id));
+        if (msg) toast(msg);
+      } catch (e) {
+        toast('Impossible d’ouvrir le jeu : ' + e.message);
+      }
+    }
+    // one Pokémon to catch: its picture, name and places (from the guide); a tap opens its best place in the game
+    const easyFirst = (ids) => [...ids].sort((a, c) => (FR.where?.[c]?.c || 0) - (FR.where?.[a]?.c || 0) || a - c);
+    const goChip = '<span class="sd-go"><i class="it it-town-map"></i>Y aller</span>';
+    const missRow = (id) => (env.applyTeam
+      ? `<div class="sdm go" role="button" tabindex="0" data-go="${id}" title="Ouvrir dans le jeu l’endroit où il apparaît le plus">${spr(id, 32)}<div><b>${esc(nameOf(id))}</b>${whereHtml(id, 2)}</div>${goChip}</div>`
+      : `<div class="sdm">${spr(id, 32)}<div><b>${esc(nameOf(id))}</b>${whereHtml(id, 2)}</div></div>`);
+    function renderShinyMon(rows, top) {
+      const sel = $('#sd-mon');
+      const out = $('#sd-mon-out');
+      const regOf = (m) => shinyRegion(m.id);
+      const list = [...BOX].sort((a, c) => (c.shiny ? 1 : 0) - (a.shiny ? 1 : 0) || (top.has(c.uid) ? 1 : 0) - (top.has(a.uid) ? 1 : 0)
+        || nameOf(a.id).localeCompare(nameOf(c.id), 'fr') || engine.rankOf(c) - engine.rankOf(a) || c.level - a.level);
+      if (!list.some((m) => m.uid === pref.sdMon)) pref.sdMon = (list.find((m) => m.shiny && top.has(m.uid)) || list.find((m) => m.shiny))?.uid || null;
+      sel.innerHTML = '<option value="">— choisis —</option>' + list.map((m) => `<option value="${esc(m.uid)}">${esc(nameOf(m.id))}${m.shiny ? ' ★' : ''} · R${engine.rankOf(m)} · Niv. ${m.level}${
+        REGION_FR[regOf(m)] ? ' · ' + esc(REGION_FR[regOf(m)]) : ''}${top.has(m.uid) ? ' · dans ta meilleure équipe' : ''}</option>`).join('');
+      sel.value = pref.sdMon || '';
+      const m = pref.sdMon && byUid(pref.sdMon);
+      if (!m) { out.innerHTML = '<p class="small muted">Choisis un Pokémon : tu verras quels chromatiques de sa région attraper pour augmenter ses stats, et où.</p>'; return; }
+      const reg = regOf(m);
+      const x = rows.find((r) => r.r.key === reg);
+      const regName = esc(REGION_FR[reg] || reg);
+      const head = `<div class="sd-who">${spr(m.id, 44)}<div><b>${esc(nameOf(m.id))}</b>${m.shiny ? ' <span class="shiny">★</span>' : ''}${kindTag(m)}
+        <div class="small muted">R${engine.rankOf(m)} · Niv. ${m.level} · région ${regName}</div></div></div>`;
+      if (!x) { out.innerHTML = head + `<p class="small">La région ${regName} n’a pas de Pokédex chromatique.</p>`; return; }
+      const pct = (v) => `${Math.round(v * 100)} %`;
+      const info = x.info;
+      const done = info.step >= info.steps;
+      // its stats (with the boss and level chosen in Légendaires), now, at the next step, with the Pokédex complete
+      const b = currentBoss(), tier = pref.tier;
+      const tot = (bonus) => { const st = engine.statsOf({ ...prep(m), shiny: true, _shinyBonus: bonus }, zoneLv(b, tier), tier); return STATS.reduce((a, k) => a + st[k], 0); };
+      const max = info.per * info.steps;
+      const statLine = m.shiny
+        ? `<div class="small">Total de ses stats (${esc(TIER_FR[tier] || 'Normal')}) : <b>${num(tot(info.bonus), 0)}</b>${done ? ' (bonus maximum)'
+          : ` → <b>${num(tot(info.bonus + info.per), 0)}</b> avec ${info.need} de plus → <b>${num(tot(max), 0)}</b> au complet`}</div>`
+        : '';
+      const note = m.shiny ? ''
+        : `<div class="tip"><i class="it it-electirizer"></i>Ton ${esc(nameOf(m.id))} n’est pas chromatique : le bonus du Pokédex chromatique ne compte que pour les Pokémon chromatiques.
+          Attrape-le d’abord en chromatique${env.applyTeam ? ` <button type="button" class="ghost small-btn" data-go="${catchOf(m.id)}"><i class="it it-town-map"></i>Où l’attraper</button>` : ''}.</div>`;
+      const firsts = easyFirst(x.missing).slice(0, 8);
+      out.innerHTML = `${head}${note}
+        <div class="small">Pokédex chromatique de ${regName} : <b>${info.n} / ${info.all}</b> · bonus <b>+${pct(info.bonus)}</b> de stats
+          ${done ? '· ✓ complet' : `· encore <b>${info.need}</b> chromatique${info.need > 1 ? 's' : ''} de ${regName} pour <b>+${pct(info.bonus + info.per)}</b> (jusqu’à +${pct(max)} au complet)`}</div>
+        ${statLine}
+        ${firsts.length ? `<p class="small muted">${env.applyTeam ? 'Touche un Pokémon : le calculateur ouvre sa fiche dans le Pokédex du jeu, puis le chapitre où il apparaît le plus souvent (parmi ceux que tu as débloqués). ' : ''}Les plus faciles à attraper d’abord :</p>
+          <div class="sdmiss">${firsts.map(missRow).join('')}</div>
+          ${x.missing.length > firsts.length ? `<button type="button" class="ghost" data-sd="${esc(reg)}" data-sd-show="1">Voir les ${x.missing.length} chromatiques qui manquent à ${regName}</button>` : ''}` : ''}`;
+    }
     function renderShiny() {
       const out = $('#sd-out');
-      if (!SAVE) { out.innerHTML = ''; return; }
+      if (!SAVE) { out.innerHTML = ''; $('#sd-mon-out').innerHTML = ''; $('#sd-mon').innerHTML = ''; return; }
       const dex = SAVE.raw?.dex || null;
       const has = (id) => !!(dex && (dex[id]?.shiny || (FORMS_OF[id] || []).some((f) => dex[f]?.shiny)));
       const top = last && !staleOf(last) && last.results?.[0] ? new Set(last.results[0].mons.map((m) => m.uid)) : new Set();
@@ -1437,6 +1512,7 @@ async function start(env) {
         const inTeam = mine.filter((m) => top.has(m.uid)).length;
         return { r, info, mine, inTeam, missing: r.shinyDexIds.filter((id) => !has(id)) };
       });
+      renderShinyMon(rows, top);
       const pct = (x) => `${Math.round(x * 100)} %`;
       const best = rows.filter((x) => x.info.step < x.info.steps && x.mine.length)
         .map((x) => ({ x, v: (x.mine.length + 3 * x.inTeam) / Math.max(1, x.info.need) })).sort((a, c) => c.v - a.v)[0];
@@ -1457,8 +1533,8 @@ async function start(env) {
       const opened = rows.find((x) => x.r.key === sdOpen);
       const list = opened
         ? `<h3 class="sub">${esc(REGION_FR[opened.r.key] || opened.r.key)} : les ${opened.missing.length} chromatiques qui manquent <span class="small muted">(les plus faciles à attraper d’abord)</span></h3>
-          <div class="sdmiss">${[...opened.missing].sort((a, c) => (FR.where?.[c]?.c || 0) - (FR.where?.[a]?.c || 0) || a - c)
-            .map((id) => `<div class="sdm">${spr(id, 32)}<div><b>${esc(nameOf(id))}</b>${whereHtml(id, 2)}</div></div>`).join('')}</div>`
+          ${env.applyTeam ? '<p class="small muted">Touche un Pokémon pour ouvrir dans le jeu le chapitre où il apparaît le plus souvent.</p>' : ''}
+          <div class="sdmiss">${easyFirst(opened.missing).map(missRow).join('')}</div>`
         : '';
       out.innerHTML = `<p class="small muted">Chaque tranche de 10 % du Pokédex chromatique d’une région donne <b>+${pct(rows[0]?.info.per || 0.02)} de stats</b>
         à tous tes Pokémon chromatiques de cette région (Méga compris), jusqu’à +${pct((rows[0]?.info.per || 0.02) * (rows[0]?.info.steps || 10))} quand il est complet.
@@ -2165,13 +2241,21 @@ async function start(env) {
     }
     $('#ms-stop').addEventListener('click', cancelAll);
     $('#ms-rank').addEventListener('change', (e) => { pref.msRank = +e.target.value; savePref(); renderDream(); });
-    $('#sd-out').addEventListener('click', (e) => {
+    const sdPanel = $('[data-panel="sd"]');
+    sdPanel.addEventListener('click', (e) => {
+      const g = e.target.closest('[data-go]');
+      if (g) { goWhere(g.dataset.go); return; }
       const d = e.target.closest('[data-sd]');
       if (!d) return;
-      sdOpen = sdOpen === d.dataset.sd ? null : d.dataset.sd;
+      sdOpen = sdOpen === d.dataset.sd && !d.dataset.sdShow ? null : d.dataset.sd;
       renderShiny();
       if (sdOpen) $('#sd-out h3.sub')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
+    sdPanel.addEventListener('keydown', (e) => {
+      const g = (e.key === 'Enter' || e.key === ' ') && e.target.closest('[data-go]');
+      if (g) { e.preventDefault(); goWhere(g.dataset.go); }
+    });
+    $('#sd-mon').addEventListener('change', (e) => { pref.sdMon = e.target.value || null; savePref(); renderShiny(); });
     $('#dr-stop').addEventListener('click', cancelAll);
     $('#dr-rank').addEventListener('change', (e) => { pref.drRank = +e.target.value; savePref(); renderDream(); });
     $('#dr-shiny').addEventListener('change', (e) => { pref.drShiny = e.target.value; savePref(); renderDream(); });

@@ -12,6 +12,7 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - cherche **l'équipe idéale parmi tous les Pokémon du jeu** (sans regarder ta boîte), et te dit lesquels tu as déjà ;
 - te dit **quels Pokémon aller chercher** : ceux qui te manquent et qui feraient le plus monter ton %, avec où les trouver ;
 - suit ton **Pokédex chromatique** région par région : le bonus de stats qu'il te donne et combien il en manque pour le suivant ;
+  pour un Pokémon de ta boîte, quels chromatiques de sa région attraper, et **ouvre dans le jeu** le lieu où chacun apparaît le plus ;
 - calcule à part la meilleure équipe pour la **Fabrique de bonbons** (type du jour) et pour le **boss des Pokéblocs** (boss et goût du jour) ;
 - prépare **Arceus, le world boss** : tes 3 attaques du bouclier avec leurs dégâts, qui monter pour taper plus fort, et la meilleure équipe pour le combat de capture ;
 - te dit **quel Pokémon monter en priorité** (niveau ou rang) pour gagner le plus de % de victoire contre le légendaire choisi.
@@ -235,6 +236,24 @@ le **bonus de stats** que ça donne à tous tes Pokémon chromatiques de cette r
 jusqu'à +20 %), **combien il en manque pour le palier suivant**, et combien de tes chromatiques en profitent (dont ceux de ta
 meilleure équipe). Un conseil indique la région la plus rentable. **Voir les … qui manquent** liste les espèces à attraper en
 chromatique, les plus faciles d'abord, avec où les trouver.
+
+**Pour un Pokémon de ta boîte** (en haut de la section) : choisis un de tes Pokémon (les chromatiques d'abord). Le calculateur
+montre sa région, le Pokédex chromatique de cette région, le bonus qu'il lui donne, combien de chromatiques il manque pour le
+palier suivant, et le **total de ses stats** maintenant, au palier suivant et au complet (avec le légendaire et l'Élite choisis
+dans l'onglet Légendaires). Suivent les 8 chromatiques de sa région les plus faciles à attraper (puis la liste complète). Si ton
+Pokémon n'est pas chromatique, le calculateur te prévient : le bonus ne compte que pour les chromatiques.
+
+**Y aller** : touche un Pokémon de ces listes. Le panneau se ferme et, sur la page du jeu, le calculateur fait ce que tu ferais :
+il ouvre le **Pokédex du jeu** (menu Collection), enlève ses filtres, cherche le Pokémon par son numéro (ça marche même si tu ne
+l'as jamais vu), ouvre sa fiche et lit **« Où le trouver »** : pour chaque chapitre, la meilleure chance de le rencontrer
+(« 30 % », « jusqu'à 30 % »). Il touche le chapitre au meilleur % parmi ceux que tu as débloqués, et le jeu ouvre ce chapitre sur
+sa carte. Un bandeau rappelle le lieu, le % et la condition (nuit, pluie…). Il ne lance rien : c'est toi qui lances le chapitre.
+- Il regarde aussi ce dont le Pokémon évolue (jusqu'à deux étapes) : un chromatique attrapé avant d'évoluer compte aussi. Si
+  l'évolution précédente se rencontre plus souvent, il ouvre son lieu et te dit de la faire évoluer.
+- Si aucun chapitre débloqué ne convient, il ouvre le meilleur quand même et te prévient qu'il n'est pas encore débloqué.
+- Si le Pokémon ne se rencontre pas à l'état sauvage (légendaire, œuf, échange, événement…), sa fiche du jeu reste ouverte :
+  « Où le trouver » dit comment l'obtenir.
+- Dans Firefox, le calculateur est dans son propre onglet : il passe la main à l'onglet du jeu, qui doit être ouvert.
 
 ### Qui monter en priorité
 

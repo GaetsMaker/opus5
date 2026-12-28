@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.13.0",
+    "notes": [
+      "Pokédex chromatique : choisis un Pokémon de ta boîte pour voir le Pokédex chromatique de sa région, son bonus, combien il en manque pour le palier suivant, le total de ses stats maintenant, au palier suivant et au complet, et les chromatiques de sa région les plus faciles à attraper.",
+      "« Y aller » : touche un Pokémon de ces listes. Le calculateur ouvre sa fiche dans le Pokédex du jeu, puis le chapitre où il apparaît le plus souvent (parmi ceux que tu as débloqués). Il regarde aussi ce dont il évolue, et un bandeau rappelle le lieu, le % et la condition (nuit, pluie…)."
+    ]
+  },
+  {
     "version": "1.12.1",
     "notes": [
       "Équipe idéale : un Pokémon chromatique de l’équipe n’est plus marqué « dans ta boîte » si tu ne l’as qu’en normal. L’étiquette orange « pas chromatique dans ta boîte » le signale, et le total compte à part les Pokémon que tu as seulement en normal."
