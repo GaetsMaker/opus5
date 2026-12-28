@@ -1,11 +1,20 @@
 {
-  "version": "1.16.0",
+  "version": "1.16.1",
   "files": {
     "orion": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-orion.zip",
     "firefox": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js"
   },
   "changes": [
+    {
+      "version": "1.16.1",
+      "notes": [
+        "Les prochaines mises à jour se téléchargeront depuis la page des versions sur GitHub, qui compte les téléchargements : un simple total, rien sur toi. Rien d’autre ne change."
+      ],
+      "en": [
+        "The next updates will be downloaded from the releases page on GitHub, which counts the downloads: just a total, nothing about you. Nothing else changes."
+      ]
+    },
     {
       "version": "1.16.0",
       "notes": [
@@ -65,15 +74,6 @@
         "Nouveau : Raid Méga légendaire (onglet Événements). La Méga de la semaine, tes étapes pour chacune des 8 Méga (capture, Élite I à V, capture chromatique), et la meilleure équipe pour la prochaine étape. La capture se calcule comme une Élite I et la capture chromatique comme une Élite V, comme dans le jeu. « 🎮 » place l’équipe dans la page du raid (onglet Raids).",
         "Le type du jour de la Fabrique et le boss et le goût du jour des Pokéblocs sont repris tout seuls du programme du jour du jeu.",
         "Correction : depuis la refonte de l’Élite dans le jeu, l’addon lisait l’ancienne progression. Il lit maintenant la nouvelle (palier réussi depuis la refonte)."
-      ]
-    },
-    {
-      "version": "1.10.0",
-      "notes": [
-        "Nouvelle section « Arceus (world boss) ».",
-        "Attaque du bouclier : tes 3 attaques du jour (6 Pokémon chacune), les dégâts de chacune et du jour, avec le bonus du jour si tu le choisis. Le calcul est celui du jeu : pas de combat, seule compte la puissance (Attaque ou Attaque Spé. la plus haute, niveau, rang, chromatique).",
-        "« Pour taper plus fort » : les rangs ou niveaux qui ajoutent le plus de dégâts par jour.",
-        "Capture d’Arceus : la meilleure équipe pour le combat de capture (mode normal, niveau 100, sans emprunt), qui gagne à coup sûr et le plus vite. Arceus est aussi dans la liste des légendaires (Sinnoh). Pendant les 24 h de capture, « 🎮 » place l’équipe toute seule dans la page du world boss (onglet Raids)."
       ]
     }
   ]
