@@ -1,6 +1,7 @@
 // Runs on the game page: copies the game's save (browser storage of the page, key "gachamon-save-v1")
 // into the add-on's own storage, adds a small 🧮 button that opens the calculator, and puts in the game the teams
-// sent from the calculator (game-team.js).
+// sent from the calculator (game-team.js). On a legendary's page, shows the team's win rate and a button to put the best team in
+// place (game-buttons.js).
 // The save never leaves the browser.
 (() => {
   'use strict';
@@ -76,6 +77,37 @@
 
   // a team chosen in the calculator, to put in the game (game-team.js)
   api.runtime.sendMessage({ type: 'game-here' }).catch(() => {});
+  // ---------- the buttons on the legendaries' pages (game-buttons.js) ----------
+  // The calculation runs in the add-on's background page, never on the game's page. It is asked how far it is a few times a
+  // second: that also keeps the background page awake (Firefox unloads it after 30 s without messages).
+  const ask = (msg) => api.runtime.sendMessage(msg);
+  let job = null;
+  async function calc(what, req, onProgress) {
+    if (!(await sync())) return { ok: false, why: 'save' };
+    const { id } = await ask({ type: 'lz-run', what, req });
+    if (what === 'best') job = id;
+    for (;;) {
+      await new Promise((r) => setTimeout(r, what === 'best' ? 300 : 120));
+      const s = await ask({ type: 'lz-ping', id });
+      if (!s || s.lost) throw new Error('le calcul s’est arrêté, réessaie');
+      if (s.error) throw new Error(s.error);
+      if (s.result) return s.result;
+      if (onProgress && s.p) onProgress(s.p);
+    }
+  }
+  let lzOn = true;
+  const buttons = globalThis.PCEGameButtons.start({
+    enabled: () => lzOn,
+    mine: (req) => calc('mine', req),
+    best: (req, onProgress) => calc('best', req, onProgress),
+    cancel: () => { ask({ type: 'lz-cancel', id: job }).catch(() => {}); },
+    place: (team) => globalThis.PCEGameTeam.start(team, { auto: true }),
+    details: (req) => { ask({ type: 'open-calc', req }); },
+  });
+  const setLz = (v) => { lzOn = v !== 'off'; buttons.refresh(); };
+  api.storage.local.get(['lz']).then((s) => setLz(s.lz)).catch(() => {});
+  api.storage.onChanged.addListener((ch, area) => { if (area === 'local' && ch.lz) setLz(ch.lz.newValue); });
+
   api.runtime.onMessage.addListener((msg, sender, sendResponse) => {
     if (msg?.type !== 'apply-team') return undefined;
     globalThis.PCEGameTeam.start(msg.job);

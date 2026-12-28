@@ -9,7 +9,7 @@
     return r.json();
   };
 
-  await PCECalc.start({
+  const app = await PCECalc.start({
     root: document.getElementById('pce-root'),
     mode: 'page',
     async loadAssets() {
@@ -60,6 +60,26 @@
     },
   });
 
+  // the buttons on the legendaries' pages: on unless switched off here
+  const box = document.querySelector('[data-panel="box"]');
+  if (box) {
+    const { lz } = await api.storage.local.get(['lz']);
+    const el = document.createElement('div');
+    el.className = 'fab-set small';
+    const label = document.createElement('label');
+    const input = Object.assign(document.createElement('input'), { type: 'checkbox', checked: lz !== 'off' });
+    label.append(input, ' ', Object.assign(document.createElement('b'), { textContent: 'Boutons sur les pages des légendaires, dans le jeu' }));
+    el.append(label, Object.assign(document.createElement('span'), { className: 'muted', textContent: ' · ton % de victoire et « Mettre la meilleure équipe », sous l’équipe de chaque légendaire' }));
+    input.addEventListener('change', () => api.storage.local.set({ lz: input.checked ? 'on' : 'off' }));
+    box.append(el);
+  }
+  // opened from a legendary's page: shows it
+  const from = /^#z=(\d+),(\d+),(\d)$/.exec(location.hash);
+  if (from) {
+    history.replaceState(null, '', location.pathname);
+    app?.game.show({ zone: +from[1], foe: +from[2] || null, tier: +from[3] });
+  }
+
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden && document.title.startsWith('✓')) document.title = 'Calculateur Élite PokeCatch';
   });
@@ -67,6 +87,7 @@
   api.runtime.onMessage.addListener((msg, sender, sendResponse) => {
     if (msg?.type !== 'focus-calc') return;
     sendResponse(true);
+    if (msg.req) app?.game.show(msg.req);
     api.tabs.getCurrent().then((t) => {
       if (!t) return;
       api.tabs.update(t.id, { active: true });

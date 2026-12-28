@@ -5,7 +5,8 @@
 // If the legendary's page is not open, it is opened the way a player would: the chapter card opens the game's map,
 // then the region, then the legendary's zone. If that fails (or for a Méga raid), a banner asks the player to open it
 // and the team is placed as soon as its button appears.
-// PCEGameTeam.start(job) with job = { zoneId, region, mega, boss, tier (text), tierNum (0 normal, 1-5 Élite,
+// PCEGameTeam.start(job, { auto }) with auto = true (the button on the legendary's own page): the window closes by itself once
+// everyone is in place; and job = { zoneId, region, mega, boss, tier (text), tierNum (0 normal, 1-5 Élite,
 //   6 shiny Élite), mons: [{ uid, id, num, name, where }] }
 // or, for the two daily modes of the Raids tab, job = { kind: 'candy' | 'bloc', size (6 or 10), mons }: the mode's page is
 // opened the way a player would (the Raids tab, then the mode's card) and its "Choisir l'équipe" window is used the same way.
@@ -426,7 +427,7 @@ globalThis.PCEGameTeam = (() => {
   const whereTxt = (m) => (m.why ? m.why : m.refused ? 'a été refusé par le jeu (regarde son message)'
     : m.where === 'pension' ? 'est en pension' : m.where === 'under' ? 'est au Souterrain' : 'est introuvable dans le PC du jeu');
 
-  async function start(job) {
+  async function start(job, { auto = false } = {}) {
     if (current && !current.done) current.cancelled = true;
     const me = { job, cancelled: false, done: false };
     current = me;
@@ -493,8 +494,13 @@ globalThis.PCEGameTeam = (() => {
       }
       await wait(250);
       const r = await fill(pick, job, (t) => banner(t, { busy: true, cancel: true }));
-      if (me.cancelled) { banner('Placement annulé.', { autoHide: 4000 }); return { ok: false }; }
-      if (r.already) {
+      if (me.cancelled) { banner('Placement annulé.', { autoHide: 4000 }); return { ok: false, cancelled: true }; }
+      if (auto && !r.missing.length) {
+        // back to the legendary's page, which shows the new team and its win rate
+        (pick.querySelector('[data-evt-close]') || pick).click();
+        await until(() => !openPicker(), 1500, 50);
+        banner(`✓ Équipe placée ${pour}.`, { autoHide: 3500 });
+      } else if (r.already) {
         banner(`✓ Cette équipe est déjà en place ${pour}.`, { autoHide: 7000 });
       } else if (!r.missing.length) {
         banner(`✓ Équipe placée ${pour} : ${r.placed.length} / ${job.mons.length}. Vérifie-la puis ${ev ? 'lance-toi' : 'lance le combat'}.`, { autoHide: 9000 });

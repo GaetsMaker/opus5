@@ -16,7 +16,9 @@
 //   createRunner(DATA) -> object with postMessage(msg) and onmessage / onerror, answering like calc-handler.js
 //   onClose()      closes the panel (overlay only)
 //   applyTeam(job) puts a team into the game (optional; see game-team.js) and returns a message for the player, if any
+//   headless       true: nothing is drawn, only .game is used (Firefox's background page)
 // }
+// It returns { refresh(), game }; "game" answers the buttons on the game's own pages (game-buttons.js).
 'use strict';
 globalThis.PCECalc = { start };
 
@@ -459,7 +461,7 @@ async function start(env) {
       return min < 1 ? 'à l’instant' : min < 60 ? `il y a ${min} min` : min < 48 * 60 ? `il y a ${Math.round(min / 60)} h` : `il y a ${Math.round(min / 1440)} jours`;
     };
     // a result computed with another box (or other settings) than the one on screen
-    const staleOf = (r) => !!r && (r.fp !== boxFp || r.lv !== pref.lv || r.away !== pref.away || (r.lend || 'off') !== lendFp());
+    const staleOf = (r) => !!r && (r.fp !== boxFp || (!r.game && (r.lv !== pref.lv || r.away !== pref.away || (r.lend || 'off') !== lendFp())));
     const stamp = () => ({ fp: boxFp, lv: pref.lv, away: pref.away, lend: lendFp(), at: Date.now() });
 
     // ---------- the save ----------
@@ -470,11 +472,13 @@ async function start(env) {
     // what the results depend on: the box (each Pokémon as it is), the shiny Pokédex bonuses and the game data.
     // Results stay valid while it does not change, whenever the save was written.
     let boxFp = '';
+    const monText = (m) => `${m.uid}|${m.id}|${m.level}|${m.rank}|${m.shiny ? 1 : 0}|${m._source}|${JSON.stringify(m.taste || 0)}|${(m.ban || []).join(',')};`;
+    const dexText = () => Object.keys(REGION_FR).map((r) => `${r}:${engine.shinyDexInfo(r).bonus};`).join('');
     function fingerprint() {
       let h = 2166136261;
       const add = (str) => { for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } };
-      for (const m of BOX) add(`${m.uid}|${m.id}|${m.level}|${m.rank}|${m.shiny ? 1 : 0}|${m._source}|${JSON.stringify(m.taste || 0)}|${(m.ban || []).join(',')};`);
-      for (const r of Object.keys(REGION_FR)) add(`${r}:${engine.shinyDexInfo(r).bonus};`);
+      for (const m of BOX) add(monText(m));
+      add(dexText());
       add(DATA.meta?.version || '');
       return `${(h >>> 0).toString(36)}.${BOX.length}`;
     }
@@ -552,7 +556,11 @@ async function start(env) {
     // can a friend's Pokémon be borrowed against this boss (the League of its region won)?
     const lendHere = (b) => !b || (!b.wb && leagueWon(b.region));
     const lentFor = (b) => (pref.lend && lendHere(b) ? lendAll().filter((x) => !lentWhy(x)).map(lentMon) : []);
-    const poolFor = (b) => [...poolMons(), ...lentFor(b)];
+    // While the journey to a new region is not over (its League), the game keeps the Pokémon of the two sides apart
+    // (save.link): those of the new region fight there, the others everywhere else.
+    const sideReg = (r) => { const k = r === 'kanto2' ? 'johto' : r; return REGION_FR[k] ? k : 'kanto'; };
+    const canGo = (m, b) => { const to = SAVE?.raw?.link?.to; return !to || !b || (sideReg(b.region) === to) === (sideReg(m.reg) === to); };
+    const poolFor = (b) => [...poolMons().filter((m) => canGo(m, b)), ...lentFor(b)];
     const lentByUid = (uid) => { const x = lendAll().find((y) => y.uid === uid); return x ? lentMon(x) : null; };
     const anyUid = (uid) => byUid(uid) || lentByUid(uid);
     // what the search results depend on, beyond the box: the friends' Pokémon that can be borrowed today
@@ -825,7 +833,9 @@ async function start(env) {
         out.innerHTML = html + '<p class="err">Aucune équipe possible avec ta boîte pour ce boss (règles de l’Élite).</p>';
         return;
       }
-      const how = last.quick
+      const how = last.game
+        ? 'depuis la page du légendaire dans le jeu : seulement tes Pokémon du PC, à leur vrai niveau, chaque équipe jouée sur 1 000 combats.'
+        : last.quick
         ? 'calcul rapide : la meilleure équipe, vérifiée sur 200 combats. Touche « <i class="it it-thunder-stone"></i>Calculer les meilleures équipes » pour 3 équipes vérifiées sur 600 combats.'
         : 'les 3 meilleures équipes trouvées, chacune vérifiée sur 600 combats.';
       const noLend = last.ownBest != null && !last.results.some((r) => r.mons.some((m) => m.lent))
@@ -1782,7 +1792,7 @@ async function start(env) {
 
     // ---------- into the game ----------
     function jobOf(mons, bossKey, tier) {
-      const b = bossByKey(bossKey);
+      const b = bossByKey(bossKey) || DATA.bosses.find((x) => x.key === bossKey);
       return {
         // Arceus: its capture team is on the world boss page; a Méga: on the Raid Méga légendaire page (both in the Raids tab)
       ...(b.wb ? { kind: 'wb' } : b.mega ? { kind: 'mega' } : {}),
@@ -2379,6 +2389,165 @@ async function start(env) {
       });
     }
 
+    // ---------- the buttons on the game's own pages (game-buttons.js) ----------
+    // req = { zone: the legendary zone's id, foe: the species on display (Deoxys has 4) if known, tier: 0 normal, 1-5 Élite,
+    // 6 shiny Élite }. What the game would really send: the Pokémon in the PC, at their real level, in the zone's own team.
+    const zoneBoss = (req) => {
+      const all = DATA.bosses.filter((b) => b.zoneId === req.zone && !b.mega && !b.wb);
+      const foe = req.foe || SAVE?.raw?.aurora?.id; // Deoxys: the form of the week
+      return all.find((b) => b.foeId === foe) || all[0] || null;
+    };
+    const zoneTier = (b, t) => t === 0 || (t === 6 ? !!b.chromaKnobs : t >= 1 && t <= 5 && !b.noElite);
+    // fighting Élite V again (already beaten): the game leaves friends' Pokémon out
+    const isReplay = (b, t) => t === 5 && doneTier(b) >= 5;
+    let gameUnseen = false; // a new save was read for the game's page: the calculator's own page is not drawn with it yet
+    async function gameSave() {
+      const r = await readSave();
+      const l = await readLend();
+      if (r === true || l) gameUnseen = true;
+      return !!SAVE;
+    }
+    // the first members the rules accept, as the game does (one species, one legendary and one Méga in Élite)
+    const legalTeam = (mons, tier) => {
+      const out = [];
+      for (const m of mons) if (out.length < TEAM_SIZE && engine.validateTeam([...out, m], tier).ok) out.push(m);
+      return out;
+    };
+    // the team the game would send now: the zone's own, else the adventure team
+    function zoneTeam(b, tier) {
+      let lost = 0; // borrowed Pokémon not known here
+      const get = (uid) => {
+        const own = BOX.find((m) => m.uid === uid);
+        if (own) return own._source === 'pc' && canGo(own, b) ? own : null;
+        if (!/^f:/.test(String(uid)) || isReplay(b, tier)) return null;
+        const l = lentByUid(uid);
+        if (!l) lost++;
+        return l;
+      };
+      const of = (uids) => legalTeam((uids || []).map(get).filter(Boolean), tier);
+      const own = of(SAVE.eventTeams?.[`zone:${b.zoneId}`]);
+      return own.length || lost ? { mons: own, lost, adv: false } : { mons: of(SAVE.team), lost: 0, adv: true };
+    }
+    // the win rate of a team, always on the same battles (so that two teams can be compared)
+    const RATE_PARTS = 10, RATE_RUNS = 100;
+    const rates = new Map();
+    let gameTask = null; // the search or the rating in progress for the game's page: { stop, id }
+    async function rate(mons, b, tier, task) {
+      const key = `${b.key}|${tier}|${mons.map(monText).join('')}${dexText()}`;
+      if (rates.has(key)) return rates.get(key);
+      let runs = 0, wins = 0, hp = 0;
+      for (let i = 0; i < RATE_PARTS; i++) {
+        if (task?.stop) return null;
+        const { stats: s } = await call({ type: 'simulate', team: mons, boss: b.key, tier, runs: RATE_RUNS, seed: 99173 + i * 7919 });
+        runs += s.runs;
+        wins += s.winRate * s.runs;
+        hp += (s.avgLossBossHpPct || 0) * (1 - s.winRate) * s.runs;
+      }
+      const win = wins / runs;
+      const r = { win, hp: win < 1 ? hp / (runs - wins) : 0, margin: 1.96 * Math.sqrt((win * (1 - win)) / runs), runs };
+      rates.set(key, r);
+      if (rates.size > 80) rates.delete(rates.keys().next().value);
+      return r;
+    }
+    // the teams found from the game's page, kept between visits (apart from the calculator's own results)
+    const GAME_KEY = 'game-v1';
+    const gameRes = new Map(); // legendary, tier, box and borrowed Pokémon → { boss, tier, results, … } as the detailed result
+    const gameKept = store.get(GAME_KEY).then((k) => {
+      if (k?.v === 1 && k.data === (DATA.meta?.version || '')) for (const [key, val] of k.res || []) if (!gameRes.has(key)) gameRes.set(key, val);
+    }).catch(() => {});
+    const keepGame = () => store.set(GAME_KEY, JSON.parse(JSON.stringify({ v: 1, data: DATA.meta?.version || '', res: [...gameRes.entries()].slice(-12) })));
+    const gameKey = (b, tier) => `${b.key}|${tier}|${boxFp}|${isReplay(b, tier) ? 'own' : lendFp()}`;
+    const game = {
+      // the win rate of the zone's current team
+      async mine(req) {
+        if (!(await gameSave())) return { ok: false, why: 'save' };
+        const b = zoneBoss(req);
+        if (!b || !zoneTier(b, req.tier)) return { ok: false, why: 'boss' };
+        const t = zoneTeam(b, req.tier);
+        const out = { ok: true, ids: t.mons.map((m) => m.id), lost: t.lost, adv: t.adv, panel: !!bossByKey(b.key) };
+        return t.mons.length ? { ...out, ...(await rate(t.mons, b, req.tier)) } : out;
+      },
+      // the best team for the zone at this tier, compared with the current one on the same battles
+      async best(req, onProgress) {
+        if (!(await gameSave())) return { ok: false, why: 'save' };
+        const b = zoneBoss(req);
+        const tier = req.tier;
+        if (!b || !zoneTier(b, tier)) return { ok: false, why: 'boss' };
+        if (gameTask) game.cancel();
+        const task = { stop: false, id: null };
+        gameTask = task;
+        const say = (pct, best) => { try { onProgress?.({ pct, best: best ?? null }); } catch { /* the page is gone */ } };
+        try {
+          await gameKept;
+          const key = gameKey(b, tier);
+          const mine = zoneTeam(b, tier);
+          let res = gameRes.get(key);
+          if (!res) {
+            const pool = [...BOX.filter((m) => m._source === 'pc' && canGo(m, b)), ...(isReplay(b, tier) ? [] : lentFor(b))];
+            if (!pool.length) return { ok: false, why: 'none' };
+            const fp = boxFp, lend = isReplay(b, tier) ? 'off' : lendFp(), t0 = performance.now();
+            const p = call({ type: 'search', pool, boss: b.key, tier, opts: null }, (m) => say(m.pct * 0.92, m.best));
+            task.id = p.id;
+            const r = await p;
+            task.id = null;
+            if (!r.results || task.stop) return { ok: false, stopped: true };
+            if (!r.results.length) return { ok: false, why: 'none' };
+            const top = [];
+            for (const x of r.results.slice(0, 3)) {
+              const q = await rate(x.mons, b, tier, task);
+              if (!q) return { ok: false, stopped: true };
+              top.push({ ...x, stats: { ...x.stats, winRate: q.win, margin95: q.margin, runs: q.runs, avgLossBossHpPct: q.hp } });
+              say(92 + top.length * 2, Math.max(...top.map((y) => y.stats.winRate)) * 100);
+            }
+            top.sort((x, y) => y.stats.winRate - x.stats.winRate || x.stats.avgLossBossHpPct - y.stats.avgLossBossHpPct);
+            res = { boss: b.key, tier, results: top, ms: performance.now() - t0, ownBest: r.ownBest ?? null, game: true, fp, lv: 'real', away: false, lend, at: Date.now() };
+            gameRes.set(key, res);
+            keepGame();
+          }
+          const now = mine.mons.length && !mine.lost ? await rate(mine.mons, b, tier, task) : null;
+          if (task.stop) return { ok: false, stopped: true };
+          const top = res.results[0];
+          const s = top.stats;
+          const setOf = (mons) => mons.map((m) => m.uid).sort().join();
+          const same = !mine.adv && setOf(mine.mons) === setOf(top.mons);
+          // the current team stays unless the new one is really better: 1 point of victory, or the boss left with less HP
+          const keep = !same && !mine.adv && !!now && s.winRate - now.win < 0.01 && !(now.win < 0.005 && now.hp - s.avgLossBossHpPct > 0.02);
+          const lent = top.mons.find((m) => m.lent);
+          say(100, s.winRate * 100);
+          return {
+            ok: true, same, keep, win: s.winRate, hp: s.avgLossBossHpPct, margin: s.margin95, runs: s.runs,
+            mine: now && { ...now, adv: mine.adv }, ids: top.mons.map((m) => m.id), job: jobOf(top.mons, b.key, tier),
+            lent: lent ? { mon: nameOf(lent.id), by: lent.lent?.name || 'un ami' } : null, panel: !!bossByKey(b.key),
+          };
+        } finally {
+          if (gameTask === task) gameTask = null;
+        }
+      },
+      cancel() {
+        if (!gameTask) return;
+        gameTask.stop = true;
+        if (gameTask.id) runner.postMessage({ type: 'cancel', target: gameTask.id });
+      },
+      // shows this legendary at this tier in the calculator, with the teams found from the game's page if there are any
+      async show(req) {
+        if (!SAVE) return false;
+        const b = zoneBoss(req);
+        if (!b || !bossByKey(b.key)) return false;
+        const k = await store.get(GAME_KEY);
+        if (k?.v === 1) for (const [key, val] of k.res || []) if (!gameRes.has(key)) gameRes.set(key, val);
+        pref.boss = b.key;
+        pref.tier = req.tier;
+        const found = [...gameRes.values()].filter((r) => r.boss === b.key && r.tier === req.tier).pop();
+        changed();
+        if (found) last = found;
+        showTab('leg');
+        renderResults();
+        $('#results').scrollIntoView({ block: 'start' });
+        return true;
+      },
+    };
+    if (env.headless) return { refresh: gameSave, game };
+
     await readLend();
     await readDay();
     await restore();
@@ -2386,12 +2555,15 @@ async function start(env) {
     renderAll();
     checkUpdate();
     return {
+      game,
       // the overlay re-reads the save each time it is opened
       async refresh() {
         const r = await readSave();
         const l = await readLend();
         await readDay();
-        if (r === true || (l && SAVE)) renderAll(); else if (SAVE) { dirty.add('mega'); dirty.add('cr'); dirty.add('bl'); renderVisible(); } else if (!r) renderSave();
+        const unseen = gameUnseen;
+        gameUnseen = false;
+        if (r === true || ((l || unseen) && SAVE)) renderAll(); else if (SAVE) { dirty.add('mega'); dirty.add('cr'); dirty.add('bl'); renderVisible(); } else if (!r) renderSave();
       },
     };
   } catch (e) {

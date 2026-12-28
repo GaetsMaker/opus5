@@ -9,6 +9,8 @@ Addon pour **PokeCatch** (pokecatch-online.app). Il :
 - peut **emprunter un Pokémon prêté par tes amis** dans chaque équipe (un seul, comme dans le jeu) ;
 - te laisse **tester ta propre équipe** (1 000 combats simulés) et te dit si une attaque de statut gêne l'équipe.
 - **met l'équipe choisie dans le jeu** : un bouton ouvre « Composer l'équipe » du légendaire et y place les 6 Pokémon pour toi.
+- ajoute **des boutons dans le jeu**, sur la page de chaque légendaire : ton % de victoire avec l'équipe en place, et
+  « Mettre la meilleure équipe », qui la cherche et la place sans ouvrir le calculateur ;
 - cherche **l'équipe idéale parmi tous les Pokémon du jeu** (sans regarder ta boîte), et te dit lesquels tu as déjà ;
 - te dit **quels Pokémon aller chercher** : ceux qui te manquent et qui feraient le plus monter ton %, avec où les trouver ;
 - suit ton **Pokédex chromatique** région par région : le bonus de stats qu'il te donne et combien il en manque pour le suivant ;
@@ -317,6 +319,26 @@ Le calculateur en tient compte : dans « 2. Difficulté et options », la case *
 - Ils ne servent qu'aux légendaires et aux Élites : pas à la Fabrique de bonbons, au boss des Pokéblocs, ni à
   « Qui monter en priorité ».
 
+### Les boutons sur la page d'un légendaire
+
+Dans le jeu, ouvre la page d'un légendaire (Aventure, puis le légendaire), en normal ou en Élite. Sous « Équipe » :
+
+- **« Ton équipe : 42 % de victoire »** s'affiche tout seul : c'est l'équipe en place contre ce légendaire, au palier affiché,
+  sur 1 000 combats simulés (± 3 points). Si l'équipe est vide, c'est celle de ton aventure qui compte, comme dans le jeu.
+  Quand elle ne gagne presque jamais, le bouton dit combien de PV il reste au boss.
+- **« Mettre la meilleure équipe »** cherche dans ta boîte (10 secondes à une minute), place l'équipe trouvée, puis affiche
+  l'ancien % et le nouveau. **Le combat n'est jamais lancé.** « Arrêter » arrête la recherche.
+  Si tu changes de page pendant la recherche, rien n'est placé : l'équipe trouvée t'attend sur la page du légendaire.
+  Si ton équipe est déjà aussi bonne (moins d'1 point d'écart), elle reste en place.
+- **« Détails »** ouvre le calculateur sur ce légendaire, avec les 3 équipes trouvées.
+
+La recherche prend ce que le jeu accepterait à cet instant : les Pokémon du PC (pas ceux en pension ou au Souterrain), à leur
+vrai niveau, et un Pokémon prêté au plus (aucun quand tu rejoues une Élite V déjà battue). Pendant le voyage dans une nouvelle
+région, avant sa Ligue, elle laisse de côté les Pokémon que le jeu refuse dans cette zone.
+
+Pour cacher ces boutons : calculateur, onglet Outils, Ma boîte, décoche « Boutons sur les pages des légendaires ».
+Le Raid Méga, Arceus et les événements n'ont pas encore ces boutons.
+
 ### Mettre une équipe dans le jeu
 
 Sous chaque équipe proposée (et dans « Tester une équipe »), le bouton **🎮 Mettre cette équipe dans le jeu**
@@ -402,8 +424,10 @@ des données du jeu publiée par pokecatch-sim (s'il échoue, l'addon utilise le
 
 ```
 src/shared/               calculateur (calc-core.js), simulation des combats (calc-handler.js), styles (calc.css),
-                          placement d'une équipe dans le jeu (game-team.js)
-src/firefox/              version Firefox : onglet du calculateur, Worker, script de la page du jeu, manifest
+                          placement d'une équipe dans le jeu (game-team.js), boutons sur les pages des légendaires
+                          (game-buttons.js)
+src/firefox/              version Firefox : onglet du calculateur, Worker, script de la page du jeu, page d'arrière-plan
+                          (calculs demandés par les boutons du jeu), manifest
 src/orion/                version Orion et script : panneau sur la page du jeu (overlay.js), manifest
 icons/                    icônes
 assets/items.json         images des objets du jeu utilisées comme icônes, en une planche (build/items.py)

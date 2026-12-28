@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.14.0",
+    "notes": [
+      "Nouveau, dans le jeu : sur la page de chaque légendaire (en normal et en Élite), sous ton équipe, l’addon affiche tes chances de victoire avec l’équipe en place.",
+      "Le bouton « Mettre la meilleure équipe » cherche dans ta boîte, place l’équipe trouvée et affiche son %, sans ouvrir le calculateur. Le combat n’est jamais lancé tout seul. « Détails » ouvre le calculateur sur ce légendaire.",
+      "Ces boutons s’éteignent dans Outils, Ma boîte (« Boutons sur les pages des légendaires »).",
+      "Pendant le voyage dans une nouvelle région, avant sa Ligue, le calcul ne prend plus les Pokémon que le jeu refuse dans la zone du légendaire."
+    ]
+  },
+  {
     "version": "1.13.0",
     "notes": [
       "Pokédex chromatique : choisis un Pokémon de ta boîte pour voir le Pokédex chromatique de sa région, son bonus, combien il en manque pour le palier suivant, le total de ses stats maintenant, au palier suivant et au complet, et les chromatiques de sa région les plus faciles à attraper.",

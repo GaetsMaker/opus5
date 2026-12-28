@@ -4,7 +4,8 @@
 //   dist/pokecatch-elite.user.js                          the Orion version as a single userscript (Tampermonkey…)
 // Sources:
 //   src/shared/               calculator (calc-core.js), battle runner (calc-handler.js), styles,
-//                             placing a team in the game (game-team.js)
+//                             placing a team in the game (game-team.js), the buttons on the legendaries' pages
+//                             (game-buttons.js)
 //   src/firefox/, src/orion/  what differs between the two add-ons; icons/ the icons
 //   vendor/pokecatch-sim/     battle engine (MIT), copied unchanged (two small additions at build time: patchEngine)
 //   ../autres-guides/brut/    game data from pokecatch-sim (refreshed daily by the repository's workflow)
@@ -146,6 +147,7 @@ const fontCss = `@font-face{font-family:'PCE Pixelify';font-style:normal;font-we
 const fontLicense = read('assets/fonts/LICENSE-pixelify-sans.txt');
 const coreSrc = read('src/shared/calc-core.js');
 const gameTeamSrc = withIcons(read('src/shared/game-team.js'));
+const gameButtonsSrc = withIcons(read('src/shared/game-buttons.js'));
 const cssText = itemsCss + read('src/shared/calc.css');
 const licenseText = read('vendor/pokecatch-sim/LICENSE');
 
@@ -191,6 +193,7 @@ put(FF, 'engine.js', engineSrc);
 put(FF, 'calc-handler.js', handlerSrc);
 put(FF, 'calc-core.js', coreSrc);
 put(FF, 'game-team.js', gameTeamSrc);
+put(FF, 'game-buttons.js', gameButtonsSrc);
 put(FF, 'calc.css', fontCss + cssText);
 put(FF, 'LICENSE-pokecatch-sim.txt', licenseText);
 put(FF, 'data/game-data.json', gameText);
@@ -215,6 +218,7 @@ put(OR, 'calc-handler.js', handlerSrc);
 put(OR, 'calc-core.js', coreSrc);
 put(OR, 'data.js', dataJsFor('orion'));
 put(OR, 'game-team.js', gameTeamSrc);
+put(OR, 'game-buttons.js', gameButtonsSrc);
 put(OR, 'overlay.js', overlaySrc);
 put(OR, 'LICENSE-pokecatch-sim.txt', licenseText);
 put(OR, 'LICENSE-pixelify-sans.txt', fontLicense);
@@ -247,7 +251,7 @@ const header = [
 ].join('\n');
 // "module" is hidden so that the engine always registers itself as a global
 const USER = path.join(DIST, 'pokecatch-elite.user.js');
-fs.writeFileSync(USER, `${header}(function () {\n  var module;\n${engineSrc}\n;\n${handlerSrc}\n;\n${coreSrc}\n;\n${dataJsFor('userscript')}\n;\n${gameTeamSrc}\n;\n${overlaySrc}\n})();\n`);
+fs.writeFileSync(USER, `${header}(function () {\n  var module;\n${engineSrc}\n;\n${handlerSrc}\n;\n${coreSrc}\n;\n${dataJsFor('userscript')}\n;\n${gameTeamSrc}\n;\n${gameButtonsSrc}\n;\n${overlaySrc}\n})();\n`);
 
 fs.writeFileSync(path.join(DIST, 'version.json'), JSON.stringify({
   version: VERSION,

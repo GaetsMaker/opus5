@@ -2,7 +2,8 @@
 // panel over the game. The save is read straight from the page (browser storage, key "gachamon-save-v1") and never
 // leaves the browser. The battles run in a background Worker when the browser allows it, otherwise on the page
 // between short pauses.
-// Needs, loaded before: engine.js (PCBossEngine), calc-handler.js (PCECalcHandler), calc-core.js (PCECalc), game-team.js (PCEGameTeam)
+// Needs, loaded before: engine.js (PCBossEngine), calc-handler.js (PCECalcHandler), calc-core.js (PCECalc), game-team.js (PCEGameTeam),
+// game-buttons.js (PCEGameButtons)
 // and data.js (__PCE_ASSETS: game data, French names, sprites and styles as text, parsed only on first open).
 (() => {
   'use strict';
@@ -69,6 +70,8 @@
   let panel = null;
   let app = null;
   let opening = null;
+  let buttons = null; // the buttons on the legendaries' pages
+  const lzOn = () => ls.get('pce-lz') !== 'off';
   let pasted = null; // a save pasted by hand, when the page has none
 
   function stopEvents(el) {
@@ -86,11 +89,17 @@
       if (app) app.refresh();
       return;
     }
-    if (opening) return;
+    await ensure(true);
+  }
+
+  // the calculator, started once: in view (the player opened it) or hidden (the buttons on a legendary's page need it)
+  function ensure(shown) {
+    if (app) return Promise.resolve(app);
+    if (opening) return opening;
     opening = (async () => {
       panel = document.createElement('div');
       panel.id = 'pce-panel';
-      panel.style.cssText = 'position:fixed;inset:0;z-index:2147483647;display:block;';
+      panel.style.cssText = `position:fixed;inset:0;z-index:2147483647;display:${shown ? 'block' : 'none'};`;
       const sh = panel.attachShadow({ mode: 'open' });
       // the pixel font, declared in the page (a shadow root does not read @font-face); its name is the add-on's own
       if (A.font && !document.getElementById('pce-font')) {
@@ -151,8 +160,16 @@
       });
       const box = root.querySelector('[data-panel="box"]');
       if (box) { set.className = 'fab-set small'; box.append(set); } else root.querySelector('.pce-main')?.insertBefore(set, root.querySelector('#foot'));
-    })();
-    try { await opening; } finally { opening = null; }
+      // the buttons on the legendaries' pages: on unless switched off here
+      const lz = document.createElement('div');
+      lz.className = 'fab-set small';
+      lz.innerHTML = `<label><input type="checkbox" data-lz ${lzOn() ? 'checked' : ''}> <b>Boutons sur les pages des légendaires</b></label>
+        <span class="muted">· ton % de victoire et « Mettre la meilleure équipe », sous l’équipe de chaque légendaire</span>`;
+      lz.querySelector('input').addEventListener('change', (e) => { ls.set('pce-lz', e.target.checked ? 'on' : 'off'); if (buttons) buttons.refresh(); });
+      set.after(lz);
+      return app;
+    })().finally(() => { opening = null; });
+    return opening;
   }
 
   function closePanel() {
@@ -278,4 +295,23 @@
   window.addEventListener('resize', () => { if (!dragging) place(); });
   place();
   (document.body || document.documentElement).appendChild(fab);
+
+  // ---------- the buttons on the legendaries' pages (game-buttons.js) ----------
+  // The same calculator as the panel, started hidden the first time a legendary's page is on screen.
+  const game = async (fn) => {
+    const a = await ensure(false);
+    if (!a) throw new Error('le calculateur n’a pas pu démarrer');
+    return fn(a.game);
+  };
+  buttons = globalThis.PCEGameButtons.start({
+    enabled: lzOn,
+    mine: (req) => game((g) => g.mine(req)),
+    best: (req, onProgress) => game((g) => g.best(req, onProgress)),
+    cancel: () => { if (app) app.game.cancel(); },
+    place: (job) => globalThis.PCEGameTeam.start(job, { auto: true }),
+    async details(req) {
+      await openPanel();
+      if (app) { await app.refresh(); await app.game.show(req); }
+    },
+  });
 })();

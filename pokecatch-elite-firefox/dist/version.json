@@ -1,11 +1,20 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "files": {
     "orion": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-orion.zip",
     "firefox": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/samueldelagrange30-maker/opus5/claude/vigilant-hawking-5u8psv/pokecatch-elite-firefox/dist/pokecatch-elite.user.js"
   },
   "changes": [
+    {
+      "version": "1.14.0",
+      "notes": [
+        "Nouveau, dans le jeu : sur la page de chaque légendaire (en normal et en Élite), sous ton équipe, l’addon affiche tes chances de victoire avec l’équipe en place.",
+        "Le bouton « Mettre la meilleure équipe » cherche dans ta boîte, place l’équipe trouvée et affiche son %, sans ouvrir le calculateur. Le combat n’est jamais lancé tout seul. « Détails » ouvre le calculateur sur ce légendaire.",
+        "Ces boutons s’éteignent dans Outils, Ma boîte (« Boutons sur les pages des légendaires »).",
+        "Pendant le voyage dans une nouvelle région, avant sa Ligue, le calcul ne prend plus les Pokémon que le jeu refuse dans la zone du légendaire."
+      ]
+    },
     {
       "version": "1.13.0",
       "notes": [
@@ -61,13 +70,6 @@
         "Pour que l’addon les connaisse, ouvre une fois dans le jeu l’onglet « Prêtés par tes amis » d’une équipe de légendaire : la liste est lue toute seule (espèce, niveau, rang, chromatique, ami).",
         "Il respecte les règles du jeu : jamais de légendaire, Ligue de sa région et de celle du légendaire gagnées, pas celui déjà emprunté aujourd’hui.",
         "« 🎮 Mettre cette équipe dans le jeu » va le chercher dans l’onglet des amis ; s’il n’est plus disponible, un bandeau le dit."
-      ]
-    },
-    {
-      "version": "1.8.1",
-      "notes": [
-        "Fabrique de bonbons et boss des Pokéblocs : bouton « 🎮 Mettre cette équipe dans le jeu » sous chaque équipe conseillée. L’addon ouvre l’onglet Raids, puis le mode, et y place l’équipe ; seule l’équipe de ce mode change.",
-        "Si le jeu bloque le changement (course de la Fabrique en cours, boss déjà affronté aujourd’hui), un bandeau le dit."
       ]
     }
   ]
