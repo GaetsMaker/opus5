@@ -1,19 +1,21 @@
 # Candy Factory
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-factory — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-factory — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
-- The simulation uses the opponent pool after the Kalos League. Earlier in the game, you may face different opponents on the same day.
-- After clearing the Kalos League, two runs with this team yield an estimated ‹rare› Rare Candy, ‹xl› XL Exp. Candy and ‹big› Mega XL Exp. Candy per day.
+- Site model v‹v› simulates a separate run for the date below with the post-Kalos opponent pool. Date and progression affect opponents.
+- Edit the team for a new estimate. Results may differ from the v‹v› runs and rewards.
+- Site simulator v‹model› does not yet support this build or team configuration. Team import is unavailable.
+- Each run averages ‹rare› Rare Candy, ‹xl› XL Exp. Candy and ‹big› Mega XL Exp. Candy for ‹xp› XP.
 - Clear the Hoenn League to unlock one run per day and the Kalos League for two. You can reuse the same team.
 - At a stalemate or the turn limit, your score is the remaining HP of all survivors divided by their total max HP, times the number of survivors divided by six. One survivor at full HP scores 16.67%. You must beat the HP ratio of the opposing team. A tie or loss ends the run and you keep earlier rewards.
 - Electric-type Pokémon on either side cannot be paralyzed. Attacks that can cause paralysis still deal damage based on type matchups.
 - Every five floors you collect rewards and heal. You get 5 Rare Candy on floors 10, 20 and 30, then 5 more every 20 floors.
 - Clearing floor 48 or 49 pays through floor 45. Floor 50 adds 5 Rare Candy and 5 Mega XL Exp. Candy without a battle.
-- The simulation uses opponents for the selected Paris date. It defaults to daytime, auto-switch on and no disabled moves. Changing these settings leaves the historical estimates above unchanged.
-- Floors and clear rates come from v‹sample›. Candy estimates use the historical reward floors and v‹reward› rewards.
-- Singles and Doubles use the same party order. With auto-switch on, the game picks active Pokémon to match the opponents.
+- Historical estimates use the reward floors reached in each run. Two-run estimates double the per-run mean.
+- Offline theme days use the post-Kalos opponent pool. Counts come from two consecutive runs. Kalos values are 202,500 XP per XL Exp. Candy and 810,000 XP per Mega XL Exp. Candy.
+- Singles and Doubles share the same party order. With auto-switch off, lead with slot 1 in Singles and slots 1–2 in Doubles. With it on, the game picks active Pokémon to match the opponents.
 - Opponents change at midnight in Paris. Check the type in the game and generate again after the reset.
 
 ## Data

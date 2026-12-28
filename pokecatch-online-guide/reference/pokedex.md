@@ -1,6 +1,6 @@
 # Pokédex
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find evolution families by English or Chinese name. Look up a form by ID to check level-up moves, locations, time of day, weather, quests and Shiny unlocks.
 
@@ -17,7 +17,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - These marks belong to the Shiny Pokédex only. Normal and Shiny trade marks stay separate.
 - As on the in-game Pokédex ring, Unown and Vivillon each count once. You can mark each letter and pattern separately.
 - Any form counts toward the Johto Pokédex. To complete the Unown collection, catch all 28 forms separately.
-- A Rainbow Pokéblock rolls one Favorite (+10.0%) and one Disliked stat (−20.0%). Feeding matching blocks gives +10.9% at 1, +14.9% at 6, and +20.0% at 16. Switching flavors takes 10 blocks to start and 25 to cap. Up to two stats can be boosted, for a combined maximum of +20%.
+- A Rainbow Pokéblock rolls one favorite (+10%) and one dislike (−20%). Matching blocks give +10.9% after 1, +14.9% after 6 and +20% after 16. Switching to another allowed flavor lowers the original bonus and raises the new one from the first block. Up to two stats can be boosted, with a combined cap of +20%.
 - Once Kalos is linked, a winter egg from Christmas Gifts can give a Pokémon from the ‹name› family.
 
 ## Summary table
@@ -9295,10 +9295,10 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Height:** 0.6
 - **Weight:** 18
 - **Quest Key:** axew-nest
-- **Quest Steps:** Zh: Ch.73 Mistralton Cave 每 times 生成路线时有 10% Odds 安排 Once Broken Tusk 拾取. 集齐 10 cubes, 触发 Axew 巢穴定 pts 战. · En: Each time the Ch.73 Mistralton Cave route is generated, there is a 10% chance of one Broken Fang pickup. Collect 10 to trigger the Axew Nest encounter.
+- **Quest Steps:** Zh: Ch.73 Mistralton Cave 每 times 生成路线时有 10% Odds 安排 Once Broken Tusk 拾取. 集齐 10 cubes, 触发 Axew Hideout 定 pts 战. · En: Each time the Ch.73 Mistralton Cave route is generated, there is a 10% chance of one Broken Fang pickup. Collect 10 to trigger the Axew Nest encounter.
 - **Related Ids:** 611, 612
 - **Guide Links:** /reference/secrets?id=610#col-axew
-- **Trade Info:** Quest Key: axew-nest · One Only: false · Normal Dex Required: true · Exchange Kind: quest · Zh: 单人 Trades: 换入 (含 Shiny) or 送出 Normal 体须有 #610 的 Normal 登记. 完成 Axew 巢穴任务也可取得 Shiny 送出资格. · En: Solo trades: register regular #610 to receive either color or send a regular one. Completing the Axew nest quest also qualifies a Shiny for sending.
+- **Trade Info:** Quest Key: axew-nest · One Only: false · Normal Dex Required: true · Exchange Kind: quest · Zh: 单人 Trades: 换入 (含 Shiny) or 送出 Normal 体须有 #610 的 Normal 登记. 完成 Axew Hideout 任务也可取得 Shiny 送出资格. · En: Solo trades: register regular #610 to receive either color or send a regular one. Completing the Axew nest quest also qualifies a Shiny for sending.
 
 ### #611 Fraxure
 
@@ -9315,10 +9315,10 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Height:** 1
 - **Weight:** 36
 - **Quest Key:** axew-nest
-- **Quest Steps:** Zh: Ch.73 Mistralton Cave 每 times 生成路线时有 10% Odds 安排 Once Broken Tusk 拾取. 集齐 10 cubes, 触发 Axew 巢穴定 pts 战. · En: Each time the Ch.73 Mistralton Cave route is generated, there is a 10% chance of one Broken Fang pickup. Collect 10 to trigger the Axew Nest encounter.
+- **Quest Steps:** Zh: Ch.73 Mistralton Cave 每 times 生成路线时有 10% Odds 安排 Once Broken Tusk 拾取. 集齐 10 cubes, 触发 Axew Hideout 定 pts 战. · En: Each time the Ch.73 Mistralton Cave route is generated, there is a 10% chance of one Broken Fang pickup. Collect 10 to trigger the Axew Nest encounter.
 - **Related Ids:** 610, 612
 - **Guide Links:** /reference/secrets?id=611#col-axew
-- **Trade Info:** Quest Key: axew-nest · One Only: false · Normal Dex Required: true · Exchange Kind: quest · Zh: 单人 Trades: 换入 (含 Shiny) or 送出 Normal 体须有 #611 的 Normal 登记. 完成 Axew 巢穴任务也可取得 Shiny 送出资格. · En: Solo trades: register regular #611 to receive either color or send a regular one. Completing the Axew nest quest also qualifies a Shiny for sending.
+- **Trade Info:** Quest Key: axew-nest · One Only: false · Normal Dex Required: true · Exchange Kind: quest · Zh: 单人 Trades: 换入 (含 Shiny) or 送出 Normal 体须有 #611 的 Normal 登记. 完成 Axew Hideout 任务也可取得 Shiny 送出资格. · En: Solo trades: register regular #611 to receive either color or send a regular one. Completing the Axew nest quest also qualifies a Shiny for sending.
 
 ### #612 Haxorus
 
@@ -9334,10 +9334,10 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Height:** 1.8
 - **Weight:** 105.5
 - **Quest Key:** axew-nest
-- **Quest Steps:** Zh: Ch.73 Mistralton Cave 每 times 生成路线时有 10% Odds 安排 Once Broken Tusk 拾取. 集齐 10 cubes, 触发 Axew 巢穴定 pts 战. · En: Each time the Ch.73 Mistralton Cave route is generated, there is a 10% chance of one Broken Fang pickup. Collect 10 to trigger the Axew Nest encounter.
+- **Quest Steps:** Zh: Ch.73 Mistralton Cave 每 times 生成路线时有 10% Odds 安排 Once Broken Tusk 拾取. 集齐 10 cubes, 触发 Axew Hideout 定 pts 战. · En: Each time the Ch.73 Mistralton Cave route is generated, there is a 10% chance of one Broken Fang pickup. Collect 10 to trigger the Axew Nest encounter.
 - **Related Ids:** 610, 611
 - **Guide Links:** /reference/secrets?id=612#col-axew
-- **Trade Info:** Quest Key: axew-nest · One Only: false · Normal Dex Required: true · Exchange Kind: quest · Zh: 单人 Trades: 换入 (含 Shiny) or 送出 Normal 体须有 #612 的 Normal 登记. 完成 Axew 巢穴任务也可取得 Shiny 送出资格. · En: Solo trades: register regular #612 to receive either color or send a regular one. Completing the Axew nest quest also qualifies a Shiny for sending.
+- **Trade Info:** Quest Key: axew-nest · One Only: false · Normal Dex Required: true · Exchange Kind: quest · Zh: 单人 Trades: 换入 (含 Shiny) or 送出 Normal 体须有 #612 的 Normal 登记. 完成 Axew Hideout 任务也可取得 Shiny 送出资格. · En: Solo trades: register regular #612 to receive either color or send a regular one. Completing the Axew nest quest also qualifies a Shiny for sending.
 
 ### #613 Cubchoo
 

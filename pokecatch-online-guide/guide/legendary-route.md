@@ -1,6 +1,6 @@
 # Zero-to-All Legendary Route
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legendary-route — game data version 0.6.342 (build 89eb0ac82c). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legendary-route — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
