@@ -1,11 +1,24 @@
 {
-  "version": "1.17.0",
+  "version": "1.17.1",
   "files": {
     "orion": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-orion.zip",
     "firefox": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js"
   },
   "changes": [
+    {
+      "version": "1.17.1",
+      "notes": [
+        "Correction : les pourcentages contre Primo-Groudon et les 7 autres raids Méga étaient faux. Ces boss ont leur propre météo (contre Primo-Groudon, les attaques Eau font moitié moins de dégâts) : elle est maintenant comptée, et écrite à côté du nom du boss.",
+        "Le calcul suit le jeu v0.6.354 : la rage des légendaires monte plus vite quand ton équipe perd des Pokémon, et la force de 60 légendaires en Élite a changé. Les anciens résultats sont effacés : relance tes calculs.",
+        "La capture chromatique d’un raid Méga a maintenant son propre calcul (« Capture ✦ »), au lieu de celui de l’Élite V."
+      ],
+      "en": [
+        "Fix: the percentages against Primal Groudon and the 7 other Mega Raids were wrong. These bosses have their own weather (against Primal Groudon, Water attacks deal half the damage): it is now counted, and written next to the boss’s name.",
+        "The calculation follows the game v0.6.354: a legendary’s rage builds up faster as your team loses Pokémon, and the strength of 60 legendaries in Elite has changed. Old results are cleared: run your calculations again.",
+        "The shiny catch of a Mega Raid now has its own calculation (“Catch ✦”), instead of Elite V’s."
+      ]
+    },
     {
       "version": "1.17.0",
       "notes": [
@@ -67,14 +80,6 @@
       "version": "1.12.1",
       "notes": [
         "Équipe idéale : un Pokémon chromatique de l’équipe n’est plus marqué « dans ta boîte » si tu ne l’as qu’en normal. L’étiquette orange « pas chromatique dans ta boîte » le signale, et le total compte à part les Pokémon que tu as seulement en normal."
-      ]
-    },
-    {
-      "version": "1.12.0",
-      "notes": [
-        "Plus d’emoji : chaque icône est maintenant un objet du jeu, avec l’image de PokeCatch (Master Ball pour les légendaires, Super Bonbon pour progresser, Pierre Foudre pour calculer, Charme Chroma pour les chromatiques, Câble Link pour mettre l’équipe dans le jeu…). La météo des légendaires aussi (Roche Humide, Pierre Lune…). Le bouton sur la page du jeu montre l’Enregistreur VS.",
-        "Nouvelle police pixel, Pixelify Sans, dans le style des jeux Pokémon sur GBA et DS (licence libre, intégrée à l’addon).",
-        "Toujours aussi rapide : les icônes sont en une seule image intégrée."
       ]
     }
   ]
