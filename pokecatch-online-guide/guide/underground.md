@@ -6,7 +6,6 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 - Dispatch rules have changed. The previous plan is paused and your record is saved.
 - Check active teams first. Restart only with all bays idle and no trips used today.
-- Rewards are averaged across all routes over 24 hours. Each wave takes as long as its slowest team.
 - Friendship does not boost Supreme drops. Guests can help by clearing more high floors.
 - At 80 friendship, trips with a guest earn 15% more Rare Candy. Geodes are unaffected.
 - At 80 friendship, trips with a guest earn 15% more shard drops and Rare Candy. Geodes are unaffected.
