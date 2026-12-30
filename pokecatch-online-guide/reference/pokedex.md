@@ -10352,7 +10352,7 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 
 - **Types:** Dark / Psychic · **Region:** Kalos · **Category:** Regular · **Rarity:** uncommon
 - **Stats:** HP 53 / Atk 54 / Def 53 / SpA 37 / SpD 46 / Spe 45 (BST 288) · Base EXP 58 · Capture rate 190 (44.71%)
-- **Evolves to:** Malamar (Lv.30 · Turn device upside down)
+- **Evolves to:** Malamar (Lv.30+ · Flip the card with ↻ (drag half a turn on desktop or follow the motion prompt on mobile), then select Evolve)
 - **Where to find:** Ch.88 Route 8 (Night); Ch.90 Azure Bay (Night); Ch.102 Friend Safari (Daily rotation: Psychic or Dark, Night, Storm)
 - **Top moves:** Future Sight (Psychic, 120, Lv.73), Superpower (Fighting, 120, Lv.65), Foul Play (Dark, 95, Lv.61), Lash Out (Dark, 75, Lv.56)
 - **Encounter Windows:** Region: Kalos · Chapter: 88 · Location: Route 8 · Location Key: Route 8|xy:kalos-route-8-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Kalos · Chapter: 90 · Location: Baie Azur · Location Key: Baie Azur|xy:azure-bay-area · Source Kind: wild · Method: direct · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Kalos · Chapter: 102 · Location: Safari des Amis · Location Key: Safari des Amis|xy:friend-safari-bug+xy:friend-safari-dark+xy:friend-safari-dragon+xy:friend-safari-electric+xy:friend-safari-fairy+xy:friend-safari-fighting+xy:friend-safari-fire+xy:friend-safari-flying+xy:friend-safari-ghost+xy:friend-safari-grass+xy:friend-safari-ground+xy:friend-safari-ice+xy:friend-safari-normal+xy:friend-safari-poison+xy:friend-safari-psychic+xy:friend-safari-rock+xy:friend-safari-steel+xy:friend-safari-water · Source Kind: safari · Method: direct · Requires:  · Rotation: psychic, dark · Phase: night · Weather: storm
@@ -10366,7 +10366,7 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 
 - **Types:** Dark / Psychic · **Region:** Kalos · **Category:** Regular · **Rarity:** rare
 - **Stats:** HP 86 / Atk 92 / Def 88 / SpA 68 / SpD 75 / Spe 73 (BST 482) · Base EXP 169 · Capture rate 80 (18.82%)
-- **Evolves from:** Id: 686 · Name: Inkay · Cond: Lv.30 · Turn device upside down
+- **Evolves from:** Id: 686 · Name: Inkay · Cond: Lv.30+ · Flip the card with ↻ (drag half a turn on desktop or follow the motion prompt on mobile), then select Evolve
 - **Where to find:** Ch.90 Azure Bay (Wild evolved form, Night); Ch.102 Friend Safari (Wild evolved form, Daily rotation: Psychic or Dark, Night, Storm)
 - **Top moves:** Future Sight (Psychic, 120, Lv.77), Superpower (Fighting, 120, Lv.69), Foul Play (Dark, 95, Lv.65), Throat Chop (Dark, 80, Lv.60)
 - **Encounter Windows:** Region: Kalos · Chapter: 90 · Location: Baie Azur · Location Key: Baie Azur|xy:azure-bay-area · Source Kind: wild · Method: evolved · Requires:  · Rotation:  · Phase: night · Weather: clear, rain, storm; Region: Kalos · Chapter: 102 · Location: Safari des Amis · Location Key: Safari des Amis|xy:friend-safari-bug+xy:friend-safari-dark+xy:friend-safari-dragon+xy:friend-safari-electric+xy:friend-safari-fairy+xy:friend-safari-fighting+xy:friend-safari-fire+xy:friend-safari-flying+xy:friend-safari-ghost+xy:friend-safari-grass+xy:friend-safari-ground+xy:friend-safari-ice+xy:friend-safari-normal+xy:friend-safari-poison+xy:friend-safari-psychic+xy:friend-safari-rock+xy:friend-safari-steel+xy:friend-safari-water · Source Kind: safari · Method: evolved · Requires:  · Rotation: psychic, dark · Phase: night · Weather: storm

@@ -2,6 +2,13 @@
 
 _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/growth-route — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
+## Notes shown on the page
+
+- Mark your own progress here. Marks stay in this browser and do not change the route.
+- All 54 starting Pokémon are Lv. 100, Rank 0, Non-Shiny, No Taste, with 3 Underground slots (10 trips/day) and 0 Real Shards. No upgrades or elite clears have been run yet.
+- No first clears match the current filter. Switch chapter, category, or odds filter to view other clears.
+- Note: Arceus opens a 24-hour capture window after the server shield breaks. Defer Poison Plate conversion until the 17th form to avoid diluting the Underground Rank 3 gem pool from 16 to 17 types.
+
 ## V 4Meta
 
 - **Regular Cap:** 4

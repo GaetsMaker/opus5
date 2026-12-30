@@ -248,7 +248,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/cas
 |---|---|
 | Common (53.5%) | Exp. Candy S (19%), Oran Berry (17%), Pecha Berry (9%), Razz Berry (8.5%) |
 | Uncommon (25.0%) | Exp. Candy M (10%), Pinap Berry (5%), Lansat Berry (5%), Sitrus Berry (5%) |
-| Rare (16.0%) | Random Evolution Stone (4%), Golden Razz Berry (3%), Nanab Berry (3%), Enigma Berry (3%), Starf/Kelpsy Berry (3%) |
+| Rare (16.0%) | Random Evolution Stone (4%), Golden Razz Berry (3%), Nanab Berry (3%), Enigma Berry (3%), Rowap Berry (3%) |
 | Ultra Rare (5.5%) | Bluk Berry (2.5%), Starf Berry (1.5%), Rare Candy (1%), Exp. Candy XL (0.5%) |
 
 ## Slot multipliers
