@@ -1,11 +1,24 @@
 {
-  "version": "1.17.1",
+  "version": "1.18.0",
   "files": {
     "orion": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-orion.zip",
     "firefox": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch-firefox.xpi",
     "userscript": "https://raw.githubusercontent.com/GaetsMaker/Outil-PokeCatch/main/dist/outil-pokecatch.user.js"
   },
   "changes": [
+    {
+      "version": "1.18.0",
+      "notes": [
+        "Nouveau dans Événements : le Souterrain. Pour chacun des 12 souterrains, l’addon cherche dans ta boîte les 3 Pokémon qui descendent le plus bas, un par un ou les 12 d’un coup.",
+        "Pour chaque équipe : l’étage atteint en moyenne, tes chances de passer les étages 50, 75, 100, 150…, la durée, les Éclats et les Géodes selon l’étage de départ, et la comparaison avec ton équipe du jeu ou celle de ton record.",
+        "Un bouton met l’équipe dans l’emplacement du jeu qui propose ce souterrain (c’est toi qui la fais partir), et « Seulement les Pokémon libres aujourd’hui » donne ta 2e équipe du jour, puis la suivante."
+      ],
+      "en": [
+        "New in Events: the Underground. For each of its 12 places, the add-on looks in your box for the 3 Pokémon that go down the deepest, one place at a time or all 12 at once.",
+        "For each team: the floor reached on average, your chances of clearing floors 50, 75, 100, 150…, the time, Shards and Geodes for each starting floor, and how it compares with your team in the game or the one that holds your record.",
+        "A button puts the team in the game’s slot that offers this place (you are the one who sends it), and “Only Pokémon that are free today” gives your 2nd team of the day, then the next one."
+      ]
+    },
     {
       "version": "1.17.1",
       "notes": [
@@ -74,12 +87,6 @@
       "notes": [
         "Pokédex chromatique : choisis un Pokémon de ta boîte pour voir le Pokédex chromatique de sa région, son bonus, combien il en manque pour le palier suivant, le total de ses stats maintenant, au palier suivant et au complet, et les chromatiques de sa région les plus faciles à attraper.",
         "« Y aller » : touche un Pokémon de ces listes. Le calculateur ouvre sa fiche dans le Pokédex du jeu, puis le chapitre où il apparaît le plus souvent (parmi ceux que tu as débloqués). Il regarde aussi ce dont il évolue, et un bandeau rappelle le lieu, le % et la condition (nuit, pluie…)."
-      ]
-    },
-    {
-      "version": "1.12.1",
-      "notes": [
-        "Équipe idéale : un Pokémon chromatique de l’équipe n’est plus marqué « dans ta boîte » si tu ne l’as qu’en normal. L’étiquette orange « pas chromatique dans ta boîte » le signale, et le total compte à part les Pokémon que tu as seulement en normal."
       ]
     }
   ]
