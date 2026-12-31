@@ -1,6 +1,6 @@
 # Zero-to-All Legendary Route
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legendary-route — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legendary-route — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -109,7 +109,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legenda
 | 64 | 64903 | Unova | Genesect (Burn Drive) | Reshiram / Heatran / Entei / Ho-Oh / Victini / Regigigas | Reshiram, Heatran, Entei, Ho-Oh, Victini, Regigigas | 100 | 0 | 9.8 |  |  |  |  |
 | 65 | 64904 | Unova | Genesect (Chill Drive) | Reshiram / Heatran / Entei / Ho-Oh / Victini / Regigigas | Reshiram, Heatran, Entei, Ho-Oh, Victini, Regigigas | 100 | 0 | 10 |  |  |  |  |
 | 66 | 720 | Kalos | Hoopa | Yveltal / Giratina (Origin Forme) / Darkrai / Xerneas / Bisharp / Escavalier | Yveltal, Giratina (Origin Forme), Darkrai, Xerneas, Bisharp, Escavalier | 88.5 | 0 | 11.8 | 2 | shiny_taste_R4 | Shiny + 2 Max Tastes R4 88.5% | Stat barrier (bare R0 max 2%) · Needs Shiny + 2 Max Tastes R4 |
-| 67 | 72001 | Kalos | Hoopa Unbound | Escavalier / Xerneas / Yveltal / Ho-Oh / Black Kyurem / Genesect | Escavalier, Xerneas, Yveltal, Ho-Oh, Black Kyurem, Genesect | 100 | 0.01 | 14.2 |  |  |  |  |
+| 67 | 72001 | Kalos | Hoopa Unbound | Escavalier / Xerneas / Yveltal / Ho-Oh / Black Kyurem / Genesect | Escavalier, Xerneas, Yveltal, Ho-Oh, Kyurem (Black Kyurem), Genesect | 100 | 0.01 | 14.2 |  |  |  |  |
 
 ## Plans
 
@@ -193,14 +193,14 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legenda
 | Step | Foe Id | Region | Name | Team Ids | Team Names | Win Rate | Avg Ko | Avg Turns | Bare Win Rate | Min Tier Key | Tier Label | Prereq Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 59 | 48701 | Sinnoh | Giratina (Origin Forme) | Dialga / Regice / Xerneas / Yveltal / Palkia / Reshiram | Dialga, Regice, Xerneas, Yveltal, Palkia, Reshiram | 100 | 0.35 | 9.2 |  |  |  |  |
-| 60 | 64601 | Unova | Black Kyurem | Jirachi / Dialga / Cobalion / Metagross / Heatran / Keldeo | Jirachi, Dialga, Cobalion, Metagross, Heatran, Keldeo | 100 | 0.77 | 9.7 |  |  |  |  |
-| 61 | 64602 | Unova | White Kyurem | Dialga / Heatran / Terrakion / Regigigas / Keldeo / Xerneas | Dialga, Heatran, Terrakion, Regigigas, Keldeo, Xerneas | 100 | 2.08 | 15.6 |  |  |  |  |
+| 60 | 64601 | Unova | Kyurem (Black Kyurem) | Jirachi / Dialga / Cobalion / Metagross / Heatran / Keldeo | Jirachi, Dialga, Cobalion, Metagross, Heatran, Keldeo | 100 | 0.77 | 9.7 |  |  |  |  |
+| 61 | 64602 | Unova | Kyurem (White Kyurem) | Dialga / Heatran / Terrakion / Regigigas / Keldeo / Xerneas | Dialga, Heatran, Terrakion, Regigigas, Keldeo, Xerneas | 100 | 2.08 | 15.6 |  |  |  |  |
 | 62 | 64901 | Unova | Genesect (Douse Drive) | Reshiram / Ho-Oh / Victini / Heatran / Entei / Regigigas | Reshiram, Ho-Oh, Victini, Heatran, Entei, Regigigas | 100 | 0 | 10.2 |  |  |  |  |
 | 63 | 64902 | Unova | Genesect (Shock Drive) | Reshiram / Heatran / Entei / Ho-Oh / Victini / Regigigas | Reshiram, Heatran, Entei, Ho-Oh, Victini, Regigigas | 100 | 0 | 9.9 |  |  |  |  |
 | 64 | 64903 | Unova | Genesect (Burn Drive) | Reshiram / Heatran / Entei / Ho-Oh / Victini / Regigigas | Reshiram, Heatran, Entei, Ho-Oh, Victini, Regigigas | 100 | 0.01 | 9.7 |  |  |  |  |
 | 65 | 64904 | Unova | Genesect (Chill Drive) | Reshiram / Heatran / Entei / Ho-Oh / Victini / Regigigas | Reshiram, Heatran, Entei, Ho-Oh, Victini, Regigigas | 100 | 0 | 10 |  |  |  |  |
 | 66 | 720 | Kalos | Hoopa | Mega Tyranitar / Yveltal / Giratina (Origin Forme) / Darkrai / Bisharp / Rhyperior | Tyranitar (Mega), Yveltal, Giratina (Origin Forme), Darkrai, Bisharp, Rhyperior | 91.5 | 0 | 11.6 | 6 | shiny_taste_R1 | Shiny + 2 Max Tastes R1 91.5% | Stat barrier (bare R0 max 6%) · Needs Shiny + 2 Max Tastes R1 |
-| 67 | 72001 | Kalos | Hoopa Unbound | Xerneas / Yveltal / Rhyperior / Ho-Oh / Tyranitar / Black Kyurem | Xerneas, Yveltal, Rhyperior, Ho-Oh, Tyranitar, Black Kyurem | 100 | 1.25 | 18.7 |  |  |  |  |
+| 67 | 72001 | Kalos | Hoopa (Hoopa Unbound) | Xerneas / Yveltal / Rhyperior / Ho-Oh / Tyranitar / Black Kyurem | Xerneas, Yveltal, Rhyperior, Ho-Oh, Tyranitar, Kyurem (Black Kyurem) | 100 | 1.25 | 18.7 |  |  |  |  |
 
 ### With Escavalier (Original 14 Waves)
 
@@ -288,4 +288,4 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legenda
 | 64 | 64903 | Unova | Genesect (Burn Drive) | Reshiram / Heatran / Entei / Ho-Oh / Victini / Regigigas | Reshiram, Heatran, Entei, Ho-Oh, Victini, Regigigas | 100 | 0 | 9.8 |  |  |  |  |
 | 65 | 64904 | Unova | Genesect (Chill Drive) | Reshiram / Heatran / Entei / Ho-Oh / Victini / Regigigas | Reshiram, Heatran, Entei, Ho-Oh, Victini, Regigigas | 100 | 0 | 10 |  |  |  |  |
 | 66 | 720 | Kalos | Hoopa | Yveltal / Giratina (Origin Forme) / Darkrai / Xerneas / Bisharp / Escavalier | Yveltal, Giratina (Origin Forme), Darkrai, Xerneas, Bisharp, Escavalier | 88.5 | 0 | 11.8 | 2 | shiny_taste_R4 | Shiny + 2 Max Tastes R4 88.5% | Stat barrier (bare R0 max 2%) · Needs Shiny + 2 Max Tastes R4 |
-| 67 | 72001 | Kalos | Hoopa Unbound | Escavalier / Xerneas / Yveltal / Ho-Oh / Black Kyurem / Genesect | Escavalier, Xerneas, Yveltal, Ho-Oh, Black Kyurem, Genesect | 100 | 0.01 | 14.2 |  |  |  |  |
+| 67 | 72001 | Kalos | Hoopa Unbound | Escavalier / Xerneas / Yveltal / Ho-Oh / Black Kyurem / Genesect | Escavalier, Xerneas, Yveltal, Ho-Oh, Kyurem (Black Kyurem), Genesect | 100 | 0.01 | 14.2 |  |  |  |  |

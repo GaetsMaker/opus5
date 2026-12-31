@@ -1,6 +1,6 @@
 # Type Tier List
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/type-tier-list — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/type-tier-list — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -320,7 +320,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/type-ti
 ### poison
 
 - **Key:** poison
-- **Zh:** poison
+- **Zh:** Poison
 - **Total Final Count:** 25
 - **Legend Count:** 0
 - **Regular Count:** 25
@@ -582,7 +582,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/type-ti
 ### rock
 
 - **Key:** rock
-- **Zh:** rock
+- **Zh:** Rock
 - **Total Final Count:** 25
 - **Legend Count:** 2
 - **Regular Count:** 23
@@ -1222,8 +1222,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/type-ti
 | 64101 | 641 | 10019 | Tornadus (Therian Forme) | Flying | true | 580 | R 0: Hp: 268 · Atk: 205 · Def: 165 · Spa: 225 · Spd: 185 · Spe: 247 · Max Hp: 737 · Max: Hp: 539 · Atk: 329 · Def: 331 · Spa: 543 · Spd: 372 · Spe: 496 · Max Hp: 1482 |
 | 64201 | 642 | 10020 | Thundurus (Therian Forme) | Electric, Flying | true | 580 | R 0: Hp: 268 · Atk: 215 · Def: 145 · Spa: 295 · Spd: 165 · Spe: 207 · Max Hp: 737 · Max: Hp: 539 · Atk: 345 · Def: 291 · Spa: 712 · Spd: 331 · Spe: 416 · Max Hp: 1482 |
 | 64501 | 645 | 10021 | Landorus (Therian Forme) | Ground, Flying | true | 600 | R 0: Hp: 288 · Atk: 295 · Def: 185 · Spa: 215 · Spd: 165 · Spe: 187 · Max Hp: 792 · Max: Hp: 579 · Atk: 712 · Def: 372 · Spa: 345 · Spd: 331 · Spe: 376 · Max Hp: 1592 |
-| 64601 | 646 | 10022 | Black Kyurem | Dragon, Ice | true | 700 | R 0: Hp: 360 · Atk: 345 · Def: 205 · Spa: 245 · Spd: 185 · Spe: 195 · Max Hp: 990 · Max: Hp: 724 · Atk: 832 · Def: 412 · Spa: 394 · Spd: 372 · Spe: 392 · Max Hp: 1991 |
-| 64602 | 646 | 10023 | White Kyurem | Dragon, Ice | true | 700 | R 0: Hp: 360 · Atk: 245 · Def: 185 · Spa: 345 · Spd: 205 · Spe: 195 · Max Hp: 990 · Max: Hp: 724 · Atk: 394 · Def: 372 · Spa: 832 · Spd: 412 · Spe: 392 · Max Hp: 1991 |
+| 64601 | 646 | 10022 | Kyurem (Black Kyurem) | Dragon, Ice | true | 700 | R 0: Hp: 360 · Atk: 345 · Def: 205 · Spa: 245 · Spd: 185 · Spe: 195 · Max Hp: 990 · Max: Hp: 724 · Atk: 832 · Def: 412 · Spa: 394 · Spd: 372 · Spe: 392 · Max Hp: 1991 |
+| 64602 | 646 | 10023 | Kyurem (White Kyurem) | Dragon, Ice | true | 700 | R 0: Hp: 360 · Atk: 245 · Def: 185 · Spa: 345 · Spd: 205 · Spe: 195 · Max Hp: 990 · Max: Hp: 724 · Atk: 394 · Def: 372 · Spa: 832 · Spd: 412 · Spe: 392 · Max Hp: 1991 |
 | 64801 | 648 | 10018 | Meloetta (Pirouette Forme) | Normal, Fighting | true | 600 | R 0: Hp: 310 · Atk: 261 · Def: 185 · Spa: 159 · Spd: 159 · Spe: 261 · Max Hp: 852 · Max: Hp: 623 · Atk: 629 · Def: 372 · Spa: 255 · Spd: 319 · Spe: 524 · Max Hp: 1713 |
 | 64901 | 649 | 649 | Genesect (Douse Drive) | Bug, Steel | true | 600 | R 0: Hp: 252 · Atk: 245 · Def: 195 · Spa: 245 · Spd: 195 · Spe: 203 · Max Hp: 693 · Max: Hp: 506 · Atk: 591 · Def: 392 · Spa: 394 · Spd: 392 · Spe: 408 · Max Hp: 1391 |
 | 64902 | 649 | 649 | Genesect (Shock Drive) | Bug, Steel | true | 600 | R 0: Hp: 252 · Atk: 245 · Def: 195 · Spa: 245 · Spd: 195 · Spe: 203 · Max Hp: 693 · Max: Hp: 506 · Atk: 591 · Def: 392 · Spa: 394 · Spd: 392 · Spe: 408 · Max Hp: 1391 |

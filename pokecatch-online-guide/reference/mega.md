@@ -1,6 +1,6 @@
 # Mega Evolution
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/mega — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > PokeCatch Online Mega Evolution: 50 forms and 84 color slots for 42 stones. Estimate remaining attempts from past misses and check Tuesday bosses, capture requirements, Elite rewards and official suggestions.
 
@@ -54,9 +54,11 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - Each of the first ‹after› matching wins has a ‹base› drop chance. From win ‹start›, it rises by ‹step› percentage point per win. Average: ‹avg› wins. Guaranteed by win ‹last›.
 - No raids scheduled this hour. Check in-game for Rowap Berry extensions.
 - Tuesday 00:00 to Wednesday 00:00 in Paris (UTC+1 in winter, UTC+2 in summer).
-- Check the in-game event page for this week’s boss. The roster does not indicate event dates.
+- Check the in-game event page for the confirmed group. Switch between its bosses all day. Groups are listed without dates.
+- Switch before finishing a boss. Each form keeps its difficulty, team and rewards across weeks. After a shiny catch, keep the adventure screen open to choose again if another eligible boss remains.
+- The first 250 throws each have a 1% chance. After 250 misses, throw 251 has a 1.1% chance. Each further throw adds 0.1 percentage points, reaching 100% on throw 1240. Counts carry across weeks. Only balls thrown in Tuesday capture battles count. Losses, skipped throws and Elite clears add nothing.
 - The separate capture battle for the normal form uses Elite I battle stats. Retry it after a failed throw. Winning gives no stone and does not clear Elite I.
-- A failed throw counts only as a battle win. There is no guaranteed catch. Catching the normal form unlocks Elite II. No Mega Stone is awarded. Tiers II to V give first-clear rewards only.
+- A failed throw counts only as a battle win. Catching the normal form unlocks Elite II. No Mega Stone is awarded. Tiers II to V give first-clear rewards only.
 - Boss Aura is off for both normal captures and Elite battles in Tuesday Legendary Mega Raids.
 - These ‹n› common Elite picks appear in game order. Build a team with at most one Legendary or Mythical and exclude the boss’s base species.
 - After Unova, travel to Kalos. Use a stone of the same color in Collection › Mega Stones. Only Kalos-side Pokémon qualify before the League.
@@ -118,7 +120,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Chapter Raids:** 10
 - **Type Changed:** 11
 - **Stat Drop:** 9
-- **Move Diff:** 23
+- **Move Diff:** 24
 
 ### Mechanics
 
@@ -147,7 +149,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Spot Rate:** 0.01
 - **Shared Candy Family:** true
 - **Migration:** Old saves keep existing counters. If a boss has no color counters, normal starts at all past wins against that boss and shiny at 10% of those wins, rounded down. A missing spot counter starts at the stone's past check count (or zero if absent) only if neither color is owned. Owning either color, including one in use, starts it at zero. Pending pickups keep their color.
-- **Normal Capture:** The separate capture battle for the normal form uses Elite I stats. Each win gives 1 throw at a 1% catch rate. After a miss, win the capture battle again. Only a successful catch unlocks Elite I.
+- **Normal Capture:** Win the separate normal-form capture battle (Elite I battle stats) for 1 throw at a base rate of 1%. Retry the capture battle after a miss. A successful catch unlocks Elite I. Each boss tracks regular and Shiny throws separately across weeks. Starting with throw 251, each throw adds 0.1 percentage points, up to 100%.
 - **Coin Pusher Cost:** 10
 - **Coin Pusher Pity:** 3300
 - **Coin Pusher Cooldown Ms:** 1400
@@ -155,11 +157,49 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 #### Geode 4Bands
 
-| Band | Weight | Wall Pct | Guard Pct |
-|---|---|---|---|
-| 1–149F | 0 | 0 | 0 |
-| 150–199F | 0.1 | 0.014 | 0.113 |
-| 200–1000F | 0.3 | 0.041 | 0.338 |
+| Band | Wall Weight | Wall Total | Wall Pct | Guard Weight | Guard Total | Guard Pct |
+|---|---|---|---|---|---|---|
+| 1–24F | 0 | 866.8 | 0 | 0 | 46.8 | 0 |
+| 25–49F | 0 | 840.25 | 0 | 0 | 55.25 | 0 |
+| 50–74F | 0 | 815.55 | 0 | 0 | 65.55 | 0 |
+| 75–99F | 0 | 791.5 | 0 | 0 | 62 | 0 |
+| 100–149F | 0 | 758.9 | 0 | 0 | 85.9 | 0 |
+| 150–199F | 0.1 | 725.6 | 0.014 | 0.13 | 88.6 | 0.147 |
+| 200–249F | 0.3 | 725.8 | 0.041 | 0.38 | 88.8 | 0.428 |
+| 250–1000F | 0.45 | 725.95 | 0.062 | 0.57 | 88.99 | 0.641 |
+
+#### Day Care
+
+- **Xp Minutes:** 5
+
+##### Slots
+
+| Level | Points |
+|---|---|
+| 2 | 60 |
+| 5 | 6000 |
+| 7 | 25000 |
+
+##### Eggs
+
+| Level | Points |
+|---|---|
+| 3 | 800 |
+| 6 | 13000 |
+| 8 | 44000 |
+
+##### Support
+
+| Level | Points |
+|---|---|
+| 4 | 2500 |
+
+##### Points
+
+- **Xp:** 1
+- **Berry:** 4
+- **Egg:** 250
+- **Past:** 500
 
 #### Spot Pity
 
@@ -1331,8 +1371,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 #### Official
 
-- **Version:** 0.6.351
-- **Build:** ab134b0fa7
+- **Version:** 0.6.401
+- **Build:** facbf5cb7b
 - **Per Boss:** 12
 - **Label:** Suggested Pokémon
 - **Description:** The ones seen most often in teams that beat this Legendary in Elite.
@@ -3927,10 +3967,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** Kanto Route 2
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.896
-- **Hp Mult:** 7.4
-- **Normal Hp:** 25274
-- **Shiny Hp:** 27747
+- **Power:** 0.731
+- **Hp Mult:** 5.9
+- **Normal Hp:** 20151
+- **Shiny Hp:** 22122
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -4325,10 +4365,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.6
-- **Hp Mult:** 7.2
-- **Normal Hp:** 26730
-- **Shiny Hp:** 29403
+- **Power:** 0.761
+- **Hp Mult:** 5.53
+- **Normal Hp:** 20530
+- **Shiny Hp:** 22583
 - **Has Intro Cutscene:** false
 
 #### Natural Weather
@@ -4745,10 +4785,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.419
-- **Hp Mult:** 5.07
-- **Normal Hp:** 18822
-- **Shiny Hp:** 20704
+- **Power:** 0.421
+- **Hp Mult:** 4.41
+- **Normal Hp:** 16372
+- **Shiny Hp:** 18009
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -5144,10 +5184,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 2.15
-- **Hp Mult:** 7.27
-- **Normal Hp:** 22491
-- **Shiny Hp:** 24740
+- **Power:** 2.215
+- **Hp Mult:** 6.72
+- **Normal Hp:** 20790
+- **Shiny Hp:** 22869
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -5543,10 +5583,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.82
-- **Hp Mult:** 5.2
-- **Normal Hp:** 16731
-- **Shiny Hp:** 18404
+- **Power:** 0.878
+- **Hp Mult:** 4.62
+- **Normal Hp:** 14864
+- **Shiny Hp:** 16351
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -5942,10 +5982,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.575
-- **Hp Mult:** 10.35
-- **Normal Hp:** 30739
-- **Shiny Hp:** 33813
+- **Power:** 0.901
+- **Hp Mult:** 7.09
+- **Normal Hp:** 21057
+- **Shiny Hp:** 23163
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -6340,10 +6380,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.635
-- **Hp Mult:** 10.21
-- **Normal Hp:** 34114
-- **Shiny Hp:** 37525
+- **Power:** 0.992
+- **Hp Mult:** 6.56
+- **Normal Hp:** 21918
+- **Shiny Hp:** 24110
 - **Has Intro Cutscene:** false
 
 #### Natural Weather
@@ -6764,10 +6804,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.43
-- **Hp Mult:** 12.19
-- **Normal Hp:** 37712
-- **Shiny Hp:** 41484
+- **Power:** 0.448
+- **Hp Mult:** 11.9
+- **Normal Hp:** 36815
+- **Shiny Hp:** 40497
 - **Has Intro Cutscene:** false
 
 #### Natural Weather
@@ -7185,10 +7225,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** Sinnoh Route 217
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.5
-- **Hp Mult:** 14.68
-- **Normal Hp:** 52682
-- **Shiny Hp:** 57951
+- **Power:** 0.802
+- **Hp Mult:** 9.29
+- **Normal Hp:** 33339
+- **Shiny Hp:** 36673
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -7586,10 +7626,10 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 - **Extra Weather Places:** 
 - **Trainer:** Korrina
 - **Shiny Only:** true
-- **Power:** 0.42
-- **Hp Mult:** 10
+- **Power:** 0.447
+- **Hp Mult:** 8.12
 - **Normal Hp:** 
-- **Shiny Hp:** 34031
+- **Shiny Hp:** 27633
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -7600,14 +7640,14 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 
 | Official Tips | Foe Id | Base Id | Name | Base Name | Stone | Types | Base Types | Type Changed | Zone | Weather | Weather Damage | Burst Key | Burst | Gem Main | Gem Sub | Hp Mult | Power | Hps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Id: 249 · Name: Lugia; Id: 72821 · Name: Mega Gardevoir; Id: 655 · Name: Delphox; Id: 579 · Name: Reuniclus; Id: 518 · Name: Musharna; Id: 376 · Name: Metagross; Id: 606 · Name: Beheeyem; Id: 720 · Name: Hoopa; Id: 282 · Name: Gardevoir; Id: 73021 · Name: Mega Sableye; Id: 250 · Name: Ho-Oh; Id: 150 · Name: Mewtwo | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Psychic Terrain | Psychic: 1.1 · Flying: 0.75 · Fairy: 0.75 | psystrike | Psystrike | psychic | fighting | 3 | 0.925 | 1: 12487 · 2: 14343 · 3: 16503 · 4: 19001 · 5: 21836 · Chroma: 19224 |
-| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 655 · Name: Delphox; Id: 625 · Name: Bisharp; Id: 706 · Name: Goodra; Id: 248 · Name: Tyranitar; Id: 646 · Name: Kyurem; Id: 282 · Name: Gardevoir; Id: 720 · Name: Hoopa; Id: 385 · Name: Jirachi | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | Ice: 0.75 · Bug: 0.75 | mist-ball | Mist Ball | dragon | psychic | 3.9 | 0.89 | 1: 13601 · 2: 15663 · 3: 17988 · 4: 20709 · 5: 23824 · Chroma: 20954 |
-| Id: 644 · Name: Zekrom; Id: 74601 · Name: Mega Abomasnow; Id: 154 · Name: Meganium; Id: 709 · Name: Trevenant; Id: 598 · Name: Ferrothorn; Id: 706 · Name: Goodra; Id: 70031 · Name: Mega Venusaur; Id: 673 · Name: Gogoat; Id: 3 · Name: Venusaur; Id: 621 · Name: Druddigon; Id: 71811 · Name: Mega Ampharos; Id: 73341 · Name: Mega Altaria | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | Water: 1.1 · Fire: 0.9 · Grass: 0.75 | origin-pulse | Origin Pulse | water | water | 3.9 | 0.64 | 1: 15619 · 2: 17944 · 3: 20665 · 4: 23780 · 5: 27334 · Chroma: 24043 |
-| Id: 72081 · Name: Mega Steelix; Id: 383 · Name: Groudon; Id: 530 · Name: Excadrill; Id: 376 · Name: Metagross; Id: 34 · Name: Nidoking; Id: 598 · Name: Ferrothorn; Id: 385 · Name: Jirachi; Id: 260 · Name: Swampert; Id: 382 · Name: Kyogre; Id: 73061 · Name: Mega Aggron; Id: 70031 · Name: Mega Venusaur; Id: 464 · Name: Rhyperior | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Sandstorm | Steel: 0.5 | diamond-storm | Diamond Storm | rock | fairy | 4.5 | 1.225 | 1: 12200 · 2: 14023 · 3: 16149 · 4: 18579 · 5: 21363 · Chroma: 18792 |
-| Id: 717 · Name: Yveltal; Id: 71301 · Name: Mega Gyarados; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 687 · Name: Malamar; Id: 197 · Name: Umbreon; Id: 675 · Name: Pangoro; Id: 250 · Name: Ho-Oh; Id: 655 · Name: Delphox; Id: 72821 · Name: Mega Gardevoir; Id: 73021 · Name: Mega Sableye; Id: 630 · Name: Mandibuzz | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Psychic Terrain | Psychic: 1.1 · Bug: 0.75 · Ghost: 0.75 | psystrike | Psystrike | psychic | psychic | 3.6 | 0.87 | 1: 14985 · 2: 17212 · 3: 19804 · 4: 22801 · 5: 26203 · Chroma: 23068 |
-| Id: 72481 · Name: Mega Tyranitar; Id: 483 · Name: Dialga; Id: 699 · Name: Aurorus; Id: 526 · Name: Gigalith; Id: 464 · Name: Rhyperior; Id: 376 · Name: Metagross; Id: 289 · Name: Slaking; Id: 73031 · Name: Mega Mawile; Id: 73341 · Name: Mega Altaria; Id: 74451 · Name: Mega Garchomp; Id: 73061 · Name: Mega Aggron; Id: 248 · Name: Tyranitar | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | Flying: 1.1 · Ice: 0.5 · Rock: 0.75 | dragon-ascent | Dragon Ascent | dragon | flying | 3.6 | 0.615 | 1: 14904 · 2: 17131 · 3: 19683 · 4: 22639 · 5: 26041 · Chroma: 22906 |
-| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 376 · Name: Metagross; Id: 655 · Name: Delphox; Id: 706 · Name: Goodra; Id: 248 · Name: Tyranitar; Id: 625 · Name: Bisharp; Id: 720 · Name: Hoopa; Id: 643 · Name: Reshiram; Id: 716 · Name: Xerneas; Id: 282 · Name: Gardevoir | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | Ice: 0.75 · Bug: 0.75 | luster-purge | Luster Purge | dragon | psychic | 4.2 | 0.875 | 1: 14647 · 2: 16868 · 3: 19372 · 4: 22302 · 5: 25656 · Chroma: 22566 |
-| Id: 70801 · Name: Mega Slowbro; Id: 382 · Name: Kyogre; Id: 154 · Name: Meganium; Id: 130 · Name: Gyarados; Id: 503 · Name: Samurott; Id: 693 · Name: Clawitzer; Id: 149 · Name: Dragonite; Id: 593 · Name: Jellicent; Id: 581 · Name: Swanna; Id: 70091 · Name: Mega Blastoise; Id: 9 · Name: Blastoise; Id: 384 · Name: Rayquaza | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | Fire: 1.1 · Water: 0.5 | precipice-blades | Precipice Blades | ground | fire | 3.6 | 0.55 | 1: 14418 · 2: 16564 · 3: 19075 · 4: 21951 · 5: 25231 · Chroma: 22194 |
+| Id: 72821 · Name: Mega Gardevoir; Id: 442 · Name: Spiritomb; Id: 103 · Name: Exeggutor; Id: 249 · Name: Lugia; Id: 55501 · Name: Darmanitan (Zen Mode); Id: 518 · Name: Musharna; Id: 97 · Name: Hypno; Id: 579 · Name: Reuniclus; Id: 302 · Name: Sableye; Id: 720 · Name: Hoopa; Id: 250 · Name: Ho-Oh; Id: 623 · Name: Golurk | 71501 | 150 | Mega Mewtwo X | Mewtwo | Mewtwonite X | Psychic, Fighting | psychic | true | Cerulean Cave | Psychic Terrain | Psychic: 1.1 · Flying: 0.75 · Fairy: 0.75 | psystrike | Psystrike | psychic | fighting | 3 | 0.925 | 1: 11362 · 2: 11708 · 3: 12164 · 4: 12449 · 5: 12597 · Chroma: 10882 |
+| Id: 72821 · Name: Mega Gardevoir; Id: 589 · Name: Escavalier; Id: 483 · Name: Dialga; Id: 97 · Name: Hypno; Id: 437 · Name: Bronzong; Id: 376 · Name: Metagross; Id: 518 · Name: Musharna; Id: 706 · Name: Goodra; Id: 445 · Name: Garchomp; Id: 671 · Name: Florges; Id: 67101 · Name: Florges (Yellow Flower); Id: 67102 · Name: Florges (Orange Flower) | 73801 | 380 | Mega Latias | Latias | Latiasite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | Ice: 0.75 · Bug: 0.75 | mist-ball | Mist Ball | dragon | psychic | 3.9 | 0.89 | 1: 10226 · 2: 10399 · 3: 10735 · 4: 10810 · 5: 11067 · Chroma: 9478 |
+| Id: 644 · Name: Zekrom; Id: 74601 · Name: Mega Abomasnow; Id: 103 · Name: Exeggutor; Id: 154 · Name: Meganium; Id: 3 · Name: Venusaur; Id: 598 · Name: Ferrothorn; Id: 73 · Name: Tentacruel; Id: 62 · Name: Poliwrath; Id: 71103 · Name: Gourgeist (Super Size); Id: 591 · Name: Amoonguss; Id: 182 · Name: Bellossom; Id: 652 · Name: Chesnaught | 73821 | 382 | Primal Kyogre | Kyogre | Blue Orb | Water | water | false | Cave of Origin | Storm | Water: 1.1 · Fire: 0.9 · Grass: 0.75 | origin-pulse | Origin Pulse | water | water | 3.9 | 0.64 | 1: 15668 · 2: 16200 · 3: 16481 · 4: 16891 · 5: 17296 · Chroma: 15080 |
+| Id: 72081 · Name: Mega Steelix; Id: 437 · Name: Bronzong; Id: 530 · Name: Excadrill; Id: 31 · Name: Nidoqueen; Id: 598 · Name: Ferrothorn; Id: 376 · Name: Metagross; Id: 49316 · Name: Arceus (Steel); Id: 383 · Name: Groudon; Id: 389 · Name: Torterra; Id: 306 · Name: Aggron; Id: 103 · Name: Exeggutor; Id: 465 · Name: Tangrowth | 77191 | 719 | Mega Diancie | Diancie | Diancite | Rock, Fairy | rock, fairy | false | Reflection Cave | Sandstorm | Steel: 0.5 | diamond-storm | Diamond Storm | rock | fairy | 4.5 | 1.225 | 1: 14399 · 2: 14816 · 3: 15328 · 4: 15740 · 5: 16304 · Chroma: 14091 |
+| Id: 435 · Name: Skuntank; Id: 72001 · Name: Hoopa Unbound; Id: 442 · Name: Spiritomb; Id: 589 · Name: Escavalier; Id: 687 · Name: Malamar; Id: 71301 · Name: Mega Gyarados; Id: 73021 · Name: Mega Sableye; Id: 103 · Name: Exeggutor; Id: 437 · Name: Bronzong; Id: 73761 · Name: Mega Metagross; Id: 72821 · Name: Mega Gardevoir; Id: 124 · Name: Jynx | 71502 | 150 | Mega Mewtwo Y | Mewtwo | Mewtwonite Y | Psychic | psychic | false | Cerulean Cave | Psychic Terrain | Psychic: 1.1 · Bug: 0.75 · Ghost: 0.75 | psystrike | Psystrike | psychic | psychic | 3.6 | 0.87 | 1: 22039 · 2: 22539 · 3: 23052 · 4: 23599 · 5: 24270 · Chroma: 20886 |
+| Id: 483 · Name: Dialga; Id: 306 · Name: Aggron; Id: 72481 · Name: Mega Tyranitar; Id: 476 · Name: Probopass; Id: 699 · Name: Aurorus; Id: 462 · Name: Magnezone; Id: 411 · Name: Bastiodon; Id: 409 · Name: Rampardos; Id: 464 · Name: Rhyperior; Id: 47903 · Name: Rotom (Frost Form); Id: 526 · Name: Gigalith; Id: 73031 · Name: Mega Mawile | 73841 | 384 | Mega Rayquaza | Rayquaza | Meteorite | Dragon, Flying | dragon, flying | false | Sky Pillar | Gale | Flying: 1.1 · Ice: 0.5 · Rock: 0.75 | dragon-ascent | Dragon Ascent | dragon | flying | 3.6 | 0.615 | 1: 14475 · 2: 14942 · 3: 15500 · 4: 15909 · 5: 16406 · Chroma: 14070 |
+| Id: 72821 · Name: Mega Gardevoir; Id: 483 · Name: Dialga; Id: 589 · Name: Escavalier; Id: 124 · Name: Jynx; Id: 706 · Name: Goodra; Id: 437 · Name: Bronzong; Id: 625 · Name: Bisharp; Id: 248 · Name: Tyranitar; Id: 518 · Name: Musharna; Id: 376 · Name: Metagross; Id: 477 · Name: Dusknoir; Id: 435 · Name: Skuntank | 73811 | 381 | Mega Latios | Latios | Latiosite | Dragon, Psychic | dragon, psychic | false | Southern Island | Breeze | Ice: 0.75 · Bug: 0.75 | luster-purge | Luster Purge | dragon | psychic | 4.2 | 0.875 | 1: 14331 · 2: 14704 · 3: 15218 · 4: 15498 · 5: 16064 · Chroma: 13882 |
+| Id: 382 · Name: Kyogre; Id: 70801 · Name: Mega Slowbro; Id: 226 · Name: Mantine; Id: 131 · Name: Lapras; Id: 103 · Name: Exeggutor; Id: 465 · Name: Tangrowth; Id: 272 · Name: Ludicolo; Id: 182 · Name: Bellossom; Id: 154 · Name: Meganium; Id: 130 · Name: Gyarados; Id: 279 · Name: Pelipper; Id: 715 · Name: Noivern | 73831 | 383 | Primal Groudon | Groudon | Red Orb | Ground, Fire | ground | true | Cave of Origin | Sun | Fire: 1.1 · Water: 0.5 | precipice-blades | Precipice Blades | ground | fire | 3.6 | 0.55 | 1: 16901 · 2: 17144 · 3: 17640 · 4: 17928 · 5: 18280 · Chroma: 15858 |
 
 ## Forms
 
@@ -7616,8 +7656,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | Id | Base Id | Tag | Kind | Stone Key | Rarity | Rarity Color | Base Rarity | Rarity Upgraded | Shiny Region | Rarity Index | Family | Family Slots | Rank Gem Tier | Rank Gem | Name | Base Name | Base Types | Types | Type Changed | Base Stats | Stats | Stats Diff | Bst Base | Bst Mega | Bst Diff | Has Stat Drop | Dropped Stats | Moves Added | Moves Removed | Has Move Diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 70031 | 3 | M | stone | venusaurite | Rare | #a855f7 | rare | false | kanto | 2 | Id: Bulbasaur (#1) · Zh: Bulbasaur · En: Bulbasaur; Id: Ivysaur (#2) · Zh: Ivysaur · En: Ivysaur; Id: Venusaur (#3) · Zh: Venusaur · En: Venusaur | Extra: 1 | 2 | Rare Gem | Mega Venusaur | Venusaur | grass, poison | Grass, Poison | false | 80, 82, 83, 100, 100, 80 | 80, 100, 123, 122, 120, 80 | 0, 18, 40, 22, 20, 0 | 525 | 625 | 100 | false |  |  |  | false |
-| 70061 | 6 | MX | stone | charizardite-x | Rare | #a855f7 | rare | false | kanto | 2 | Id: Charmander (#4) · Zh: Charmander · En: Charmander; Id: Charmeleon (#5) · Zh: Charmeleon · En: Charmeleon; Id: Charizard (#6) · Zh: Charizard · En: Charizard | Extra: 2 | 2 | Rare Gem | Mega Charizard X | Charizard | fire, flying | Fire, Dragon | true | 78, 84, 78, 109, 85, 100 | 78, 130, 111, 130, 85, 100 | 0, 46, 33, 21, 0, 0 | 534 | 634 | 100 | false |  | Key: flame-charge · Lv: 22 · Zh: Flame Charge · En: Flame Charge; Key: fire-fang · Lv: 35 · Zh: Fire Fang · En: Fire Fang; Key: dragon-claw · Lv: 48 · Zh: Dragon Claw · En: Dragon Claw; Key: dragon-rush · Lv: 69 · Zh: Dragon Rush · En: Dragon Rush; Key: flare-blitz · Lv: 85 · Zh: Flare Blitz · En: Flare Blitz; Key: outrage · Lv: 89 · Zh: Outrage · En: Outrage |  | true |
-| 70062 | 6 | MY | stone | charizardite-y | Rare | #a855f7 | rare | false | kanto | 2 | Id: Charmander (#4) · Zh: Charmander · En: Charmander; Id: Charmeleon (#5) · Zh: Charmeleon · En: Charmeleon; Id: Charizard (#6) · Zh: Charizard · En: Charizard | Extra: 2 | 2 | Rare Gem | Mega Charizard Y | Charizard | fire, flying | Fire, Flying | false | 78, 84, 78, 109, 85, 100 | 78, 104, 78, 159, 115, 100 | 0, 20, 0, 50, 30, 0 | 534 | 634 | 100 | false |  |  |  | false |
+| 70061 | 6 | MX | stone | charizardite-x | Rare | #a855f7 | rare | false | kanto | 2 | Id: Charmander (#4) · Zh: Charmander · En: Charmander; Id: Charmeleon (#5) · Zh: Charmeleon · En: Charmeleon; Id: Charizard (#6) · Zh: Charizard · En: Charizard | Extra: 2 | 2 | Rare Gem | Mega Charizard X | Charizard | fire, flying | Fire, Dragon | true | 78, 84, 78, 109, 85, 100 | 78, 130, 111, 130, 85, 100 | 0, 46, 33, 21, 0, 0 | 534 | 634 | 100 | false |  | Key: flame-charge · Lv: 22 · Zh: Flame Charge · En: Flame Charge; Key: fire-fang · Lv: 35 · Zh: Fire Fang · En: Fire Fang; Key: dragon-rush · Lv: 69 · Zh: Dragon Rush · En: Dragon Rush; Key: flare-blitz · Lv: 85 · Zh: Flare Blitz · En: Flare Blitz; Key: outrage · Lv: 89 · Zh: Outrage · En: Outrage |  | true |
+| 70062 | 6 | MY | stone | charizardite-y | Rare | #a855f7 | rare | false | kanto | 2 | Id: Charmander (#4) · Zh: Charmander · En: Charmander; Id: Charmeleon (#5) · Zh: Charmeleon · En: Charmeleon; Id: Charizard (#6) · Zh: Charizard · En: Charizard | Extra: 2 | 2 | Rare Gem | Mega Charizard Y | Charizard | fire, flying | Fire, Flying | false | 78, 84, 78, 109, 85, 100 | 78, 104, 78, 159, 115, 100 | 0, 20, 0, 50, 30, 0 | 534 | 634 | 100 | false |  |  | Key: dragon-claw · Zh: Dragon Claw · En: Dragon Claw | true |
 | 70091 | 9 | M | stone | blastoisinite | Rare | #a855f7 | rare | false | kanto | 2 | Id: Squirtle (#7) · Zh: Squirtle · En: Squirtle; Id: Wartortle (#8) · Zh: Wartortle · En: Wartortle; Id: Blastoise (#9) · Zh: Blastoise · En: Blastoise | Extra: 1 | 2 | Rare Gem | Mega Blastoise | Blastoise | water | Water | false | 79, 83, 100, 85, 105, 78 | 79, 103, 120, 135, 115, 78 | 0, 20, 20, 50, 10, 0 | 530 | 630 | 100 | false |  |  | Key: wave-crash · Zh: Wave Crash · En: Wave Crash | true |
 | 70151 | 15 | M | stone | beedrillite | Uncommon | #3b82f6 | uncommon | false | kanto | 1 | Id: Weedle (#13) · Zh: Weedle · En: Weedle; Id: Kakuna (#14) · Zh: Kakuna · En: Kakuna; Id: Beedrill (#15) · Zh: Beedrill · En: Beedrill | Extra: 1 | 1 | Uncommon Gem | Mega Beedrill | Beedrill | bug, poison | Bug, Poison | false | 65, 90, 40, 45, 80, 75 | 65, 150, 40, 15, 80, 145 | 0, 60, 0, -30, 0, 70 | 395 | 495 | 100 | true | Key: spa · Diff: -30 |  | Key: venoshock · Zh: Venoshock · En: Venoshock | true |
 | 70181 | 18 | M | stone | pidgeotite | Uncommon | #3b82f6 | uncommon | false | kanto | 1 | Id: Pidgey (#16) · Zh: Pidgey · En: Pidgey; Id: Pidgeotto (#17) · Zh: Pidgeotto · En: Pidgeotto; Id: Pidgeot (#18) · Zh: Pidgeot · En: Pidgeot | Extra: 1 | 1 | Uncommon Gem | Mega Pidgeot | Pidgeot | normal, flying | Normal, Flying | false | 83, 80, 75, 70, 70, 101 | 83, 80, 80, 135, 80, 121 | 0, 0, 5, 65, 10, 20 | 479 | 579 | 100 | false |  | Key: air-slash · Lv: 62 · Zh: Air Slash · En: Air Slash | Key: pluck · Zh: Pluck · En: Pluck; Key: take-down · Zh: Take Down · En: Take Down; Key: double-edge · Zh: Double-Edge · En: Double-Edge; Key: sky-attack · Zh: Sky Attack · En: Sky Attack | true |
@@ -7641,7 +7681,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 73021 | 302 | M | stone | sablenite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Sableye (#302) · Zh: Sableye · En: Sableye | Extra: 1 | 1 | Uncommon Gem | Mega Sableye | Sableye | dark, ghost | Dark, Ghost | false | 50, 75, 75, 65, 65, 50 | 50, 85, 125, 85, 115, 20 | 0, 10, 50, 20, 50, -30 | 380 | 480 | 100 | true | Key: spe · Diff: -30 | Key: shadow-ball · Lv: 73 · Zh: Shadow Ball · En: Shadow Ball |  | true |
 | 73031 | 303 | M | stone | mawilite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Mawile (#303) · Zh: Mawile · En: Mawile | Extra: 1 | 1 | Uncommon Gem | Mega Mawile | Mawile | steel, fairy | Steel, Fairy | false | 50, 85, 85, 55, 55, 50 | 50, 147, 125, 55, 95, 50 | 0, 62, 40, 0, 40, 0 | 380 | 522 | 142 | false |  |  |  | false |
 | 73061 | 306 | M | stone | aggronite | Rare | #a855f7 | rare | false | hoenn | 2 | Id: Aron (#304) · Zh: Aron · En: Aron; Id: Lairon (#305) · Zh: Lairon · En: Lairon; Id: Aggron (#306) · Zh: Aggron · En: Aggron | Extra: 1 | 2 | Rare Gem | Mega Aggron | Aggron | steel, rock | Steel | true | 70, 110, 180, 60, 60, 50 | 70, 140, 230, 60, 80, 50 | 0, 30, 50, 0, 20, 0 | 530 | 630 | 100 | false |  |  |  | false |
-| 73081 | 308 | M | stone | medichamite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Meditite (#307) · Zh: Meditite · En: Meditite; Id: Medicham (#308) · Zh: Medicham · En: Medicham | Extra: 1 | 1 | Uncommon Gem | Mega Medicham | Medicham | fighting, psychic | Fighting, Psychic | false | 60, 60, 75, 60, 75, 80 | 60, 140, 85, 80, 85, 100 | 0, 80, 10, 20, 10, 20 | 410 | 550 | 140 | false |  |  | Key: psychic · Zh: Psychic · En: Psychic | true |
+| 73081 | 308 | M | stone | medichamite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Meditite (#307) · Zh: Meditite · En: Meditite; Id: Medicham (#308) · Zh: Medicham · En: Medicham | Extra: 1 | 1 | Uncommon Gem | Mega Medicham | Medicham | fighting, psychic | Fighting, Psychic | false | 60, 100, 75, 60, 75, 80 | 60, 140, 85, 80, 85, 100 | 0, 40, 10, 20, 10, 20 | 450 | 550 | 100 | false |  |  |  | false |
 | 73101 | 310 | M | stone | manectite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Electrike (#309) · Zh: Electrike · En: Electrike; Id: Manectric (#310) · Zh: Manectric · En: Manectric | Extra: 1 | 1 | Uncommon Gem | Mega Manectric | Manectric | electric | Electric | false | 70, 75, 60, 105, 60, 105 | 70, 75, 80, 135, 80, 135 | 0, 0, 20, 30, 20, 30 | 475 | 575 | 100 | false |  |  |  | false |
 | 73191 | 319 | M | stone | sharpedonite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Carvanha (#318) · Zh: Carvanha · En: Carvanha; Id: Sharpedo (#319) · Zh: Sharpedo · En: Sharpedo | Extra: 1 | 1 | Uncommon Gem | Mega Sharpedo | Sharpedo | water, dark | Water, Dark | false | 70, 120, 40, 95, 40, 95 | 70, 140, 70, 110, 65, 105 | 0, 20, 30, 15, 25, 10 | 460 | 560 | 100 | false |  |  |  | false |
 | 73231 | 323 | M | stone | cameruptite | Uncommon | #3b82f6 | uncommon | false | hoenn | 1 | Id: Numel (#322) · Zh: Numel · En: Numel; Id: Camerupt (#323) · Zh: Camerupt · En: Camerupt | Extra: 1 | 1 | Uncommon Gem | Mega Camerupt | Camerupt | fire, ground | Fire, Ground | false | 70, 100, 70, 105, 75, 40 | 70, 120, 100, 145, 105, 20 | 0, 20, 30, 40, 30, -20 | 460 | 560 | 100 | true | Key: spe · Diff: -20 |  | Key: earthquake · Zh: Earthquake · En: Earthquake; Key: flare-blitz · Zh: Flare Blitz · En: Flare Blitz | true |
@@ -7667,7 +7707,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/meg
 | 73801 | 380 | M | legend | Supreme | #f5b84a | legendary | false | hoenn | 5 | Id: Latias (#380) · Zh: Latias · En: Latias | Extra: 0 | 4 | Supreme Gem | Mega Latias | Latias | dragon, psychic | Dragon, Psychic | false | 80, 80, 90, 110, 130, 110 | 80, 100, 120, 140, 150, 110 | 0, 20, 30, 30, 20, 0 | 600 | 700 | 100 | false |  |  | Key: psycho-cut · Zh: Psycho Cut · En: Psycho Cut | true |
 | 73811 | 381 | M | legend | Supreme | #f5b84a | legendary | false | hoenn | 5 | Id: Latios (#381) · Zh: Latios · En: Latios | Extra: 0 | 4 | Supreme Gem | Mega Latios | Latios | dragon, psychic | Dragon, Psychic | false | 80, 90, 80, 130, 110, 110 | 80, 130, 100, 160, 120, 110 | 0, 40, 20, 30, 10, 0 | 600 | 700 | 100 | false |  |  |  | false |
 | 73821 | 382 | P | legend | Supreme | #f5b84a | legendary | false | hoenn | 5 | Id: Kyogre (#382) · Zh: Kyogre · En: Kyogre | Extra: 0 | 4 | Supreme Gem | Primal Kyogre | Kyogre | water | Water | false | 100, 100, 90, 150, 140, 90 | 100, 150, 90, 180, 160, 90 | 0, 50, 0, 30, 20, 0 | 670 | 770 | 100 | false |  | Key: aqua-tail · Lv: 14 · Zh: Aqua Tail · En: Aqua Tail |  | true |
-| 73831 | 383 | P | legend | Supreme | #f5b84a | legendary | false | hoenn | 5 | Id: Groudon (#383) · Zh: Groudon · En: Groudon | Extra: 0 | 4 | Supreme Gem | Primal Groudon | Groudon | ground | Ground, Fire | true | 100, 150, 140, 100, 90, 90 | 100, 180, 160, 150, 90, 90 | 0, 30, 20, 50, 0, 0 | 670 | 770 | 100 | false |  |  |  | false |
+| 73831 | 383 | P | legend | Supreme | #f5b84a | legendary | false | hoenn | 5 | Id: Groudon (#383) · Zh: Groudon · En: Groudon | Extra: 0 | 4 | Supreme Gem | Primal Groudon | Groudon | ground | Ground, Fire | true | 100, 150, 140, 100, 90, 90 | 100, 180, 160, 150, 90, 90 | 0, 30, 20, 50, 0, 0 | 670 | 770 | 100 | false |  | Key: heat-crash · Lv: 66 · Zh: Heat Crash · En: Heat Crash |  | true |
 | 73841 | 384 | M | legend | Supreme | #f5b84a | legendary | false | hoenn | 5 | Id: Rayquaza (#384) · Zh: Rayquaza · En: Rayquaza | Extra: 0 | 4 | Supreme Gem | Mega Rayquaza | Rayquaza | dragon, flying | Dragon, Flying | false | 105, 150, 90, 150, 90, 95 | 105, 180, 100, 180, 100, 115 | 0, 30, 10, 30, 10, 20 | 680 | 780 | 100 | false |  |  |  | false |
 | 77191 | 719 | M | legend | Supreme | #f5b84a | legendary | false | kalos | 5 | Id: Diancie (#719) · Zh: Diancie · En: Diancie | Extra: 0 | 4 | Supreme Gem | Mega Diancie | Diancie | rock, fairy | Rock, Fairy | false | 50, 100, 150, 100, 150, 50 | 50, 160, 110, 160, 110, 110 | 0, 60, -40, 60, -40, 60 | 600 | 700 | 100 | true | Key: def · Diff: -40; Key: spd · Diff: -40 |  |  | false |
 

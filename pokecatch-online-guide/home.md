@@ -1,6 +1,6 @@
 # PokeCatch Online Guide — Home
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/ — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -133,10 +133,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** Kanto Route 2
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.896
-- **Hp Mult:** 7.4
-- **Normal Hp:** 25274
-- **Shiny Hp:** 27747
+- **Power:** 0.731
+- **Hp Mult:** 5.9
+- **Normal Hp:** 20151
+- **Shiny Hp:** 22122
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -531,10 +531,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.6
-- **Hp Mult:** 7.2
-- **Normal Hp:** 26730
-- **Shiny Hp:** 29403
+- **Power:** 0.761
+- **Hp Mult:** 5.53
+- **Normal Hp:** 20530
+- **Shiny Hp:** 22583
 - **Has Intro Cutscene:** false
 
 #### Natural Weather
@@ -951,10 +951,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.419
-- **Hp Mult:** 5.07
-- **Normal Hp:** 18822
-- **Shiny Hp:** 20704
+- **Power:** 0.421
+- **Hp Mult:** 4.41
+- **Normal Hp:** 16372
+- **Shiny Hp:** 18009
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -1350,10 +1350,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 2.15
-- **Hp Mult:** 7.27
-- **Normal Hp:** 22491
-- **Shiny Hp:** 24740
+- **Power:** 2.215
+- **Hp Mult:** 6.72
+- **Normal Hp:** 20790
+- **Shiny Hp:** 22869
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -1749,10 +1749,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.82
-- **Hp Mult:** 5.2
-- **Normal Hp:** 16731
-- **Shiny Hp:** 18404
+- **Power:** 0.878
+- **Hp Mult:** 4.62
+- **Normal Hp:** 14864
+- **Shiny Hp:** 16351
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -2148,10 +2148,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.575
-- **Hp Mult:** 10.35
-- **Normal Hp:** 30739
-- **Shiny Hp:** 33813
+- **Power:** 0.901
+- **Hp Mult:** 7.09
+- **Normal Hp:** 21057
+- **Shiny Hp:** 23163
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -2546,10 +2546,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.635
-- **Hp Mult:** 10.21
-- **Normal Hp:** 34114
-- **Shiny Hp:** 37525
+- **Power:** 0.992
+- **Hp Mult:** 6.56
+- **Normal Hp:** 21918
+- **Shiny Hp:** 24110
 - **Has Intro Cutscene:** false
 
 #### Natural Weather
@@ -2970,10 +2970,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.43
-- **Hp Mult:** 12.19
-- **Normal Hp:** 37712
-- **Shiny Hp:** 41484
+- **Power:** 0.448
+- **Hp Mult:** 11.9
+- **Normal Hp:** 36815
+- **Shiny Hp:** 40497
 - **Has Intro Cutscene:** false
 
 #### Natural Weather
@@ -3391,10 +3391,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** Sinnoh Route 217
 - **Trainer:** 
 - **Shiny Only:** false
-- **Power:** 0.5
-- **Hp Mult:** 14.68
-- **Normal Hp:** 52682
-- **Shiny Hp:** 57951
+- **Power:** 0.802
+- **Hp Mult:** 9.29
+- **Normal Hp:** 33339
+- **Shiny Hp:** 36673
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule
@@ -3792,10 +3792,10 @@ The Friend Safari type follows a fixed 18-day cycle (Paris date). Next 18 days f
 - **Extra Weather Places:** 
 - **Trainer:** Korrina
 - **Shiny Only:** true
-- **Power:** 0.42
-- **Hp Mult:** 10
+- **Power:** 0.447
+- **Hp Mult:** 8.12
 - **Normal Hp:** 
-- **Shiny Hp:** 34031
+- **Shiny Hp:** 27633
 - **Has Intro Cutscene:** false
 
 #### Boss Color Rule

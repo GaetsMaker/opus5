@@ -1,6 +1,6 @@
 # Honey Tree
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/honey-tree — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/honey-tree — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find today’s Sinnoh Honey Tree and upcoming Burmy cloaks. Compare regular and Sunny tree shares with local encounter rates.
 

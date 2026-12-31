@@ -1,13 +1,13 @@
 # Pokéblock Boss
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/bloc-boss — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/bloc-boss — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
 - Clear the Unova League to unlock this fight. Bring 1–10 Pokémon to attack together for up to 150 seconds. Avoid duplicates of the same form and color. Some forms cannot team up. Only one Mega or Primal form may join.
 - Speed does not affect your attack interval. In a full team that survives the whole fight, slots 1–3 use 13 specials each and the others use 12 each.
 - Rewards add up as you clear stages. Regular blocks match one flavor on weekdays and are split across five on weekends. Totals include both regular and rainbow blocks.
-- Teams are ranked by rainbow blocks, then regular blocks and stage chances. Match the boss and flavor in game. Import again after changing your roster or moves.
+- The guide ranks teams by rainbow blocks, then regular blocks and stage chances. In-game optimization picks for the boss and may choose a different team. Check the boss and flavor. Import again after roster or move changes.
 - Public teams use the Underground and Pokéblock Boss core pool. Weekday averages cover all five flavors. Your result for a single flavor may differ.
 
 ## Data
@@ -290,7 +290,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/bloc-bo
 - **Name:** Heatmor
 - **Types:** Fire
 - **Weak 4x:** 
-- **Weak 2x:** Water, Ground, rock
+- **Weak 2x:** Water, Ground, Rock
 - **Has Spread:** true
 
 ##### Moves
@@ -1238,7 +1238,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/bloc-bo
 - **Name:** Pelipper
 - **Types:** Water, Flying
 - **Weak 4x:** Electric
-- **Weak 2x:** rock
+- **Weak 2x:** Rock
 - **Has Spread:** false
 
 ##### Moves

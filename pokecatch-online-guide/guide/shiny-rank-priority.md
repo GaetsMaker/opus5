@@ -1,6 +1,6 @@
 # Shiny & Rank Priority
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-rank-priority — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-rank-priority — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -111,7 +111,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-r
 | 383 | 383 | Groudon | Ground | true | false | Legendaries cannot breed (prioritise gem ranks) | 99.3 | Full taste + Rank 2–3 (Underground / endgame carry) | Underground gem-farming carry, Global Legend Pool (5 regions): 5 × #1, All-roamer sweep member | 0 | 3 | 44 | T1 |
 | 150 | 150 | Mewtwo | Psychic | true | false | Legendaries cannot breed (prioritise gem ranks) | 93.5 | Full taste + Rank 2–3 (Underground / endgame carry) | Underground gem-farming carry, Zero-to-All route appearances ×15 | 0 | 15 | 12 | T1 |
 | 639 | 639 | Terrakion | Rock, Fighting | true | false | Legendaries cannot breed (prioritise gem ranks) | 90.4 | Full taste + Rank 2–3 (Underground / endgame carry) | Underground gem-farming carry, Global Legend Pool (5 regions): 4 × #1 | 0 | 2 | 36 | T1 |
-| 64602 | 646 | White Kyurem | Dragon, Ice | true | false | Legendaries cannot breed (prioritise gem ranks) | 88.9 | Full taste + Rank 2–3 (Underground / endgame carry) | Underground gem-farming carry, Global Legend Pool (5 regions): 13 × #1 | 0 | 0 | 122 | T1 |
+| 64602 | 646 | Kyurem (White Kyurem) | Dragon, Ice | true | false | Legendaries cannot breed (prioritise gem ranks) | 88.9 | Full taste + Rank 2–3 (Underground / endgame carry) | Underground gem-farming carry, Global Legend Pool (5 regions): 13 × #1 | 0 | 0 | 122 | T1 |
 | 649 | 649 | Genesect | Bug, Steel | true | false | Legendaries cannot breed (prioritise gem ranks) | 88 | Full taste + Rank 2–3 (Underground / endgame carry) | Underground gem-farming carry, Global Legend Pool (5 regions): 7 × #1 | 0 | 3 | 39 | T1 |
 | 244 | 244 | Entei | Fire | true | false | Legendaries cannot breed (prioritise gem ranks) | 87.7 | Full taste + Rank 2–3 (Underground / endgame carry) | Zero-to-All route appearances ×9, Legend Top-10 appearances ×44 | 0 | 9 | 44 | T1 |
 | 249 | 249 | Lugia | Psychic, Flying | true | false | Legendaries cannot breed (prioritise gem ranks) | 83.6 | Full taste + Rank 2–3 (Underground / endgame carry) | Global Legend Pool (5 regions): 5 × #1 | 0 | 7 | 49 | T2 |
@@ -122,5 +122,5 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-r
 | 378 | 378 | Regice | Ice | true | false | Legendaries cannot breed (prioritise gem ranks) | 77.9 | Full taste + Rank 2–3 (Underground / endgame carry) | Global Legend Pool (5 regions): 5 × #1 | 0 | 7 | 39 | T2 |
 | 487 | 487 | Giratina | Ghost, Dragon | true | false | Legendaries cannot breed (prioritise gem ranks) | 76.1 | Full taste + Rank 2–3 (Underground / endgame carry) | Zero-to-All route appearances ×9, Legend Top-10 appearances ×24 | 0 | 9 | 24 | T2 |
 | 640 | 640 | Virizion | Grass, Fighting | true | false | Legendaries cannot breed (prioritise gem ranks) | 73.8 | Full taste + Rank 2–3 (Underground / endgame carry) | Global Legend Pool (5 regions): 3 × #1 | 0 | 6 | 25 | T2 |
-| 64601 | 646 | Black Kyurem | Dragon, Ice | true | false | Legendaries cannot breed (prioritise gem ranks) | 72.5 | Full taste + Rank 2–3 (Underground / endgame carry) | Legend Top-10 appearances ×19, All-roamer sweep member | 0 | 0 | 19 | T2 |
+| 64601 | 646 | Kyurem (Black Kyurem) | Dragon, Ice | true | false | Legendaries cannot breed (prioritise gem ranks) | 72.5 | Full taste + Rank 2–3 (Underground / endgame carry) | Legend Top-10 appearances ×19, All-roamer sweep member | 0 | 0 | 19 | T2 |
 | 647 | 647 | Keldeo | Water, Fighting | true | false | Legendaries cannot breed (prioritise gem ranks) | 72.2 | Full taste + Rank 2–3 (Underground / endgame carry) | Global Legend Pool (5 regions): 5 × #1 | 0 | 2 | 45 | T2 |

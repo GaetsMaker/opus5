@@ -1,6 +1,6 @@
 # Underground
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/underground — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -238,7 +238,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
-| flooded | Flooded Cavern | 2 | Garchomp, Genesect (Burn Drive), Black Kyurem | 100 | 356 | 8980 | 212 |
+| flooded | Flooded Cavern | 2 | Garchomp, Genesect (Burn Drive), Kyurem (Black Kyurem) | 100 | 356 | 8980 | 212 |
 | crystal | Crystal Cavern | 1 | Ho-Oh, Entei, Metagross (Mega) | 150 | 364 | 9551 | 146 |
 | ancient | Ancient Cave | 2 | Zekrom, Salamence (Mega), Rayquaza | 150 | 333 | 8169 | 104 |
 
@@ -253,7 +253,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
 | ancient | Ancient Cave | 1 | Garchomp (Mega), Yveltal, Lugia | 100 | 340 | 8354 | 197 |
-| galleries | Normal Tunnels | 1 | Dialga, White Kyurem, Slaking | 150 | 374 | 10021 | 159 |
+| galleries | Normal Tunnels | 1 | Dialga, Kyurem (White Kyurem), Slaking | 150 | 374 | 10021 | 159 |
 | volcanic | Volcanic Cavern | 1 | Kyogre, Palkia, Volcanion | 150 | 353 | 9037 | 113 |
 
 ##### #4
@@ -306,7 +306,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
-| flooded | Flooded Cavern | 1 | Reshiram, Mewtwo (Méga X), Black Kyurem | 100 | 377 | 9854 | 238 |
+| flooded | Flooded Cavern | 1 | Reshiram, Mewtwo (Méga X), Kyurem (Black Kyurem) | 100 | 377 | 9854 | 238 |
 | crystal | Crystal Cavern | 1 | Ho-Oh, Entei, Groudon (Primo) | 100 | 369 | 9523 | 222 |
 
 ##### #3
@@ -334,7 +334,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
 | flooded | Flooded Cavern | 2 | Genesect (Burn Drive), Regigigas, Giratina (Origin Forme) | 150 | 349 | 8846 | 159 |
-| galleries | Normal Tunnels | 1 | White Kyurem, Tyrantrum, Yveltal | 150 | 367 | 9656 | 138 |
+| galleries | Normal Tunnels | 1 | Kyurem (White Kyurem), Tyrantrum, Yveltal | 150 | 367 | 9656 | 138 |
 | volcanic | Volcanic Cavern | 2 | Kyogre, Suicune, Blastoise (Mega) | 150 | 344 | 8608 | 107 |
 
 ### No Leg Mega
@@ -386,7 +386,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
-| galleries | Normal Tunnels | 2 | Slaking, Steelix (Mega), Black Kyurem | 150 | 371 | 9881 | 179 |
+| galleries | Normal Tunnels | 2 | Slaking, Steelix (Mega), Kyurem (Black Kyurem) | 150 | 371 | 9881 | 179 |
 | flooded | Flooded Cavern | 1 | Genesect (Burn Drive), Giratina (Origin Forme), Venusaur (Mega) | 150 | 346 | 8728 | 146 |
 | crystal | Crystal Cavern | 1 | Victini, Heracross (Mega), Reshiram | 150 | 368 | 9728 | 137 |
 
@@ -400,7 +400,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
-| galleries | Normal Tunnels | 1 | Dialga, White Kyurem, Zekrom | 150 | 375 | 10064 | 156 |
+| galleries | Normal Tunnels | 1 | Dialga, Kyurem (White Kyurem), Zekrom | 150 | 375 | 10064 | 156 |
 | flooded | Flooded Cavern | 2 | Regigigas, Charizard (Méga X), Garchomp | 150 | 343 | 8575 | 133 |
 | crystal | Crystal Cavern | 2 | Ho-Oh, Entei, Gallade (Mega) | 150 | 361 | 9411 | 133 |
 
@@ -441,7 +441,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
 | crystal | Crystal Cavern | 2 | Darmanitan (Zen Mode), Heracross (Mega), Victini | 75 | 369 | 9395 | 273 |
-| galleries | Normal Tunnels | 1 | Steelix (Mega), White Kyurem, Zapdos | 150 | 372 | 9893 | 176 |
+| galleries | Normal Tunnels | 1 | Steelix (Mega), Kyurem (White Kyurem), Zapdos | 150 | 372 | 9893 | 176 |
 
 ##### #3
 
@@ -453,7 +453,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Theme Key | Theme | Tier No | Names | From Floor | Avg Floor | Shard Eq | Duration Min |
 |---|---|---|---|---|---|---|---|
-| flooded | Flooded Cavern | 1 | Reshiram, Black Kyurem, Venusaur (Mega) | 100 | 376 | 9832 | 235 |
+| flooded | Flooded Cavern | 1 | Reshiram, Kyurem (Black Kyurem), Venusaur (Mega) | 100 | 376 | 9832 | 235 |
 | galleries | Normal Tunnels | 2 | Dialga, Slaking, Kyurem | 150 | 360 | 9398 | 153 |
 | ancient | Ancient Cave | 1 | Rayquaza (Mega), Landorus (Therian Forme), Giratina | 150 | 338 | 8320 | 105 |
 
@@ -488,7 +488,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | 483 | Dialga | Steel, Dragon | Dry | Spicy | true | false | 106 | 335 |
 | 64903 | Genesect (Burn Drive) | Bug, Steel | Dry | Spicy | true | false | 0 | 330 |
 | 486 | Regigigas | Normal | Spicy | Dry | true | false | 0 | 325 |
-| 64601 | Black Kyurem | Dragon, Ice | Spicy | Dry | true | false | 112 | 324 |
+| 64601 | Kyurem (Black Kyurem) | Dragon, Ice | Spicy | Dry | true | false | 112 | 324 |
 | 73841 | Rayquaza (Mega) | Dragon, Flying | Dry | Spicy | true | true | 106 | 324 |
 | 73801 | Latias (Mega) | Dragon, Psychic | Dry | Spicy | true | true | 100 | 319 |
 | 71501 | Mewtwo (Méga X) | Psychic, Fighting | Spicy | Dry | true | true | 100 | 317 |
@@ -505,13 +505,13 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | 483 | Dialga | Steel, Dragon | Dry | Spicy | true | false | 106 | 335 |
 | 64903 | Genesect (Burn Drive) | Bug, Steel | Dry | Spicy | true | false | 0 | 330 |
 | 486 | Regigigas | Normal | Spicy | Dry | true | false | 0 | 325 |
-| 64601 | Black Kyurem | Dragon, Ice | Spicy | Dry | true | false | 112 | 324 |
+| 64601 | Kyurem (Black Kyurem) | Dragon, Ice | Spicy | Dry | true | false | 112 | 324 |
 | 48701 | Giratina (Origin Forme) | Ghost, Dragon | Dry | Bitter | true | false | 102 | 316 |
 | 717 | Yveltal | Dark, Flying | Spicy | Dry | true | false | 104 | 305 |
 | 250 | Ho-Oh | Fire, Flying | Spicy | Dry | true | false | 102 | 304 |
 | 150 | Mewtwo | Psychic | Dry | Spicy | true | false | 0 | 303 |
 | 244 | Entei | Fire | Spicy | Dry | true | false | 100 | 301 |
-| 72001 | Hoopa Unbound | Psychic, Dark | Dry | Spicy | true | false | 0 | 301 |
+| 72001 | Hoopa (Hoopa Unbound) | Psychic, Dark | Dry | Spicy | true | false | 0 | 301 |
 | 644 | Zekrom | Dragon, Electric | Spicy | Dry | true | false | 101 | 300 |
 
 #### Non Leg Pool
@@ -605,7 +605,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### By From Floor
 
@@ -891,12 +891,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #2
 
 - Grass
-- poison
+- Poison
 
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### By From Floor
 
@@ -930,7 +930,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #1
 
 - Grass
-- poison
+- Poison
 
 ###### #2
 
@@ -940,7 +940,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### By From Floor
 
@@ -981,7 +981,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- poison
+- Poison
 - Dragon
 
 ###### By From Floor
@@ -1019,7 +1019,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #2
 
 - Grass
-- poison
+- Poison
 
 ###### #3
 
@@ -1061,7 +1061,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #2
 
 - Grass
-- poison
+- Poison
 
 ###### #3
 
@@ -1231,7 +1231,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### By From Floor
 
@@ -1600,7 +1600,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -1975,7 +1975,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -2350,7 +2350,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -2498,7 +2498,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -2726,7 +2726,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -2874,7 +2874,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -3102,7 +3102,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -3250,7 +3250,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -3478,7 +3478,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -3626,7 +3626,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Grass
-- poison
+- Poison
 
 ###### R 5
 
@@ -4158,7 +4158,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #1
 
 - Grass
-- poison
+- Poison
 
 ###### #2
 
@@ -6690,7 +6690,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | 71501 | Mewtwo (Méga X) | Psychic, Fighting | Spicy | Dry | true | true | 99 | 318 |
 | 484 | Palkia | Water, Dragon | Dry | Spicy | true | false | 99 | 316 |
 | 494 | Victini | Psychic, Fire | Spicy | Dry | true | false | 100 | 314 |
-| 64602 | White Kyurem | Dragon, Ice | Dry | Spicy | true | false | 99 | 308 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | Dry | Spicy | true | false | 99 | 308 |
 | 721 | Volcanion | Fire, Water | Dry | Spicy | true | false | 99 | 304 |
 | 486 | Regigigas | Normal | Spicy | Dry | true | false | 99 | 301 |
 | 245 | Suicune | Water | Dry | Spicy | true | false | 0 | 293 |
@@ -6705,7 +6705,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | 484 | Palkia | Water, Dragon | Dry | Spicy | true | false | 99 | 316 |
 | 382 | Kyogre | Water | Dry | Spicy | true | false | 99 | 315 |
 | 494 | Victini | Psychic, Fire | Spicy | Dry | true | false | 100 | 314 |
-| 64602 | White Kyurem | Dragon, Ice | Dry | Spicy | true | false | 99 | 308 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | Dry | Spicy | true | false | 99 | 308 |
 | 721 | Volcanion | Fire, Water | Dry | Spicy | true | false | 99 | 304 |
 | 486 | Regigigas | Normal | Spicy | Dry | true | false | 99 | 301 |
 | 245 | Suicune | Water | Dry | Spicy | true | false | 0 | 293 |
@@ -7298,7 +7298,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### By From Floor
@@ -7371,7 +7371,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Dark
 
 ###### #2
@@ -7859,7 +7859,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -8306,7 +8306,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -9701,7 +9701,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 - **Key:** dark
 - **Types:** Ghost, Dark, Poison
-- **Zh:** Shadowy Cave (Ghost / Dark / poison)
+- **Zh:** Shadowy Cave (Ghost / Dark / Poison)
 - **Short:** Shadowy Cave
 
 #### Leg Pool
@@ -9709,7 +9709,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | Id | Name | Types | Flavor | Hate | Is Legend | Is Mega | Solo R0 | Solo R5 |
 |---|---|---|---|---|---|---|---|---|
 | 73831 | Groudon (Primo) | Ground, Fire | Spicy | Dry | true | true | 109 | 327 |
-| 64602 | White Kyurem | Dragon, Ice | Dry | Spicy | true | false | 101 | 316 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | Dry | Spicy | true | false | 101 | 316 |
 | 73821 | Kyogre (Primo) | Water | Dry | Spicy | true | true | 101 | 313 |
 | 250 | Ho-Oh | Fire, Flying | Spicy | Dry | true | false | 121 | 312 |
 | 485 | Heatran | Fire, Steel | Dry | Spicy | true | false | 105 | 312 |
@@ -9725,7 +9725,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Id | Name | Types | Flavor | Hate | Is Legend | Is Mega | Solo R0 | Solo R5 |
 |---|---|---|---|---|---|---|---|---|
-| 64602 | White Kyurem | Dragon, Ice | Dry | Spicy | true | false | 101 | 316 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | Dry | Spicy | true | false | 101 | 316 |
 | 250 | Ho-Oh | Fire, Flying | Spicy | Dry | true | false | 121 | 312 |
 | 485 | Heatran | Fire, Steel | Dry | Spicy | true | false | 105 | 312 |
 | 244 | Entei | Fire | Spicy | Dry | true | false | 0 | 311 |
@@ -9818,7 +9818,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Dark
 
 ###### #2
@@ -9828,7 +9828,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Fighting
 
 ###### By From Floor
@@ -9994,7 +9994,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 
 ###### By From Floor
 
@@ -10034,7 +10034,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### By From Floor
@@ -10150,7 +10150,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Dark
 
 ###### #2
@@ -10197,7 +10197,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- poison
+- Poison
 - Ground
 
 ###### #3
@@ -10238,7 +10238,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- rock
+- Rock
 - Dark
 
 ###### #3
@@ -10279,7 +10279,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- rock
+- Rock
 
 ###### #3
 
@@ -10445,7 +10445,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- poison
+- Poison
 - Ground
 
 ###### #3
@@ -10577,7 +10577,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Fighting
 
 ###### By From Floor
@@ -10743,7 +10743,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -10817,7 +10817,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -10881,7 +10881,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Dark
 
 ###### #2
@@ -10891,7 +10891,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -11044,7 +11044,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -11118,7 +11118,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -11182,7 +11182,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Dark
 
 ###### #2
@@ -11192,7 +11192,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -11492,7 +11492,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -12093,7 +12093,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -12472,7 +12472,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 | 64501 | Landorus (Therian Forme) | Ground, Flying | Spicy | Dry | true | false | 100 | 323 |
 | 249 | Lugia | Psychic, Flying | Dry | Spicy | true | false | 104 | 318 |
 | 488 | Cresselia | Psychic | Dry | Spicy | true | false | 0 | 314 |
-| 64602 | White Kyurem | Dragon, Ice | Dry | Spicy | true | false | 99 | 311 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | Dry | Spicy | true | false | 99 | 311 |
 | 150 | Mewtwo | Psychic | Dry | Spicy | true | false | 99 | 308 |
 
 #### Non Leg Pool
@@ -13014,7 +13014,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Flying
 
 ###### #2
@@ -13143,7 +13143,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- poison
+- Poison
 - Flying
 
 ###### #3
@@ -15484,7 +15484,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Id | Name | Types | Flavor | Hate | Is Legend | Is Mega | Solo R0 | Solo R5 |
 |---|---|---|---|---|---|---|---|---|
-| 64602 | White Kyurem | Dragon, Ice | Dry | Spicy | true | false | 106 | 369 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | Dry | Spicy | true | false | 106 | 369 |
 | 483 | Dialga | Steel, Dragon | Dry | Spicy | true | false | 104 | 360 |
 | 643 | Reshiram | Dragon, Fire | Dry | Spicy | true | false | 115 | 360 |
 | 250 | Ho-Oh | Fire, Flying | Spicy | Dry | true | false | 102 | 348 |
@@ -15501,7 +15501,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 | Id | Name | Types | Flavor | Hate | Is Legend | Is Mega | Solo R0 | Solo R5 |
 |---|---|---|---|---|---|---|---|---|
-| 64602 | White Kyurem | Dragon, Ice | Dry | Spicy | true | false | 106 | 369 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | Dry | Spicy | true | false | 106 | 369 |
 | 483 | Dialga | Steel, Dragon | Dry | Spicy | true | false | 104 | 360 |
 | 643 | Reshiram | Dragon, Fire | Dry | Spicy | true | false | 115 | 360 |
 | 250 | Ho-Oh | Fire, Flying | Spicy | Dry | true | false | 102 | 348 |
@@ -15599,7 +15599,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- rock
+- Rock
 - Fairy
 
 ###### #3
@@ -15760,7 +15760,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Dark
 
 ###### #2
@@ -15769,7 +15769,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 
 ###### By From Floor
 
@@ -15891,7 +15891,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Flying
 
 ###### By From Floor
@@ -15925,18 +15925,18 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Dark
 
 ###### #2
 
-- rock
+- Rock
 - Water
 
 ###### #3
 
 - Steel
-- rock
+- Rock
 
 ###### By From Floor
 
@@ -15977,7 +15977,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Flying
 
 ###### By From Floor
@@ -16020,7 +16020,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Water
-- rock
+- Rock
 
 ###### By From Floor
 
@@ -16062,7 +16062,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 ###### #3
 
 - Ground
-- rock
+- Rock
 
 ###### By From Floor
 
@@ -16101,7 +16101,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 
 ###### By From Floor
 
@@ -16137,7 +16137,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- rock
+- Rock
 
 ###### #3
 
@@ -16182,7 +16182,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Bug
 
 ###### By From Floor
@@ -16214,12 +16214,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #1
 
-- rock
+- Rock
 - Flying
 
 ###### #2
 
-- rock
+- Rock
 - Flying
 
 ###### #3
@@ -16263,7 +16263,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #2
 
-- rock
+- Rock
 - Fairy
 
 ###### #3
@@ -16590,7 +16590,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5
@@ -16963,7 +16963,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/undergr
 
 ###### #3
 
-- rock
+- Rock
 - Dark
 
 ###### R 5

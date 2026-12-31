@@ -1,6 +1,6 @@
 # Progression Teams (all 102 chapters)
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/progression-teams — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/progression-teams — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 

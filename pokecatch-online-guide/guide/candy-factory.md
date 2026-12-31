@@ -1,9 +1,10 @@
 # Candy Factory
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-factory — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-factory — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
+- Floors and candy are from v0.6.35. All 18 teams await retesting after the stat and move changes in v0.6.401.
 - Site model v‹v› simulates a separate run for the date below with the post-Kalos opponent pool. Date and progression affect opponents.
 - Edit the team for a new estimate. Results may differ from the v‹v› runs and rewards.
 - Site simulator v‹model› does not yet support this build or team configuration. Team import is unavailable.
@@ -81,7 +82,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-f
 - **71421:** Mega Aerodactyl
 - **71501:** Mega Mewtwo X
 - **71811:** Mega Ampharos
-- **72001:** Hoopa Unbound
+- **72001:** Hoopa (Hoopa Unbound)
 - **73761:** Mega Metagross
 - **73821:** Primal Kyogre
 - **73831:** Primal Groudon
@@ -689,7 +690,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-f
 
 - **Type:** poison
 - **Color:** #A33EA1
-- **Zh:** poison
+- **Zh:** Poison
 
 ##### R 0
 
@@ -1114,7 +1115,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/candy-f
 
 - **Type:** rock
 - **Color:** #B6A136
-- **Zh:** rock
+- **Zh:** Rock
 
 ##### R 0
 

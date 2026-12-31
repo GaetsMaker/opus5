@@ -1,6 +1,10 @@
 # World Boss
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/world-boss — game data version 0.6.351 (build ab134b0fa7). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/world-boss — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+
+## Notes shown on the page
+
+- Existing lineups with first-shield damage recalculated for 0.6.401. No new team search.
 
 ## Data
 
@@ -107,7 +111,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/world-b
 | 409 | Rampardos | Rock | false | true | Sinnoh | 165 | 65 | 165 | atk | R 0: 335 · S 0: 368 · R 1: 423 · R 2: 487 · R 5: 741 |
 | 38601 | Deoxys (Attack Forme) | Psychic | true | true | Hoenn | 180 | 180 | 180 | atk | R 0: 365 · S 0: 365 · R 1: 419 · R 2: 482 · R 5: 734 |
 | 289 | Slaking | Normal | false | true | Hoenn | 160 | 95 | 160 | atk | R 0: 325 · S 0: 357 · R 1: 411 · R 2: 472 · R 5: 719 |
-| 64601 | Black Kyurem | Dragon, Ice | true | false | Unova | 170 | 120 | 170 | atk | R 0: 345 · S 0: 345 · R 1: 396 · R 2: 456 · R 5: 693 |
+| 64601 | Kyurem (Black Kyurem) | Dragon, Ice | true | false | Unova | 170 | 120 | 170 | atk | R 0: 345 · S 0: 345 · R 1: 396 · R 2: 456 · R 5: 693 |
 | 612 | Haxorus | Dragon | false | false | Unova | 147 | 60 | 147 | atk | R 0: 299 · S 0: 328 · R 1: 378 · R 2: 434 · R 5: 661 |
 | 486 | Regigigas | Normal | true | true | Sinnoh | 160 | 80 | 160 | atk | R 0: 325 · S 0: 325 · R 1: 373 · R 2: 429 · R 5: 653 |
 | 609 | Chandelure | Ghost, Fire | false | false | Unova | 55 | 145 | 145 | spa | R 0: 295 · S 0: 324 · R 1: 373 · R 2: 429 · R 5: 652 |
@@ -713,7 +717,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/world-b
 
 | Id | Name | Types | Is Legend | Sinnoh Accessible | Flavor | Role | Solo Score |
 |---|---|---|---|---|---|---|---|
-| 64602 | White Kyurem | Dragon, Ice | true | false | Dry | Bulky attacker | 6017 |
+| 64602 | Kyurem (White Kyurem) | Dragon, Ice | true | false | Dry | Bulky attacker | 6017 |
 | 475 | Gallade | Psychic, Fighting | false | true | Spicy | Fighting attacker | 5282 |
 | 477 | Dusknoir | Ghost | false | true | Spicy | Normal immunity | 4296 |
 | 563 | Cofagrigus | Ghost | false | false | Dry | Normal immunity | 4095 |
@@ -722,7 +726,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/world-b
 | 143 | Snorlax | Normal | false | true | Spicy | Bulky attacker | 3804 |
 | 560 | Scrafty | Dark, Fighting | false | false | Spicy | Fighting attacker | 3712 |
 | 214 | Heracross | Bug, Fighting | false | true | Spicy | Fighting attacker | 3408 |
-| 64601 | Black Kyurem | Dragon, Ice | true | false | Spicy | Bulky attacker | 3087 |
+| 64601 | Kyurem (Black Kyurem) | Dragon, Ice | true | false | Spicy | Bulky attacker | 3087 |
 | 68 | Machamp | Fighting | false | true | Spicy | Fighting attacker | 3073 |
 | 623 | Golurk | Ground, Ghost | false | false | Spicy | Normal immunity | 3073 |
 | 448 | Lucario | Fighting, Steel | false | true | Dry | Fighting attacker | 3067 |
