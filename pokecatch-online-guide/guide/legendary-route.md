@@ -4,7 +4,7 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legenda
 
 ## Notes shown on the page
 
-- Tested after all six Leagues at Ch. 102, with no legendaries or shiny bonus. No further training on the regular route.
+- Tested after all six Leagues at Ch. 102 with no legendaries. Regular battles use non-Shiny Lv. 100 Pokémon at R0, with no taste or Berry buffs and a 0% shiny bonus. No further training is needed.
 - Use the numbered slots. The game picks the lead and switches. Win rates cover battles only. Tick after catching.
 - Borrow a guest only where marked. Use your own team for roamers. The legacy finale requires separate prerequisite teams.
 - Local progress is unavailable. Save a copy of your catches before closing the page.
