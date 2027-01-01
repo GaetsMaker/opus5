@@ -1,6 +1,6 @@
 # AFK Farming
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.41 (build 8d943327fc). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -18,8 +18,11 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming
 - Every 5 minutes each guest generates 1 share of family XP, or 5 if shiny. Family members on the same side below their level cap split the shares. Each converts them to XP at its own level. No candies enter the bag.
 - R5 ‹audino› gives every guest +50%. An R5 type support gives +80% for any match. For example, ‹fairy› covers Normal, Fairy and Dragon. The bonuses add. A shiny guest matching both gets 11.5 shares per cycle, or 10 with two R5 ‹audino›.
 - Start with one guest, egg and support slot each. Gain a guest slot at Day Care levels 2, 5 and 7, an egg slot at 3, 6 and 8, and a second support slot at 4. Purchased slots stay open.
-- Supports generate no XP of their own. Mega Evolutions cannot serve as supports. You can usually swap after 6 h. ‹wish› stays for 24 h after a wish.
 - Offline Day Care XP covers 8 h plus time stored before leaving. With ‹celebi› in a support slot, 12 h fills the extra 8 h. Offline adventure rewards still stop at 8 h.
+- Item and money helpers can leave anytime. Removing a helper resets its unfinished work. Shiny ‹ditto› as a support, hatch and level supports, ‹victini› and ‹diancie› must stay 4 h.
+- Supports generate no XP of their own. Mega Evolutions cannot support. Use the second support slot for ‹victini› to raise the listed effects by one rank, even at R5.
+- Item times are per item. Gold pays every 15 min. Regional caps apply at hatch. Geodes require Sinnoh’s Forest Badge, Rowap needs roaming, and Pomeg needs Kalos.
+- ‹tropius› stores one berry boost every 20 min, up to 48. Feed a time-saving berry manually to use one. If the berry alone completes the laying cycle, no boost is spent.
 - This table compares fixed regional teams of three carries and three trainees. Carries start at Lv.83 locally or Lv.100 after all clears.
 - These comparisons use fixed teams and progress, independent of chart investment filters. Online: 1120 ms per step. Offline: original settlement. League runs start in chapter one with only League looping. Only full hours without first clears qualify.
 - First wins are tracked per trainer slot in each chapter. Before clearing, trainers pay 1.8× once, then 0.5×. After clearing they pay 0.5×. Bosses have separate records: base × 1.25, then 100% on first win, 50% on pre-clear repeats, 10% after clearing.
@@ -32,11 +35,12 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming
 - Town events have a ‹s› s cooldown. Time and weather can affect speed. Odds depend on the item pool.
 - In the ‹version› Kanto samples, the chance per event was about ‹a›% before the League and ‹b›% after clearing all regions.
 - Clear Battle Tower floor 75 to buy berries at the tower shop for 250 BP each. R5 ‹oddish› takes one support slot and brings back one every 8 h of credited time. Pinball’s random item pool also includes it at weight 2.5.
-- Feed up to 4 berries to ‹ditto› in a support slot. Each new egg uses one when laid. Twins use one each if available. Eggs already laid are unaffected. R5 Shaymin in the other slot can automatically feed berries from your bag.
-- The client gives newly bred eggs 1/512 shiny odds, or 1/16 if the chosen parent is shiny. A berry doubles the odds. Shiny ‹ditto› adds a separate multiplier from 1.03× (R0) to 1.25× (R5). Fixed-color eggs are excluded. When playing online, the server can determine the result.
-- Use ‹ditto› as a support and deposit an eligible parent. All guests share one 4 h laying cycle. It uses actual time away. Once egg slots fill, at most one cycle of progress carries over.
-- Hatching normally takes another 4 h 30 min. Put R5 ‹chansey› in the other support slot for 3 h 30 min and a 20% chance of twins on new eggs (no twins for Spiky-eared Pichu).
-- For higher hatch levels, use R5 ‹milk› in the second slot instead. New eggs hatch at up to Lv.60 instead of Lv.5, subject to the regional cap.
+- Feed up to 4 berries while ‹ditto› is enabling egg production. Each new egg uses one when laid. Twins use one each if available. Eggs already laid are unaffected. R5 Shaymin as a support can automatically feed berries from your bag.
+- The client gives newly bred eggs 1/512 shiny odds, or 1/16 if the chosen parent is shiny. A berry doubles the odds. Shiny ‹ditto› in a support slot adds a multiplier from 1.05× (R0) to 1.25× (R5). Fixed-color eggs are excluded. When playing online, the server can determine the result.
+- Deposit an eligible parent and put ‹ditto› in its own slot without using a support slot. For higher shiny odds, assign shiny ‹ditto› as a support for at least 4 h. It also enables laying on its own. The dedicated slot gives no shiny bonus.
+- All guests share a 4 h laying cycle. It advances by actual time away and banks at most one cycle when full. Without an active Ditto, progress pauses and is kept.
+- Hatching normally takes another 4 h 30 min. Put R5 ‹chansey› in a support slot for 3 h 30 min and a 20% chance of twins on new eggs (no twins for Spiky-eared Pichu).
+- For higher hatch levels, use R5 ‹milk› as a support. New eggs hatch at up to Lv.60 instead of Lv.5, subject to the regional cap.
 - If a hatch counts as a duplicate, the family normally splits 30 XP shares without the catch level penalty. If the hatchling outlevels the highest-level R0 of the same species and color and that R0 is uncapped, only that R0 levels up instead. A fully capped family gets no XP.
 - Non-shiny carries with no buddy or berry boosts. Max taste: ‹n›. Rayquaza and Groudon boost Atk at the cost of Sp. Atk. Others do the reverse.
 - Day ‹day›, night ‹night›, in local game time. Online estimates use fixed step times. Actual speed depends on device, screen and animations.

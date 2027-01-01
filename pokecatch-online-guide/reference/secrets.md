@@ -1,8 +1,13 @@
 # Secrets & Puzzles
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/secrets — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/secrets — game data version 0.6.41 (build 8d943327fc). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find tablet solutions, quest Pokémon, Unown, Vivillon patterns, winter Shiny Eggs, Mega Stone pity and Legendary Mega Raid catches. See the Trade Market for regular trades, Shiny trades and wishes.
+
+## Notes shown on the page
+
+- After the Kalos League, keep Audino (#531) as a guest or support while hatching any 25 eggs for the matching color of Audinite. For its own eggs, make Audino the only guest and use Ditto for laying.
+- Put Ditto in its dedicated laying slot and leave room for an egg. For higher shiny odds, use shiny Ditto in a support slot instead for at least 4 hours.
 
 ## Tablet door riddles
 

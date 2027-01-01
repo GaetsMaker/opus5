@@ -1,6 +1,6 @@
 # Pokédex
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pokedex — game data version 0.6.41 (build 8d943327fc). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 > Find evolution families by English or Chinese name. Look up a form by ID to check level-up moves, locations, time of day, weather, quests and Shiny unlocks.
 
@@ -16,6 +16,9 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/reference/pok
 - When enabled, clicking a portrait directly toggles caught instead of opening the detail modal
 - These marks belong to the Shiny Pokédex only. Normal and Shiny trade marks stay separate.
 - As on the in-game Pokédex ring, Unown and Vivillon each count once. You can mark each letter and pattern separately.
+- Once you own Jirachi, tap it as it flies across the screen to make one wish per Paris day. No Day Care slot is needed. See its in-game profile for rewards and odds.
+- Regular Ditto enables eggs in its own slot without using a support slot. Shiny Ditto in a support slot also enables eggs and boosts Shiny egg odds (unranked to V: ‹rates›).
+- Pair with a Geode finder to upgrade its Geodes by one tier, up to Rare.
 - Any form counts toward the Johto Pokédex. To complete the Unown collection, catch all 28 forms separately.
 - A Rainbow Pokéblock rolls one favorite (+10%) and one dislike (−20%). Matching blocks give +10.9% after 1, +14.9% after 6 and +20% after 16. Switching to another allowed flavor lowers the original bonus and raises the new one from the first block. Up to two stats can be boosted, with a combined cap of +20%.
 - Once Kalos is linked, a winter egg from Christmas Gifts can give a Pokémon from the ‹name› family.
@@ -11489,8 +11492,8 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Mixed (SpA-lean) · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Renegade Pokémon
 - **Flavor:** There is one Hisuian verse that tells of a powerful light creating a deep shadow. I imagine that this deep shadow is Giratina.
-- **Height:** 4.5
-- **Weight:** 750
+- **Height:** 6.9
+- **Weight:** 650
 
 ### #492 Shaymin (Sky Forme) (id 49201)
 
@@ -11502,8 +11505,8 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Gratitude Pokémon
 - **Flavor:** When the turning of seasons brings the cruel winter to its end and the joyous people give thanks to the heavens, Shaymin appears and covers the withered land with flowers.
-- **Height:** 0.2
-- **Weight:** 2.1
+- **Height:** 0.4
+- **Weight:** 5.2
 
 ### #493 Arceus (Fire) (id 49301)
 
@@ -11753,7 +11756,7 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Boundary Pokémon
 - **Flavor:** It appears that this Pokémon uses its powers over ice to freeze its own body in order to stabilize its cellular structure.
-- **Height:** 3
+- **Height:** 3.3
 - **Weight:** 325
 
 ### #646 White Kyurem (id 64602)
@@ -11766,7 +11769,7 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Boundary Pokémon
 - **Flavor:** It appears that this Pokémon uses its powers over ice to freeze its own body in order to stabilize its cellular structure.
-- **Height:** 3
+- **Height:** 3.6
 - **Weight:** 325
 
 ### #641 Tornadus (Therian Forme) (id 64101)
@@ -11778,7 +11781,7 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Cyclone Pokémon
 - **Flavor:** This storm-stirring Pokémon is said to cause the seasons to turn by whipping up the air. I suspect its humanlike form to be a false one.
-- **Height:** 1.5
+- **Height:** 1.4
 - **Weight:** 63
 
 ### #642 Thundurus (Therian Forme) (id 64201)
@@ -11790,7 +11793,7 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Sweet (Spe) · Hate: Spicy (Atk -20%)
 - **Genus:** Bolt Strike Pokémon
 - **Flavor:** They say this wielder of electricity has waged war with its nemesis, Tornadus, since time immemorial. The lightning bolts it hurls pierce the very earth and enrich the soil.
-- **Height:** 1.5
+- **Height:** 3
 - **Weight:** 61
 
 ### #645 Landorus (Therian Forme) (id 64501)
@@ -11802,7 +11805,7 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Physical Attacker · Main: Spicy (Atk +20%) · Sub: Sweet (Spe) · Hate: Dry (SpA -20%)
 - **Genus:** Abundance Pokémon
 - **Flavor:** When the incarnations of wind and of lightning clash, Landorus arrives to quell the conflict. After the tempests and thunderbolts abate, the land is sure to be blessed with bountiful harvests.
-- **Height:** 1.5
+- **Height:** 1.3
 - **Weight:** 68
 
 ### #648 Meloetta (Pirouette Forme) (id 64801)
@@ -11973,8 +11976,8 @@ The first quest Egg is always regular. The second is Shiny unless all your Manap
 - **Taste Rec:** Role: Special Attacker · Main: Dry (SpA +20%) · Sub: Bitter (SpD) · Hate: Spicy (Atk -20%)
 - **Genus:** Mischief Pokémon
 - **Flavor:** It is said to be able to seize anything it desires with its six rings and six huge arms. With its power sealed, it is transformed into a much smaller form.
-- **Height:** 0.5
-- **Weight:** 9
+- **Height:** 6.5
+- **Weight:** 490
 
 ### #521 Unfezant (Female) (id 52101)
 

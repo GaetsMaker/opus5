@@ -1,11 +1,12 @@
 # Zero-to-All Legendary Route
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legendary-route — game data version 0.6.401 (build facbf5cb7b). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/legendary-route — game data version 0.6.41 (build 8d943327fc). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
-- Field the team in the order shown, leading with the first Pokémon. Follow the listed ranks and flavors for the finale. Win rates cover battles only. Mark a target after the catch.
-- Both plans share your catch marks in this browser. Recheck teammates, location, weather and unlocks when switching plans.
+- Tested after all six Leagues at Ch. 102, with no legendaries or shiny bonus. No further training on the regular route.
+- Use the numbered slots. The game picks the lead and switches. Win rates cover battles only. Tick after catching.
+- Borrow a guest only where marked. Use your own team for roamers. The legacy finale requires separate prerequisite teams.
 - Local progress is unavailable. Save a copy of your catches before closing the page.
 - This checks prerequisite catch marks on the regular route only. Check your team, items and encounter conditions before leaving.
 
