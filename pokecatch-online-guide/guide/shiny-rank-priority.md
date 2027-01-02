@@ -1,6 +1,6 @@
 # Shiny & Rank Priority
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-rank-priority — game data version 0.6.41 (build 8d943327fc). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/shiny-rank-priority — game data version 0.6.42 (build 25df107092). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 

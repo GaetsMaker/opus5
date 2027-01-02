@@ -1,6 +1,6 @@
 # AFK Farming
 
-_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.41 (build 8d943327fc). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
+_Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming — game data version 0.6.42 (build 25df107092). Offline Markdown copy generated from the site's data files; Chinese-only data translated with the site's own English dictionary._
 
 ## Notes shown on the page
 
@@ -37,7 +37,8 @@ _Source: https://eeeeeeeedison.github.io/pokecatch-online-guide/en/guide/farming
 - Clear Battle Tower floor 75 to buy berries at the tower shop for 250 BP each. R5 ‹oddish› takes one support slot and brings back one every 8 h of credited time. Pinball’s random item pool also includes it at weight 2.5.
 - Feed up to 4 berries while ‹ditto› is enabling egg production. Each new egg uses one when laid. Twins use one each if available. Eggs already laid are unaffected. R5 Shaymin as a support can automatically feed berries from your bag.
 - The client gives newly bred eggs 1/512 shiny odds, or 1/16 if the chosen parent is shiny. A berry doubles the odds. Shiny ‹ditto› in a support slot adds a multiplier from 1.05× (R0) to 1.25× (R5). Fixed-color eggs are excluded. When playing online, the server can determine the result.
-- Deposit an eligible parent and put ‹ditto› in its own slot without using a support slot. For higher shiny odds, assign shiny ‹ditto› as a support for at least 4 h. It also enables laying on its own. The dedicated slot gives no shiny bonus.
+- Deposit an eligible parent and add one ‹ditto›. Regular ‹ditto› uses the dedicated laying slot, leaving support slots free. Shiny ‹ditto› must use a support slot to enable laying and boost Shiny odds. Once assigned, it stays for at least 4 h. You do not need both.
+- When you update to 0.6.42, a Shiny ‹ditto› in the dedicated slot moves to an available support slot. If it cannot move there, check your PC.
 - All guests share a 4 h laying cycle. It advances by actual time away and banks at most one cycle when full. Without an active Ditto, progress pauses and is kept.
 - Hatching normally takes another 4 h 30 min. Put R5 ‹chansey› in a support slot for 3 h 30 min and a 20% chance of twins on new eggs (no twins for Spiky-eared Pichu).
 - For higher hatch levels, use R5 ‹milk› as a support. New eggs hatch at up to Lv.60 instead of Lv.5, subject to the regional cap.
